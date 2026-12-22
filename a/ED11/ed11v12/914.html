@@ -1,0 +1,919 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GROUPS — 11th ed. (1910–11)</title><link rel="canonical" href="https://jimclifford.ca/britannica-articles-5/a/ED11/ed11v12/914.html"><meta name="description" content="THEORY OF. The conception of an operation to be carried out on some object or set of objects underlies all mathematical science. Thus in elementary arithmeti…"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "name": "GROUPS", "url": "https://jimclifford.ca/britannica-articles-5/a/ED11/ed11v12/914.html", "inLanguage": "en", "datePublished": "1910", "isPartOf": {"@type": "CreativeWork", "name": "Encyclopædia Britannica, 11th ed. (1910–11)"}, "isBasedOn": "https://en.wikisource.org/wiki/Page:EB1911_-_Volume_12.djvu/651"}</script><link rel="stylesheet" href="../../../style.css"><script src="../../../site.js"></script></head><body><header class="bar"><a class="brand" href="https://jimclifford.ca/britannica-wiki/"><i></i><span>Encyclopædia Britannica<small>1771–1860</small></span></a><nav><a href="https://jimclifford.ca/britannica-wiki/about.html">About</a><a href="https://jimclifford.ca/">jimclifford.ca</a><button class="mode" id="mode" type="button">Dark mode</button></nav></header><div class="wrap"><main data-pagefind-body data-pagefind-filter="edition:11th ed. (1910–11)" data-pagefind-filter="type:article"><div class="folio"><a href="913.html">‹ GROUND-SQUIRREL</a><span class="pg">11th ed. (1910–11) · vol. 12 · p. 626</span><a href="915.html">GROUSE ›</a></div><h1 class="headword spaced">GROUPS</h1><p class="provenance">article · 106,470 chars · <a href="https://jimclifford.ca/britannica-wiki/l/G/GROUPS.html">lineage ↗</a> · <a href="https://en.wikisource.org/wiki/Page:EB1911_-_Volume_12.djvu/651">page scan at Wikisource ↗</a> · <a href="https://britannica11.org/article/12-0651-bc6df4">britannica11.org ↗</a> · by William Burnside</p><div class="article-body"><p><a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> <strong>THEORY OF.</strong> The conception of an operation to be carried out on some object or set of objects underlies all mathematical science. Thus in elementary arithmetic there are the fundamental operations of the addition and the multiplication of integers; in algebra a linear transformation is an operation which may be carried out on any set of variables; while in geometry a translation, a rotation, or a projective transformation are operations which may be carried out on any figure.</p>
+<p>In speaking of an operation, an object or a set of objects to which it may be applied is postulated; and the operation may, and generally will, have no meaning except in regard to such a set of objects. If two operations, which can be performed on the same set of objects, are such that, when carried out in succession on any possible object, the result, whichever operation is performed first, is to produce no change in the object, then each of the operations is spoken of as a <em>definite</em> operation, and each of them is called the <em>inverse</em> of the other. Thus the operations which consist in replacing <em>x</em> by <em>nx</em> and by <em>x</em>/<em>n</em> respectively, in any rational function of <em>x</em>, are definite inverse operations, if <em>n</em> is any assigned number except zero. On the contrary, the operation of replacing <em>x</em> by an assigned number in any rational function of <em>x</em> is not, in the present sense, although it leads to a unique result, a definite operation; there is in fact no unique inverse operation corresponding to it. It is to be noticed that the question whether an operation is a definite operation or no may depend on the range of the objects on which it operates. For example, the operations of squaring and extracting the square root are definite inverse operations if the objects are restricted to be real positive numbers, but not otherwise.</p>
+<p>If O, O′, O″, ... is the totality of the objects on which a definite operation S and its inverse S′ may be carried out, and if the result of carrying out S on O is represented by O·S, then O·S·S′, O·S′·S, and O are the same object whatever object of the set O may be. This will be represented by the equations SS′ = S′S = 1. Now O·S·S′ has a meaning only if O·S is an object on which S′ may be performed. Hence whatever object of the set O may be, both O·S and O·S′ belong to the set. Similarly O·S·S, O·S·S·S, ... are objects of the set. These will be represented by O·S<sup>2</sup>, O·S<sup>3</sup>, ... Suppose now that T is another definite operation with the same set of objects as S, and that T′ is its inverse operation. Then O·S·T is a definite operation of the set, and therefore the result of carrying out S and then T on the set of objects is some operation U with a unique result. Represent by U′ the result of carrying out T′ and then S′. Then O·UU′ = O·S·T·T′·S′ = O·SS′ = O, and O·U′U = O·T′·S′·S·T = O·T′T = O, whatever object O may be. Hence UU′ = U′U = 1; and U, U′ are definite inverse operations.</p>
+<p>If S, U, V are definite operations, and if S′ is the inverse of S, then</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>SU = SV</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>implies</td>
+<td>S′SU = S′SV,</td>
+</tr>
+<tr>
+<td>of</td>
+<td>U = V.</td>
+</tr>
+<tr>
+<td>Similarly</td>
+<td>US = VS</td>
+</tr>
+<tr>
+<td>implies</td>
+<td>U = V.</td>
+</tr>
+</tbody>
+</table>
+<p>Let S, T, U, ... be a set of definite operations, capable of being carried out on a common object or set of objects, and let the set contain—</p>
+<h3>Definition of a group.</h3>
+<p>(i.) the operation ST, S and T being any two operations of the set;</p>
+<p>(ii.) the inverse operation of S, S being any operation of the set; the set of operations is then called a group.</p>
+<p>The number of operations in a group may be either finite or infinite. When it is finite, the number is called the <em>order</em> of the group, and the group is spoken of as a <em>group of finite order</em>. If the number of operations is infinite, there are three possible cases. When the group is represented by a set of geometrical operations, for the specification of an individual operation a number of measurements will be necessary. In more analytical language, each operation will be specified by the values of a set of parameters. If no one of these parameters is capable of continuous variation, the group is called a <em>discontinuous group</em>. If all the parameters are capable of continuous variation, the group is called a <em>continuous group</em>. If some of the parameters are capable of continuous variation and some are not, the group is called a <em>mixed group</em>.</p>
+<p>If S′ is the inverse operation of S, a group which contains S must contain SS′, which produces no change on any possible object. This is called the <em>identical operation</em>, and will always be represented by I. Since S<sup><em>p</em></sup>S<sup><em>q</em></sup> = S<sup><em>p</em>+<em>q</em></sup> when <em>p</em> and <em>q</em> are positive integers, and S<sup><em>p</em></sup>S′ = S<sup><em>p</em>−1</sup> while no meaning at present has been attached to S<sup><em>q</em></sup> when <em>q</em> is negative, S′ may be consistently represented by S<sup>−1</sup>. The set of operations . . ., S<sup>−2</sup>, S<sup>−1</sup>, 1, S, S<sup>2</sup>, . . . obviously constitute a group. Such a group is called a <em>cyclical</em> group.</p>
+<p>It will be convenient, before giving some illustrations of the general group idea, to add a number of further definitions and explanations which apply to all groups alike. If from among the set of operations S, T, U, . . . which constitute a group G, a smaller set S′, T′, U′, . . . can be chosen which themselves</p>
+<h3>Subgroups, conjugate operations, isomorphism, &amp;c.</h3>
+<p>constitute a group H, the group H is called a <em>subgroup</em> of G. Thus, in particular, if S is an operation of G, the cyclical group constituted by . . ., S<sup>−2</sup>, S<sup>−1</sup>, 1, S, S<sup>2</sup>, . . . is a subgroup of G, except in the special case when it coincides with G itself. If S and T are any two operations of G, the two operations S and T<sup>−1</sup>ST are called <em>conjugate</em> operations, and T<sup>−1</sup>ST is spoken of as the result of <em>transforming</em> S by T. It is to be noted that since ST = T<sup>−1</sup>, TS, T, ST and TS are always conjugate operations in any group containing both S and T. If T transforms S into itself, that is, if S = T<sup>−1</sup>ST or TS = ST, S and T are called <em>permutable</em> operations. A group whose operations are all permutable with each other is called an <em>Abelian</em> group. If S is transformed into itself by every operation of G, or, in other words, if it is permutable with every operation of G, it is called a <em>self-conjugate</em> operation of G.</p>
+<p>The conception of operations being conjugate to each other is extended to subgroups. If S′, T′, U′, . . . are the operations of a subgroup H, and if R is any operation of G, then the operations R<sup>−1</sup>S′R, R<sup>−1</sup>T′R, R<sup>−1</sup>U′R, . . . belong to G, and constitute a subgroup of G. For if S′T′ = U′, then R<sup>−1</sup>S′R·R<sup>−1</sup>T′R = R<sup>−1</sup>S′T′R = R<sup>−1</sup>U′R. This subgroup may be identical with H. In particular, it is necessarily the same as H if R belongs to H. If it is not identical with H, it is said to be <em>conjugate</em> to H; and it is in any case represented by the symbol R<sup>−1</sup>HR. If H = R<sup>−1</sup>HR, the operation R is said to be permutable with the subgroup H. (It is to be noticed that this does not imply that R is permutable with each operation of H.)</p>
+<p>If H = R<sup>−1</sup>HR, when for R is taken in turn each of the operations of G, then H is called a <em>self-conjugate</em> subgroup of G.</p>
+<p>A group is spoken of as <em>simple</em> when it has no self-conjugate subgroup other than that constituted by the identical operation alone. A group which has a self-conjugate subgroup is called <em>composite</em>.</p>
+<p>Let G be a group constituted of the operations S, T, U, . . ., and <em>g</em> a second group constituted of <em>s</em>, <em>t</em>, <em>u</em>, . . ., and suppose that to each operation of G there corresponds a single operation of <em>g</em> in such a way that if ST = U, then <em>st</em> = <em>u</em>, where <em>s</em>, <em>t</em>, <em>u</em> are the operations corresponding to S, T, U respectively. The groups are then said to be <em>isomorphic</em>, and the correspondence between their operations is spoken of as an <em>isomorphism</em> between the groups. It is clear that there may be two distinct cases of such isomorphism. To a single operation of <em>g</em> there may correspond either a single operation of G or more than one. In the first case the isomorphism is spoken of as <em>simple</em>, in the second as <em>multiple</em>.</p>
+<p>Two simply isomorphic groups considered abstractly—that is to say, in regard only to the way in which their operations combine among themselves, and apart from any concrete representation of the operations—are clearly indistinguishable.</p>
+<p>If G is multiply isomorphic with <em>g</em>, let A, B, C, . . . be the operations of G which correspond to the identical operation of <em>g</em>. Then to the operations A<sup>−1</sup> and AB of G there corresponds the identical operation of g; so that A, B, C, . . . constitute a subgroup H of G. Moreover, if R is any operation of G, the identical operation of <em>g</em> corresponds to every operation of R<sup>−1</sup>HR, and therefore H is a self-conjugate subgroup of G. Since S corresponds to <em>s</em>, and every operation of H to the identical operation of <em>g</em>, therefore every operation of the set SA, SB, SC, . . ., which is represented by SH, corresponds to <em>s</em>. Also these are the only operations that correspond to <em>s</em>. The operations of G may therefore be divided into sets, no two of which contain a common operation, such that the correspondence between the operations of G and <em>g</em> connects each of the sets H, SH, TH, UH, . . . with the single operations 1, <em>s</em>, <em>t</em>, <em>u</em>, . . . written below them. The sets into which the operations of G are thus divided combine among themselves by exactly the same laws as the operations of <em>g</em>. For if <em>st</em> = <em>u</em>, then SH·TH = UH, in the sense that any operation of the set SH followed by any operation of the set TH gives an operation of the set UH.</p>
+<p>The group <em>g</em>, abstractly considered, is therefore completely defined by the division of the operations of G into sets in respect of the self-conjugate subgroup H. From this point of view it is spoken of as the <em>factor-group</em> of G in respect of H, and is represented by the symbol G/H. Any composite group in a similar way defines abstractly a factor-group in respect of each of its self-conjugate subgroups.</p>
+<p>It follows from the definition of a group that it must always be possible to choose from its operations a set such that every operation of the group can be obtained by combining the operations of the set and their inverses. If the set is such that no one of the operations belonging to it can be represented in terms of the others, it is called a set of <em>independent generating</em> operations. Such a set of generating operations may be either finite or infinite in number. If A, B, . . ., E are the generating operations of a group, the group generated by them is represented by the symbol {A, B, . . ., E}. An obvious extension of this symbol is used such that {A, H} represents the group generated by combining an operation A with every operation of a group H; {H<sub>1</sub>, H<sub>2</sub>} represents the group obtained by combining in all possible ways the operations of the groups H<sub>1</sub> and H<sub>2</sub>; and so on. The independent generating operations of a group may be subject to certain relations connecting them, but these must be such that it is impossible by combining them to obtain a relation expressing one operation in terms of the others. For instance, AB = BA is a relation conditioning the group {A, B}; it does not, however, enable A to be expressed in terms of B, so that A and B are independent generating operations.</p>
+<p>Let O, O′, O″, . . . be a set of objects which are interchanged among themselves by the operations of a group G, so that if S is any operation of the group, and O any one of the objects, then O·S is an object occurring in the set. If it is possible to find an operation S of the group such that O·S is any assigned one</p>
+<h3>Transitivity and primitivity.</h3>
+<p>of the set of objects, the group is called <em>transitive</em> in respect of this set of objects. When this is not possible the group is called <em>intransitive</em> in respect of the set. If it is possible to find S so that any arbitrarily chosen n objects of the set, O<sub>1</sub>, O<sub>2</sub>, . . ., O<sub><em>n</em></sub> are changed by S into O′<sub>1</sub>, O′<sub>2</sub>, . . ., O′<sub><em>n</em></sub> respectively, the latter being also arbitrarily chosen, the group is said to be <em>n</em>-ply transitive. If O, O′, O″, . . . is a set of objects in respect of which a group G is transitive, it may be possible to divide the set into a number of subsets, no two of which contain a common object, such that every operation of the group either interchanges the objects of a subset among themselves, or changes them all into the objects of some other subset. When this is the case the group is called <em>imprimitive</em> in respect of the set; otherwise the group is called <em>primitive</em>. A group which is doubly-transitive, in respect of a set of objects, obviously cannot be imprimitive.</p>
+<p>The foregoing general definitions and explanations will now be illustrated by a consideration of certain particular groups. To begin with, as the operations involved are of the most familiar nature, the group of rational arithmetic may be considered. The fundamental operations of elementary arithmetic</p>
+<h3>Illustrations of the group idea.</h3>
+<p>consist in the addition and subtraction of integers, and multiplication and division by integers, division by zero alone omitted. Multiplication by zero is not a definite operation, and it must therefore be omitted in dealing with those operations of elementary arithmetic which form a group. The operation that results from carrying out additions, subtractions, multiplications and divisions, of and by integers a finite number of times, is represented by the relation <em>x</em>′ = <em>ax</em> + <em>b</em>, where <em>a</em> and <em>b</em> are rational numbers of which <em>a</em> is not zero, <em>x</em> is the object of the operation, and <em>x</em>′ is the result. The totality of operations of this form obviously constitutes a group.</p>
+<p>If S and T represent respectively the operations <em>x</em>′ = <em>ax</em> + <em>b</em> and <em>x</em>′ = <em>cx</em> + <em>d</em>, then T<sup>−1</sup>ST represents <em>x</em>′ = <em>ax</em> + <em>d</em> − <em>ad</em> + <em>bc</em>. When <em>a</em> and <em>b</em> are given rational numbers, <em>c</em> and <em>d</em> may be chosen in an infinite number of ways as rational numbers, so that <em>d</em> − <em>ad</em> + <em>bc</em> shall be any assigned rational number. Hence the operations given by <em>x</em>′ = <em>ax</em> + <em>b</em>, where <em>a</em> is an assigned rational number and <em>b</em> is any rational number, are all conjugate; and no two such operations for which the <em>a</em>’s are different can be conjugate. If <em>a</em> is unity and <em>b</em> zero, S is the identical operation which is necessarily self-conjugate. If <em>a</em> is unity and <em>b</em> different from zero, the operation <em>x</em>′ = <em>x</em> + <em>b</em> is an addition. The totality of additions forms, therefore, a single conjugate set of operations. Moreover, the totality of additions with the identical operation, <em>i.e.</em> the totality of operations of the form <em>x</em>′ = <em>x</em> + <em>b</em>, where <em>b</em> may be any rational number or zero, obviously constitutes a group. The operations of this group are interchanged among themselves when transformed by any operation of the original group. It is therefore a self-conjugate subgroup of the original group.</p>
+<p>The totality of multiplications, with the identical operation, <em>i.e.</em> all operations of the form <em>x</em>′ = <em>ax</em>, where <em>a</em> is any rational number other than zero, again obviously constitutes a group. This, however, is not a self-conjugate subgroup of the original group. In fact, if the operations <em>x</em>′ = <em>ax</em> are all transformed by <em>x</em>′ = <em>cx</em> + <em>d</em>, they give rise to the set <em>x</em>′ = <em>ax</em> + <em>d</em>(1 − <em>a</em>). When <em>d</em> is a given rational number, the set constitutes a subgroup which is conjugate to the group of multiplications. It is to be noticed that the operations of this latter subgroup may be written in the form <em>x</em>′ − <em>d</em> = <em>a</em>(<em>x</em> − <em>d</em>).</p>
+<p>The totality of rational numbers, including zero, forms a set of objects which are interchanged among themselves by all operations of the group.</p>
+<p>If <em>x</em><sub>1</sub> and <em>x</em><sub>2</sub> are any pair of distinct rational numbers, and <em>y</em><sub>1</sub> and <em>y</em><sub>2</sub> any other pair, there is just one operation of the group which changes <em>x</em><sub>1</sub> and <em>x</em><sub>2</sub> into <em>y</em><sub>1</sub> and <em>y</em><sub>2</sub> respectively. For the equations <em>y</em><sub>1</sub> = <em>ax</em><sub>1</sub> + <em>b</em>, <em>y</em><sub>1</sub> = <em>ax</em><sub>2</sub> + <em>b</em> determine <em>a</em> and <em>b</em> uniquely. The group is therefore doubly transitive in respect of the set of rational numbers. If H is the subgroup that leaves unchanged a given rational number <em>x</em><sub>1</sub>, and S an operation changing <em>x</em><sub>1</sub> into <em>x</em><sub>2</sub>, then every operation of S<sup>−1</sup>HS leaves <em>x</em><sub>2</sub> unchanged. The subgroups, each of which leaves a single rational number unchanged, therefore form a single conjugate set. The group of multiplications leaves zero unchanged; and, as has been seen, this is conjugate with the subgroup formed of all operations <em>x</em>′ − <em>d</em> = <em>a</em>(<em>x</em> − <em>d</em>), where <em>d</em> is a given rational number. This subgroup leaves <em>d</em> unchanged.</p>
+<p>The group of multiplications is clearly generated by the operations <em>x</em>′ = <em>px</em>, where for <em>p</em> negative unity and each prime is taken in turn. Every addition is obtained on transforming <em>x</em>′ = <em>x</em> + 1 by the different operations of the group of multiplications. Hence <em>x</em>′ = <em>x</em> + 1, and <em>x</em>′ = <em>px</em>, (<em>p</em> = −1, 3, 5, 7, . . .), form a set of independent generating operations of the group. It is a discontinuous group.</p>
+<p>As a second example the group of motions in three-dimensional space will be considered. The totality of motions, <em>i.e.</em> of space displacements which leave the distance of every pair of points unaltered, obviously constitutes a set of operations which satisfies the group definition. From the elements of kinematics it is known that every motion is either (i.) a translation which leaves no point unaltered, but changes each of a set of parallel lines into itself; or (ii.) a rotation which leaves every point of one line unaltered and changes every other point and line; or (iii.) a twist which leaves no point and only one line (its axis) unaltered, and may be regarded as a translation along, combined with a rotation round, the axis. Let S be any motion consisting of a translation l along and a rotation a round a line AB, and let T be any other motion. There is some line CD into which T changes AB; and therefore T<sup>−1</sup>ST leaves CD unchanged. Moreover, T<sup>−1</sup>ST clearly effects the same translation along and rotation round CD that S effects for AB. Two motions, therefore, are conjugate if and only if the amplitudes of their translation and rotation components are respectively equal. In particular, all translations of equal amplitude are conjugate, as also are all rotations of equal amplitude. Any two translations are permutable with each other, and give when combined another translation. The totality of translations constitutes, therefore, a subgroup of the general group of motions; and this subgroup is a self-conjugate subgroup, since a translation is always conjugate to a translation.</p>
+<p>All the points of space constitute a set of objects which are interchanged among themselves by all operations of the group of motions. So also do all the lines of space and all the planes. In respect of each of these sets the group is simply transitive. In fact, there is an infinite number of motions which change a point A to A′, but no motion can change A and B to A′ and B′ respectively unless the distance AB is equal to the distance A′B′.</p>
+<p>The totality of motions which leave a point A unchanged forms a subgroup. It is clearly constituted of all possible rotations about all possible axes through A, and is known as the group of rotations about a point. Every motion can be represented as a rotation about some axis through A followed by a translation. Hence if G is the group of motions and H the group of translations, G/H is simply isomorphic with the group of rotations about a point.</p>
+<p>The totality of the motions which bring a given solid to congruence with itself again constitutes a subgroup of the group of motions. This will in general be the trivial subgroup formed of the identical operation above, but may in the case of a symmetrical body be more extensive. For a sphere or a right circular cylinder the subgroups are those that leave the centre and the axis respectively unaltered. For a solid bounded by plane faces the subgroup is clearly one of finite order. In particular, to each of the regular solids there corresponds such a group. That for the tetrahedron has 12 for its order, for the cube (or octahedron) 24, and for the icosahedron (or dodecahedron) 60.</p>
+<p>The determination of a particular operation of the group of motions involves six distinct measurements; namely, four to give the axis of the twist, one for the magnitude of the translation along the axis, and one for the magnitude of the rotation about it. Each of the six quantities involved may have any value whatever, and the group of motions is therefore a continuous group. On the other hand, a subgroup of the group of motions which leaves a line or a plane unaltered is a mixed group.</p>
+<p>We shall now discuss (i.) continuous groups, (ii.) discontinuous groups whose order is not finite, and (iii.) groups of finite order. For proofs of the statements, and the general theorems, the reader is referred to the bibliography.</p>
+<p><em>Continuous Groups</em>.</p>
+<p>The determination of a particular operation of a given continuous group depends on assigning special values to each one of a set of parameters which are capable of continuous variation. The first distinction regards the number of these parameters. If this number is finite, the group is called a <em>finite</em> continuous group; if infinite, it is called an <em>infinite</em> continuous group. In the latter case arbitrary functions must appear in the equations defining the operations of the group when these are reduced to an analytical form. The theory of infinite continuous groups is not yet so completely developed as that of finite continuous groups. The latter theory will mainly occupy us here.</p>
+<p>Sophus Lie, to whom the foundation and a great part of the development of the theory of continuous groups are due, undoubtedly approached the subject from a geometrical standpoint. His conception of an operation is to regard it as a geometrical transformation, by means of which each point of (<em>n</em>-dimensional) space is changed into some other definite point.</p>
+<p>The representation of such a transformation in analytical form involves a system of equations,</p>
+<p><em>x</em>′<sub><em>s</em></sub> = ƒ<sub><em>s</em></sub> (<em>x</em><sub>1</sub>, <em>x</em><sub>2</sub>, . . ., <em>x</em><sub><em>n</em></sub>), (<em>s</em> = 1, 2, . . ., <em>n</em>), expressing <em>x</em>′<sub>1</sub>, <em>x</em>′<sub>2</sub>, . . ., <em>x</em>′<sub><em>n</em></sub>, the co-ordinates of the transformed point in terms of <em>x</em><sub>1</sub>, <em>x</em><sub>2</sub>, . . ., <em>x</em><sub><em>n</em></sub>, the co-ordinates of the original point. In these equations the functions ƒ<sub><em>s</em></sub> are analytical functions of their arguments. Within a properly limited region they must be one-valued, and the equations must admit a unique solution with respect to <em>x</em><sub>1</sub>, <em>x</em><sub>2</sub>, . . ., <em>x</em><sub><em>n</em></sub>, since the operation would not otherwise be a definite one.</p>
+<p>From this point of view the operations of a continuous group, which depends on a set of <em>r</em> parameters, will be defined analytically by a system of equations of the form</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mi>′</mi><mo>&lt;</mo><mi>s</mi><mi>u</mi><mi>b</mi><mo>&gt;</mo><mi>s</mi><mo>&lt;</mo><mi>/</mi><mi>s</mi><mi>u</mi><mi>b</mi><mo>&gt;</mo><mo>=</mo><mi>ƒ</mi><mo>&lt;</mo><mi>s</mi><mi>u</mi><mi>b</mi><mo>&gt;</mo><mi>s</mi><mo>&lt;</mo><mi>/</mi><mi>s</mi><mi>u</mi><mi>b</mi><mo>&gt;</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>&lt;</mo><mi>s</mi><mi>u</mi><mi>b</mi><mo>&gt;</mo><mn>1</mn><mo>&lt;</mo><mi>/</mi><mi>s</mi><mi>u</mi><mi>b</mi><mo>&gt;</mo><mo>,</mo><mi>x</mi><mo>&lt;</mo><mi>s</mi><mi>u</mi><mi>b</mi><mo>&gt;</mo><mn>2</mn><mo>&lt;</mo><mi>/</mi><mi>s</mi><mi>u</mi><mi>b</mi><mo>&gt;</mo><mo>,</mo><mi>.</mi><mi>.</mi><mi>.</mi><mo>,</mo><mi>x</mi><mo>&lt;</mo><mi>s</mi><mi>u</mi><mi>b</mi><mo>&gt;</mo><mi>n</mi><mo>&lt;</mo><mi>/</mi><mi>s</mi><mi>u</mi><mi>b</mi><mo>&gt;</mo><mo>;</mo><mi>a</mi><mo>&lt;</mo><mi>s</mi><mi>u</mi><mi>b</mi><mo>&gt;</mo><mn>1</mn><mo>&lt;</mo><mi>/</mi><mi>s</mi><mi>u</mi><mi>b</mi><mo>&gt;</mo><mo>,</mo><mi>a</mi><mo>&lt;</mo><mi>s</mi><mi>u</mi><mi>b</mi><mo>&gt;</mo><mn>2</mn><mo>&lt;</mo><mi>/</mi><mi>s</mi><mi>u</mi><mi>b</mi><mo>&gt;</mo><mo>,</mo><mi>.</mi><mi>.</mi><mi>.</mi><mo>,</mo><mi>a</mi><mo>&lt;</mo><mi>s</mi><mi>u</mi><mi>b</mi><mo>&gt;</mo><mi>r</mi><mo>&lt;</mo><mi>/</mi><mi>s</mi><mi>u</mi><mi>b</mi><mo>&gt;</mo><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>s</mi><mo>=</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mi>.</mi><mi>.</mi><mi>.</mi><mo>,</mo><mi>n</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo></mrow><annotation encoding="application/x-tex">
+x′&lt;sub&gt;s&lt;/sub&gt; = ƒ&lt;sub&gt;s&lt;/sub&gt;(x&lt;sub&gt;1&lt;/sub&gt;, x&lt;sub&gt;2&lt;/sub&gt;,..., x&lt;sub&gt;n&lt;/sub&gt;; a&lt;sub&gt;1&lt;/sub&gt;, a&lt;sub&gt;2&lt;/sub&gt;,..., a&lt;sub&gt;r&lt;/sub&gt;), (s = 1, 2,..., n),
+</annotation></semantics></math></p>
+<p>where <em>a</em><sub>1</sub>, <em>a</em><sub>2</sub>, . . ., <em>a</em><sub><em>r</em></sub> represent the parameters. If this operation be represented by A, and that in which <em>b</em><sub>1</sub>, <em>b</em><sub>2</sub>, . . ., <em>b</em><sub><em>r</em></sub> are the parameters by B, then the operation AB is represented by the elimination (assumed to be possible) of <em>x</em>′<sub>1</sub>, <em>x</em>′<sub>2</sub>, . . ., <em>x</em>′<sub><em>n</em></sub> between the equations (i.) and the equations</p>
+<p><em>x</em>″<sub><em>s</em></sub> = ƒ<sub><em>s</em></sub> (<em>x</em>′<sub>1</sub>, <em>x</em>′<sub>2</sub>, . . ., <em>x</em>′<sub><em>n</em></sub>; <em>b</em><sub>1</sub>, <em>b</em><sub>2</sub>, . . ., <em>b</em><sub><em>r</em></sub>), (<em>s</em> = 1, 2, . . ., <em>n</em>).</p>
+<p>Since AB belongs to the group, the result of the elimination must be</p>
+<p><em>x</em>″<sub><em>s</em></sub> = ƒ<sub><em>s</em></sub> (<em>x</em><sub>1</sub>, <em>x</em><sub>2</sub>, . . ., <em>x</em><sub><em>n</em></sub>; <em>c</em><sub>1</sub>, <em>c</em><sub>2</sub>, . . ., <em>c</em><sub><em>r</em></sub>), where <em>c</em><sub>1</sub>, <em>c</em><sub>2</sub>, . . ., <em>c</em><sub><em>r</em></sub> represent another definite set of values of the parameters. Moreover, since A<sup>−1</sup> belongs to the group, the result of solving equations (i.) with respect to <em>x</em><sub>1</sub>, <em>x</em><sub>2</sub>, . . ., <em>x</em><sub><em>n</em></sub> must be</p>
+<p><em>x</em><sub><em>s</em></sub> = ƒ<sub><em>s</em></sub> (<em>x</em>′<sub>1</sub>, <em>x</em>′<sub>2</sub>, . . ., <em>x</em>′<sub><em>n</em></sub>; <em>d</em><sub>1</sub>, <em>d</em><sub>2</sub>, . . ., <em>d</em><sub><em>r</em></sub>), (<em>s</em> = 1, 2, . . ., <em>n</em>).</p>
+<p>Conversely, if equations (i.) are such that these two conditions are satisfied, they do in fact define a finite continuous group.</p>
+<p>It will be assumed that the <em>r</em> parameters which enter in equations (i.) are independent, <em>i.e.</em> that it is impossible to choose <em>r</em> ′ (. . . <em>r</em> ) quantities in terms of which <em>a</em><sub>1</sub>, <em>a</em><sub>2</sub>, . . ., <em>a</em><sub><em>r</em></sub> can be expressed. Where this is the case the group will be spoken of as a “group of order <em>r</em>.” Lie uses the</p>
+<h3>Infinitesimal operation of a continuous group.</h3>
+<p>term “<em>r-gliedrige Gruppe</em>.” It is to be noticed that the word order is used in quite a different sense from that given to it in connexion with groups of finite order. In regard to equations (i.), which define the general operation of the group, it is to be noticed that, since the group contains the identical operation, these equations must for some definite set of values of the parameters reduce to <em>x</em>′<sub>1</sub> = <em>x</em><sub>1</sub>, <em>x</em>′<sub>2</sub> = <em>x</em><sub>2</sub>, . . ., <em>x</em>′<sub><em>n</em></sub> = <em>x</em><sub><em>n</em></sub>. This set of values may, without loss of generality, be assumed to be simultaneous zero values. For if <em>i</em><sub>1</sub>, <em>i</em><sub>2</sub>, . . ., <em>i</em><sub><em>r</em></sub> be the values of the parameters which give the identical operation, and if we write</p>
+<p><em>a</em><sub><em>s</em></sub> = <em>i</em><sub><em>s</em></sub> + <em>a</em>, (<em>s</em> = 1, 2, . . ., <em>r</em> ), then zero values of the new parameters <em>a</em><sub>1</sub>, <em>a</em><sub>2</sub>, . . ., <em>a</em><sub><em>r</em></sub> give the identical operation.</p>
+<p>To infinitesimal values of the parameters, thus chosen, will correspond operations which cause an infinitesimal change in each of the variables. These are called infinitesimal operations. The most general infinitesimal operation of the group is that given by the system</p>
+<table>
+<thead>
+<tr>
+<th><em>x</em>′<sub><em>s</em></sub> − <em>x</em><sub><em>s</em></sub> = δ<em>x</em><sub><em>s</em></sub> =</th>
+<th>∂ƒ<sub><em>s</em></sub></th>
+<th>δ<em>a</em><sub>1</sub> +</th>
+<th>∂ƒ<sub><em>s</em></sub></th>
+<th>δ<em>a</em><sub>2</sub> + . . . +</th>
+<th>∂ƒ<sub><em>s</em></sub></th>
+<th>δ<em>a</em><sub><em>r</em></sub>, (<em>s</em> = 1, 2, . . ., <em>n</em>),</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>x</em>′<sub><em>s</em></sub> − <em>x</em><sub><em>s</em></sub> = δ<em>x</em><sub><em>s</em></sub> =</td>
+<td>∂<em>a</em><sub>1</sub></td>
+<td>δ<em>a</em><sub>1</sub> +</td>
+<td>∂<em>a</em><sub>2</sub></td>
+<td>δ<em>a</em><sub>2</sub> + . . . +</td>
+<td>∂<em>a</em><sub><em>r</em></sub></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>where, in ∂ƒ<sub><em>s</em></sub> /∂<em>a</em><sub><em>i</em></sub>, zero values of the parameters are to be taken. Since <em>a</em><sub>1</sub>, <em>a</em><sub>2</sub>, . . ., <em>a</em><sub><em>r</em></sub> are independent, the ratios of δ<em>a</em><sub>1</sub>, δ<em>a</em><sub>2</sub>, . . ., δ<em>a</em><sub><em>r</em></sub> are arbitrary. Hence the most general infinitesimal operation of the group may be written in the form</p>
+<table>
+<thead>
+<tr>
+<th>δ<em>x</em><sub><em>s</em></sub> = ( <em>e</em><sub>1</sub></th>
+<th>∂ƒ<sub><em>s</em></sub></th>
+<th>+ <em>e</em><sub>2</sub></th>
+<th>∂ƒ<sub><em>s</em></sub></th>
+<th>+ . . . + <em>e</em><sub><em>r</em></sub></th>
+<th>∂ƒ<sub><em>s</em></sub></th>
+<th>) δ<em>t</em>, (<em>s</em> = 1, 2, . . ., <em>n</em>),</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>δ<em>x</em><sub><em>s</em></sub> = ( <em>e</em><sub>1</sub></td>
+<td>∂<em>a</em><sub>1</sub></td>
+<td>+ <em>e</em><sub>2</sub></td>
+<td>∂<em>a</em><sub>2</sub></td>
+<td>+ . . . + <em>e</em><sub><em>r</em></sub></td>
+<td>∂<em>a</em><sub><em>r</em></sub></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>where <em>e</em><sub>1</sub>, <em>e</em><sub>2</sub>, . . ., <em>e</em><sub><em>r</em></sub> are arbitrary constants, and δ<em>t</em> is an infinitesimal.</p>
+<p>If F(<em>x</em><sub>1</sub>, <em>x</em><sub>2</sub>, . . ., <em>x</em><sub><em>n</em></sub>) is any function of the variables, and if an infinitesimal operation of the group be carried out on the variables in F, the resulting increment of F will be</p>
+<table>
+<thead>
+<tr>
+<th>∂F</th>
+<th>δ<em>x</em><sub>1</sub> +</th>
+<th>∂F</th>
+<th>δ<em>x</em><sub>2</sub> + . . . +</th>
+<th>∂F</th>
+<th>δ<em>x</em><sub><em>n</em></sub>.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>∂<em>x</em><sub>1</sub></td>
+<td>δ<em>x</em><sub>1</sub> +</td>
+<td>∂<em>x</em><sub>2</sub></td>
+<td>δ<em>x</em><sub>2</sub> + . . . +</td>
+<td>∂<em>x</em><sub><em>n</em></sub></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>If the differential operator</p>
+<table>
+<thead>
+<tr>
+<th>∂ƒ<sub>1</sub></th>
+<th></th>
+<th>∂</th>
+<th>+</th>
+<th>∂ƒ<sub>2</sub></th>
+<th></th>
+<th>∂</th>
+<th>+ . . . +</th>
+<th>∂ƒ<sub>n</sub></th>
+<th></th>
+<th>∂</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>∂<em>a</em><sub><em>i</em></sub></td>
+<td></td>
+<td>∂<em>x</em><sub>1</sub></td>
+<td>+</td>
+<td>∂<em>a</em><sub><em>i</em></sub></td>
+<td></td>
+<td>∂<em>x</em><sub>2</sub></td>
+<td>+ . . . +</td>
+<td>∂<em>a</em><sub><em>i</em></sub></td>
+<td></td>
+<td>∂<em>x</em><sub><em>n</em></sub></td>
+</tr>
+</tbody>
+</table>
+<p>be represented by X<sub><em>i</em></sub>, (<em>i</em> = 1, 2, . . ., <em>r</em>), then the increment of F is given by</p>
+<p>(<em>e</em><sub>1</sub>X<sub>1</sub> + <em>e</em><sub>2</sub>X<sub>2</sub> + . . . + <em>e<sub>r</sub></em> X<sub><em>r</em></sub>) Fδ<em>t</em>.</p>
+<p>When the equations (i.) defining the general operation of the group are given, the coefficients ∂ƒ<sub><em>s</em></sub>/∂<em>a<sub>i</sub></em>, which enter in these differential operators are functions of the variables which can be directly calculated.</p>
+<p>The differential operator <em>e</em><sub>1</sub>X<sub>1</sub> + <em>e</em><sub>2</sub>X<sub>2</sub> + . . . + <em>e<sub>r </sub><em>X<sub><em>r</em></sub> may then be regarded as defining the most general infinitesimal operation of the group. In fact, if it be for a moment represented by X, then (1 + δ</em>t</em>X)F is the result of carrying out the infinitesimal operation on F; and by putting <em>x</em><sub>1</sub>, <em>x</em><sub>2</sub>, ..., <em>x<sub>n</sub></em> in turn for F, the actual infinitesimal operation is reproduced. By a very convenient, though perhaps hardly justifiable, phraseology this differential operator is itself spoken of as the general infinitesimal operation of the group. The sense in which this phraseology is to be understood will be made clear by the foregoing explanations.</p>
+<p>We suppose now that the constants <em>e</em><sub>1</sub>, <em>e</em><sub>2</sub>, . . ., <em>e<sub>r</sub></em> have assigned values. Then the result of repeating the particular infinitesimal operation <em>e</em><sub>1</sub>X<sub>1</sub> + <em>e</em><sub>2</sub>X<sub>2</sub> + . . . + <em>e<sub>r</sub><em>X<sub><em>r</em></sub> or X an infinite number of times is some finite operation of the group. The effect of this finite operation on F may be directly calculated. In fact, if δ</em>t</em> is the infinitesimal already introduced, then</p>
+<table>
+<thead>
+<tr>
+<th><em>d</em>F</th>
+<th>= X·F,</th>
+<th><em>d</em><sup>2</sup>F</th>
+<th>= X·X·F, . . .</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>dt</em></td>
+<td>= X·F,</td>
+<td><em>dt</em><sup>2</sup></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Hence</p>
+<table>
+<thead>
+<tr>
+<th>F′ = F + <em>t</em></th>
+<th><em>d</em>F</th>
+<th>+</th>
+<th><em>t</em> <sup>2</sup></th>
+<th>+</th>
+<th><em>d</em><sup>2</sup>F</th>
+<th>+ . . .</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>F′ = F + <em>t</em></td>
+<td><em>dt</em></td>
+<td>+</td>
+<td>1·2</td>
+<td>+</td>
+<td><em>dt</em> <sup>2</sup></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>= F + <em>t</em>X·F +</th>
+<th><em>t</em> <sup>2</sup></th>
+<th>X·X·F + . . .</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>= F + <em>t</em>X·F +</td>
+<td>1·2</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>It must, of course, be understood that in this analytical representation of the effect of the finite operation on F it is implied that <em>t</em> is taken sufficiently small to ensure the convergence of the (in general) infinite series.</p>
+<p>When <em>x</em><sub>1</sub>, <em>x</em><sub>2</sub>, . . . are written in turn for F, the system of equations</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mi>′</mi><mo>&lt;</mo><mi>s</mi><mi>u</mi><mi>b</mi><mo>&gt;</mo><mi>s</mi><mo>&lt;</mo><mi>/</mi><mi>s</mi><mi>u</mi><mi>b</mi><mo>&gt;</mo><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>t</mi><mi>X</mi><mo>+</mo><mi>t</mi><mo>&lt;</mo><mi>s</mi><mi>u</mi><mi>p</mi><mo>&gt;</mo><mn>2</mn><mo>&lt;</mo><mi>/</mi><mi>s</mi><mi>u</mi><mi>p</mi><mo>&gt;</mo><mi>/</mi><mn>1</mn><mo>·</mo><mn>2</mn><mi>X</mi><mo>·</mo><mi>X</mi><mo>+</mo><mi>.</mi><mi>.</mi><mi>.</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>x</mi><mo>&lt;</mo><mi>s</mi><mi>u</mi><mi>b</mi><mo>&gt;</mo><mi>s</mi><mo>&lt;</mo><mi>/</mi><mi>s</mi><mi>u</mi><mi>b</mi><mo>&gt;</mo><mo>,</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>s</mi><mi>＝</mi><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mi>.</mi><mi>.</mi><mi>.</mi><mo>,</mo><mi>n</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">
+x′&lt;sub&gt;s&lt;/sub&gt; = (1 + tX +t &lt;sup&gt;2&lt;/sup&gt;/1·2X·X +...)x&lt;sub&gt;s&lt;/sub&gt;, (s＝1, 2,..., n)
+</annotation></semantics></math></p>
+<p>represent the finite operation completely. If <em>t</em> is here regarded as a parameter, this set of operations must in themselves constitute a group, since they arise by the repetition of a single infinitesimal operation. That this is really the case results immediately from noticing that the result of eliminating F′ between</p>
+<table>
+<thead>
+<tr>
+<th>F′ = F + <em>t</em>X·F +</th>
+<th><em>t</em> <sup>2</sup></th>
+<th>X·X·F + . . .</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>F′ = F + <em>t</em>X·F +</td>
+<td>1·2</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>and</p>
+<table>
+<thead>
+<tr>
+<th>F″ = F′ + <em>t</em>′X·F′ +</th>
+<th><em>t</em>′<sup>2</sup></th>
+<th>X·X·F′ + . . .</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>F″ = F′ + <em>t</em>′X·F′ +</td>
+<td>1·2</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>is</p>
+<table>
+<thead>
+<tr>
+<th>F″ = F + (<em>t</em> + <em>t</em> ′) X·F +</th>
+<th>(<em>t</em> + <em>t</em> ′)<sup>2</sup></th>
+<th>X·X·F + . . .</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>F″ = F + (<em>t</em> + <em>t</em> ′) X·F +</td>
+<td>1·2</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>The group thus generated by the repetition of an infinitesimal operation is called a <em>cyclical</em> group; so that a continuous group contains a cyclical subgroup corresponding to each of its infinitesimal operations.</p>
+<p>The system of equations (ii.) represents an operation of the group whatever the constants <em>e</em><sub>1</sub>, <em>e</em><sub>2</sub>, . . ., <em>e<sub>r</sub></em> may be. Hence if <em>e</em><sub>1</sub><em>t</em>, <em>e</em><sub>2</sub><em>t</em>, . . ., <em>e<sub>r</sub></em> <em>t</em> be replaced by <em>a</em><sub>1</sub>, <em>a</em><sub>2</sub>, . . ., <em>a<sub>r</sub></em> the equations (ii.) represent a set of operations, depending on <em>r</em> parameters and belonging to the group. They must therefore be a form of the general equations for any operation of the group, and are equivalent to the equations (i.). The determination of the finite equations of a cyclical group, when the infinitesimal operation which generates it is given, will always depend on the integration of a set of simultaneous ordinary differential equations. As a very simple example we may consider the case in which the infinitesimal operation is given by X = <em>x</em><sup>2</sup>∂/∂<em>x</em>, so that there is only a single variable. The relation between <em>x</em>′ and <em>t</em> is given by <em>dx</em>′/<em>dt</em> = <em>x</em>′<sup>2</sup>, with the condition that <em>x</em>′ = <em>x</em> when <em>t</em> = 0. This gives at once <em>x</em>′ = <em>x</em>/(1 − <em>tx</em>), which might also be obtained by the direct use of (ii.).</p>
+<p>When the finite equations (i.) of a continuous group of order <em>r</em> are known, it has now been seen that the differential operator which defines the most general infinitesimal operation of the group can be directly constructed, and that it contains r arbitrary constants. This is equivalent to saying that</p>
+<h3>Relations between the infinitesimal operations of a finite continuous group.</h3>
+<p>the group contains <em>r</em> linearly independent infinitesimal operations; and that the most general infinitesimal operation is obtained by combining these linearly with constant coefficients. Moreover, when any <em>r</em> independent infinitesimal operations of the group are known, it has been seen how the general finite operation of the group may be calculated. This obviously suggests that it must be possible to define the group by means of its infinitesimal operations alone; and it is clear that such a definition would lend itself more readily to some applications (for instance, to the theory of differential equations) than the definition by means of the finite equations.</p>
+<p>On the other hand, <em>r</em> arbitrarily given linear differential operators will not, in general, give rise to a finite continuous group of order r; and the question arises as to what conditions such a set of operators must satisfy in order that they may, in fact, be the independent infinitesimal operations of such a group.</p>
+<p>If X, Y are two linear differential operators, XY − YX is also a linear differential operator. It is called the “combinant” of X and Y (Lie uses the expression <em>Klammerausdruck</em>) and is denoted by (XY). If X, Y, Z are any three linear differential operators the identity (known as Jacobi’s)</p>
+<p>(X(YZ)) + (Y(ZX)) + (Z(XY)) = 0</p>
+<p>holds between them. Now it may be shown that any continuous group of which X, Y are infinitesimal operations contains also (XY) among its infinitesimal operations. Hence if <em>r</em> linearly independent operations X<sub>1</sub>, X<sub>2</sub>, . . ., X<sub><em>r</em></sub> give rise to a finite continuous group of order <em>r</em>, the combinant of each pair must be expressible linearly in terms of the <em>r</em> operations themselves: that is, there must be a system of relations</p>
+<p>(X<sub><em>i</em></sub>X<sub><em>j</em></sub>) = Σ<em>k</em>=<em>r**k</em>=1 <em>c**ijk</em> X<sub><em>k</em></sub>, where the <em>c</em>’s are constants. Moreover, from Jacobi’s identity and the identity (XY) + (YX) = 0 it follows that the <em>c</em>’s are subject to the relations</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th><em>c**ijt</em> + <em>c**jit</em> = 0,</th>
+<th>{</th>
+<th>(iii.)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>and</td>
+<td>Σ<em>s</em> (<em>c<sub>jks</sub>c<sub>ist</sub></em> + <em>c<sub>kis</sub>c<sub>jst</sub></em> + <em>c<sub>ijs</sub>c<sub>kst</sub>)</em> = 0</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>for all values of <em>i</em>, <em>j</em>, <em>k</em> and <em>t</em>.</p>
+<p>The fundamental theorem of the theory of finite continuous groups is now that these conditions, which are necessary in order that X<sub>1</sub>, X<sub>2</sub>, . . ., X<sub><em>r</em></sub> may generate, as infinitesimal operations, a continuous group of order <em>r</em>, are also sufficient.</p>
+<h3>Determination of the distinct types of continuous groups of a given order.</h3>
+<p>For the proof of this fundamental theorem see Lie’s works (cf. Lie-Engel, i. chap. 9; iii. chap. 25).</p>
+<p>If two continuous groups of order <em>r</em> are such that, for each, a set of linearly independent infinitesimal operations X<sub>1</sub>, X<sub>2</sub>, . . ., X<sub><em>r</em></sub> and Y<sub>1</sub>, Y<sub>2</sub>, . . ., Y<sub><em>r</em></sub> can be chosen, so that in the relations</p>
+<p>(X<sub><em>i</em></sub>X<sub><em>j</em></sub>)＝Σ<em>c<sub>ijs</sub></em> X<sub><em>s</em></sub>, (Y<sub><em>i</em></sub>Y<sub><em>j</em></sub>) = Σ <em>d<sub>ijs</sub></em> Y<sub><em>s</em></sub>, the constants <em>c<sub>ijs</sub></em> and <em>d<sub>ijs</sub></em> are the same for all values of <em>i</em>, <em>j</em> and <em>s</em>, the two groups are simply isomorphic, X<sub><em>s</em></sub> and Y<sub><em>s</em></sub> being corresponding infinitesimal operations.</p>
+<p>Two continuous groups of order <em>r</em>, whose infinitesimal operations obey the same system of equations (iii.), may be of very different <em>form</em>; for instance, the number of variables for the one may be different from that for the other. They are, however, said to be of the same <em>type</em>, in the sense that the laws according to which their operations combine are the same for both.</p>
+<p>The problem of determining all distinct types of groups of order r is then contained in the purely algebraical problem of finding all the systems of <em>r</em><sup>3</sup> quantities <em>c<sub>ijs</sub></em> which satisfy the relations</p>
+<p><em>c<sub>ijt</sub></em> + <em>c<sub>ijt</sub></em>= 0,</p>
+<p>Σ<em>s</em> <em>c<sub>ijs</sub>c<sub>skt</sub></em> + <em>c<sub>jks</sub>c<sub>sit</sub></em> + <em>c<sub>kis</sub>c<sub>sjt</sub></em> = 0.</p>
+<p>for all values of <em>i</em>, <em>j</em>, <em>k</em> and <em>t</em>. To two distinct solutions of the algebraical problem, however, two distinct types of group will not necessarily correspond. In fact, X<sub>1</sub>, X<sub>2</sub>, . . ., X<sub><em>r</em></sub> may be replaced by any <em>r</em> independent linear functions of themselves, and the <em>c</em>’s will then be transformed by a linear substitution containing <em>r</em><sup>2</sup> independent parameters. This, however, does not alter the type of group considered.</p>
+<p>For a single parameter there is, of course, only one type of group, which has been called cyclical.</p>
+<p>For a group of order two there is a single relation</p>
+<p>(X<sub>1</sub>X<sub>2</sub>) = αX<sub>1</sub> + βX<sub>2</sub>.</p>
+<p>If α and β are not both zero, let α be finite. The relation may then be written (αX<sub>1</sub> + βX<sub>2</sub>, α<sup>−1</sup>X<sub>2</sub>) = αX<sub>1</sub> + βX<sub>2</sub>. Hence if αX<sub>1</sub> + βX<sub>2</sub> = X′<sub>1</sub>, and α<sup>−1</sup>X<sub>2</sub> = X′<sub>2</sub>, then (X′<sub>1</sub>X′<sub>2</sub>) = X′<sub>1</sub>. There are, therefore, just two types of group of order two, the one given by the relation last written, and the other by (X<sub>1</sub>X<sub>2</sub>) = 0.</p>
+<p>Lie has determined all distinct types of continuous groups of orders three or four; and all types of non-integrable groups (a term which will be explained immediately) of orders five and six (cf. Lie-Engel, iii. 713-744).</p>
+<p>A problem of fundamental importance in connexion with any given continuous group is the determination of the self-conjugate subgroups which it contains. If X is an infinitesimal operation of a group, and Y any other, the general form of the infinitesimal operations which are</p>
+<h3>Self-conjugate subgroups. Integrable groups.</h3>
+<p>conjugate to X is</p>
+<table>
+<thead>
+<tr>
+<th>X + <em>t</em>(XY) +</th>
+<th><em>t</em> <sup>2</sup></th>
+<th>((XY)Y) + . . . .</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>X + <em>t</em>(XY) +</td>
+<td>1.2</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Any subgroup which contains all the operations conjugate to X must therefore contain all infinitesimal operations (XY), ((XY)Y), . . ., where for Y each infinitesimal operation of the group is taken in turn. Hence if X′<sub>1</sub>, X′<sub>2</sub>, . . ., X′<sub><em>s</em></sub> are <em>s</em> linearly independent operations of the group which generate a self-conjugate subgroup of order s, then for <em>every</em> infinitesimal operation Y of the group relations of the form</p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mtext mathvariant="normal">(X′</mtext><mi>i</mi></msub><mtext mathvariant="normal">Y)</mtext><mo>=</mo><msubsup><mo>∑</mo><mrow><mi>e</mi><mo>=</mo><mn>1</mn></mrow><mrow><mi>e</mi><mo>=</mo><mi>s</mi></mrow></msubsup><msub><mi>a</mi><mrow><mi>i</mi><mi>e</mi></mrow></msub><msub><mtext mathvariant="normal">(X′</mtext><mi>e</mi></msub><mo>,</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>i</mi><mo>=</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mi>.</mi><mi>.</mi><mi>.</mi><mo>,</mo><mi>s</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\mbox{(X′}_{i}\mbox{Y)} = \sum_{e=1}^{e=s}a_{ie}\mbox{(X′}_{e}, (i=1, 2, ..., s)</annotation></semantics></math></p>
+<p>must be satisfied. Conversely, if such a set of relations is satisfied, X′<sub>1</sub>, X′<sub>2</sub>, ..., X′<sub><em>s</em></sub> generate a subgroup of order <em>s</em>, which contains every operation conjugate to each of the infinitesimal generating operations, and is therefore a self-conjugate subgroup.</p>
+<p>A specially important self-conjugate subgroup is that generated by the combinants of the <em>r</em> infinitesimal generating operations. That these generate a self-conjugate subgroup follows from the relations (iii.). In fact,</p>
+<p>((X<sub><em>i</em></sub>X<sub><em>j</em></sub>) X<sub><em>k</em></sub>) = Σ<em>s</em> <em>c</em><sub><em>ijs</em></sub> (X<sub><em>s</em></sub>X<sub><em>k</em></sub>).</p>
+<p>Of the ½<em>r</em> (<em>r</em> − 1) combinants not more than <em>r</em> can be linearly independent. When exactly <em>r</em> of them are linearly independent, the self-conjugate group generated by them coincides with the original group. If the number that are linearly independent is less than <em>r</em>, the self-conjugate subgroup generated by them is actually a subgroup; <em>i.e.</em> its order is less than that of the original group. This subgroup is known as the derived group, and Lie has called a group <em>perfect</em> when it coincides with its derived group. A simple group, since it contains no self-conjugate subgroup distinct from itself, is necessarily a perfect group.</p>
+<p>If G is a given continuous group, G<sub>1</sub> the derived group of G, G<sub>2</sub> that of G<sub>1</sub>, and so on, the series of groups G, G<sub>1</sub>, G<sub>2</sub>, ... will terminate either with the identical operation or with a perfect group; for the order of G<sub><em>s</em>+1</sub> is less than that of G<sub><em>s</em></sub> unless G<sub><em>s</em></sub> is a perfect group. When the series terminates with the identical operation, G is said to be an <em>integrable</em> group; in the contrary case G is called <em>non-integrable</em>.</p>
+<p>If G is an integrable group of order <em>r</em>, the infinitesimal operations X<sub>1</sub>, X<sub>2</sub>, ..., X<sub><em>r</em></sub> which generate the group may be chosen so that X<sub>1</sub>, X<sub>2</sub>, ..., X<sub><em>r</em>1</sub>, (<em>r</em><sub>1</sub> &lt; <em>r</em>) generate the first derived group, X<sub>1</sub>, X<sub>2</sub>, ..., X<sub><em>r</em>2</sub>, (<em>r</em><sub>2</sub> &lt; <em>r</em><sub>1</sub>) the second derived group, and so on. When they are so chosen the constants <em>c</em><sub><em>ijs</em></sub> are clearly such that if <em>r</em><sub><em>p</em></sub> &lt; <em>i</em> &lt; <em>r</em><sub><em>p</em>+1</sub>, <em>r</em><sub><em>q</em></sub> &lt; <em>j</em> &lt; <em>r</em><sub><em>q</em>+1</sub>, <em>p</em> &gt; <em>q</em>, then <em>c</em><sub><em>ijs</em></sub> vanishes unless <em>s</em> &lt; <em>r</em><sub><em>p</em>+1</sub>.</p>
+<p>In particular the generating operations may be chosen so that <em>c</em><sub><em>ijs</em></sub> vanishes unless <em>s</em> is equal to or less than the smaller of the two numbers <em>i</em>, <em>j</em>; and conversely, if the <em>c</em>’s satisfy these relations, the group is integrable.</p>
+<p>A simple group, as already defined, is one which has no self-conjugate subgroup. It is a remarkable fact that the determination of all distinct types of simple continuous groups has been made, for in the case of discontinuous groups and groups of finite order this is far from being the case. Lie has</p>
+<h3>Simple groups.</h3>
+<p>demonstrated the existence of four great classes of simple groups:— (i.) The groups simply isomorphic with the general projective group in space of <em>n</em> dimensions. Such a group is defined analytically as the totality of the transformations of the form</p>
+<table>
+<thead>
+<tr>
+<th><em>x</em>′<sub><em>s</em></sub> =</th>
+<th><em>a</em><sub><em>s</em></sub>, <sub>1</sub><em>x</em><sub>1</sub> + <em>a</em><sub><em>s</em></sub>, <sub>2</sub><em>x</em><sub>2</sub> + ... + <em>a</em><sub><em>s</em></sub>, <sub><em>n</em></sub><em>x</em><sub><em>n</em></sub> + <em>a</em><sub><em>s</em>, <em>n</em> + 1</sub></th>
+<th>, (<em>s</em> = 1, 2, ..., <em>n</em>),</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>x</em>′<sub><em>s</em></sub> =</td>
+<td><em>a</em><sub><em>n</em>+1</sub>, <sub>1</sub><em>x</em><sub>1</sub> + <em>a</em><sub><em>n</em>+1</sub>, <sub>2</sub><em>x</em><sub>2</sub> + ... + <em>a</em><sub><em>n</em>+1</sub>, <sub><em>n</em></sub><em>x</em><sub><em>n</em></sub> + 1</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>where the <em>a</em>’s are parameters. The order of this group is clearly <em>n</em>(<em>n</em> + 2).</p>
+<p>(ii.) The groups simply isomorphic with the totality of the projective transformations which transform a non-special linear complex in space of 2<em>n</em> − 1 dimensions with itself. The order of this group is <em>n</em>(2<em>n</em> + 1).</p>
+<p>(iii.) and (iv.) The groups simply isomorphic with the totality of the projective transformations which change a quadric of non-vanishing discriminant into itself. These fall into two distinct classes of types according as <em>n</em> is even or odd. In either case the order is ½<em>n</em>(<em>n</em> + 1). The case <em>n</em> = 3 forms an exception in which the corresponding group is not simple. It is also to be noticed that a cyclical group is a simple group, since it has no continuous self-conjugate subgroup distinct from itself.</p>
+<p>W. K. J. Killing and E. J. Cartan have separately proved that outside these four great classes there exist only five distinct types of simple groups, whose orders are 14, 52, 78, 133 and 248; thus completing the enumeration of all possible types.</p>
+<p>To prevent any misapprehension as to the bearing of these very general results, it is well to point out explicitly that there are no limitations on the parameters of a continuous group as it has been defined above. They are to be regarded as taking in general complex values. If in the finite equations of a continuous group the imaginary symbol does not explicitly occur, the finite equations will usually define a group (in the general sense of the original definition) when both parameters and variables are limited to real values. Such a group is, in a certain sense, a continuous group; and such groups have been considered shortly by Lie (cf. Lie-Engel, iii. 360-392), who calls them <em>real</em> continuous groups. To these real continuous groups the above statement as to the totality of simple groups does not apply; and indeed, in all probability, the number of types of <em>real</em> simple continuous groups admits of no such complete enumeration. The effect of limitation to real transformations may be illustrated by considering the groups of projective transformations which change</p>
+<p><em>x</em><sup>2</sup> + <em>y</em><sup>2</sup> + <em>z</em><sup>2</sup> − 1 = 0 and <em>x</em><sup>2</sup> + <em>y</em><sup>2</sup> − <em>z</em><sup>2</sup> − 1 = 0</p>
+<p>respectively into themselves. Since one of these quadrics is changed into the other by the imaginary transformation</p>
+<p><em>x</em>′ = <em>x</em>, <em>y</em> ′ = <em>y</em>, <em>z</em>′ = <em>z</em>√ (−1), the general continuous groups which transform the two quadrics respectively into themselves are simply isomorphic. This is not, however, the case for the <em>real</em> continuous groups. In fact, the second quadric has two real sets of generators; and therefore the real group which transforms it into itself has two self-conjugate subgroups, either of which leaves unchanged each of one set of generators. The first quadric having imaginary generators, no such self-conjugate subgroups can exist for the real group which transforms it into itself; and this real group is in fact simple.</p>
+<p>Among the groups isomorphic with a given continuous group there is one of special importance which is known as the <em>adjunct</em> group. This is a homogeneous linear group in a number of variables equal to the order of the group, whose infinitesimal operations are defined by the relations</p>
+<h3>The adjunct group.</h3>
+<table>
+<thead>
+<tr>
+<th>X<sub><em>i</em></sub> = Σ<em>i</em>, <em>s</em> <em>c</em><sub><em>ijs</em></sub> <em>x</em><sub><em>i</em></sub></th>
+<th>∂</th>
+<th>, (<em>j</em> = 1, 2, ..., <em>r</em>),</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>X<sub><em>i</em></sub> = Σ<em>i</em>, <em>s</em> <em>c</em><sub><em>ijs</em></sub> <em>x</em><sub><em>i</em></sub></td>
+<td>∂<em>x</em><sub><em>s</em></sub></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>where <em>c</em><sub><em>ijs</em></sub> are the often-used constants, which give the combinants of the infinitesimal operations in terms of the infinitesimal operations themselves.</p>
+<p>That the <em>r</em> infinitesimal operations thus defined actually generate a group isomorphic with the given group is verified by forming their combinants. It is thus found that (X<sub><em>p</em></sub>X<sub><em>q</em></sub>) = Σ<em>s</em> <em>c</em><sub><em>pqs</em></sub>X<sub><em>s</em></sub>. The X’s, however, are not necessarily linearly independent. In fact, the sufficient condition that Σ<em>j</em> <em>a</em><sub><em>j</em></sub>X<sub><em>j</em></sub> should be identically zero is that Σ<em>j</em> <em>a</em><sub><em>j</em></sub><em>c</em><sub><em>ijs</em></sub> should vanish for all values of <em>i</em> and <em>s</em>. Hence if the equations Σ<em>j</em> <em>a</em><sub><em>j</em></sub><em>c</em><sub><em>ijs</em></sub> = 0 for all values of <em>i</em> and <em>s</em> have <em>r</em> ′ linearly independent solutions, only <em>r</em> − <em>r</em> ′ of the X’s are linearly independent, and the isomorphism of the two groups is multiple. If Y<sub>1</sub>, Y<sub>2</sub>, ..., Y<sub><em>r</em></sub> are the infinitesimal operations of the given group, the equations</p>
+<p>Σ<em>j</em> <em>a</em><sub><em>j</em></sub><em>c</em><sub><em>ijs</em></sub> = 0, (<em>s</em>, <em>i</em> = 1, 2, ..., <em>r</em>)</p>
+<p>express the condition that the operations of the cyclical group generated by Σ<em>j</em> <em>a</em><sub><em>j</em></sub>Y<sub><em>i</em></sub> should be permutable with every operation of the group; in other words, that they should be self-conjugate operations. In the case supposed, therefore, the given group contains a subgroup of order <em>r</em> ′ each of whose operations is self-conjugate. The adjunct group of a given group will therefore be simply isomorphic with the group, unless the latter contains self-conjugate operations; and when this is the case the order of the adjunct will be less than that of the given group by the order of the subgroup formed of the self-conjugate operations.</p>
+<p>We have been thus far mainly concerned with the abstract theory of continuous groups, in which no distinction is made between two simply isomorphic groups. We proceed to discuss the classification and theory of groups when their form is regarded as essential; and this is a return</p>
+<h3>Continuous groups of the line of the plane, and of three-dimensional space.</h3>
+<p>to a more geometrical point of view. It is natural to begin with the projective groups, which are the simplest in form and at the same time are of supreme importance in geometry. The general projective group of the straight line is the group of order three given by</p>
+<table>
+<thead>
+<tr>
+<th><em>x</em>′ =</th>
+<th><em>ax</em> + <em>b</em></th>
+<th>,</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>x</em>′ =</td>
+<td><em>cx</em> + <em>d</em> ′</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>where the parameters are the ratios of <em>a</em>, <em>b</em>, <em>c</em>, <em>d</em>. Since</p>
+<table>
+<thead>
+<tr>
+<th><em>x</em>′<sub>3</sub> − <em>x</em>′<sub>2</sub></th>
+<th>·</th>
+<th><em>x</em>′ − <em>x</em>′<sub>1</sub></th>
+<th>=</th>
+<th><em>x</em><sub>3</sub> − <em>x</em><sub>2</sub></th>
+<th>·</th>
+<th><em>x</em> − <em>x</em><sub>1</sub></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>x</em>′<sub>3</sub> − <em>x</em>′<sub>1</sub></td>
+<td>·</td>
+<td><em>x</em>′ − <em>x</em>′<sub>2</sub></td>
+<td>=</td>
+<td><em>x</em><sub>3</sub> − <em>x</em><sub>1</sub></td>
+<td>·</td>
+<td><em>x</em> − <em>x</em><sub>2</sub></td>
+</tr>
+</tbody>
+</table>
+<p>is an operation of the above form, the group is triply transitive. Every subgroup of order two leaves one point unchanged, and all such subgroups are conjugate. A cyclical subgroup leaves either two distinct points or two coincident points unchanged. A subgroup which either leaves two points unchanged or interchanges them is an example of a “mixed” group.</p>
+<p>The analysis of the general projective group must obviously increase very rapidly in complexity, as the dimensions of the space to which it applies increase. This analysis has been completely carried out for the projective group of the plane, with the result of showing that there are thirty distinct types of subgroup. Excluding the general group itself, every one of these leaves either a point, a line, or a conic section unaltered. For space of three dimensions Lie has also carried out a similar investigation, but the results are extremely complicated. One general result of great importance at which Lie arrives in this connexion is that every projective group in space of three dimensions, other than the general group, leaves either a point, a curve, a surface or a linear complex unaltered.</p>
+<p>Returning now to the case of a single variable, it can be shown that any finite continuous group in one variable is either cyclical or of order two or three, and that by a suitable transformation any such group may be changed into a projective group.</p>
+<p>The genesis of an infinite as distinguished from a finite continuous group may be well illustrated by considering it in the case of a single variable. The infinitesimal operations of the projective group in one variable are <em>d</em>/<em>dx</em>, <em>x**d</em>/<em>dx</em>, <em>x</em><sup>2</sup><em>d</em>/<em>dx</em>. If these combined with <em>x</em><sup>3</sup><em>d</em>/<em>dx</em> be taken as infinitesimal operations from which to generate a continuous group among the infinitesimal operations of the group, there must occur the combinant of <em>x</em><sup>2</sup><em>d</em>/<em>dx</em> and <em>x</em><sup>3</sup><em>d</em>/<em>dx</em>. This is <em>x</em><sup>4</sup><em>d</em>/<em>dx</em>. The combinant of this and <em>x</em><sup>2</sup><em>d</em>/<em>dx</em> is 2<em>x</em><sup>5</sup><em>d</em>/<em>dx</em> and so on. Hence <em>x</em><sup><em>r</em></sup><em>d</em>/<em>dx</em>, where <em>r</em> is any positive integer, is an infinitesimal operation of the group. The general infinitesimal operation of the group is therefore ƒ(<em>x</em>)<em>d</em>/<em>dx</em>, where ƒ(x) is an arbitrary integral function of <em>x</em>.</p>
+<p>In the classification of the groups, projective or non-projective of two or more variables, the distinction between primitive and imprimitive groups immediately presents itself. For groups of the plane the following question arises. Is there or is there not a singly-infinite family of curves ƒ(<em>x</em>, <em>y</em> ) = C, where C is an arbitrary constant such that every operation of the group interchanges the curves of the family among themselves? In accordance with the previously given definition of imprimitivity, the group is called imprimitive or primitive according as such a set exists or not. In space of three dimensions there are two possibilities; namely, there may either be a singly infinite system of surfaces F(<em>x</em>, <em>y</em>, <em>z</em>) = C, which are interchanged among themselves by the operations of the group; or there may be a doubly-infinite system of curves G(<em>x</em>, <em>y</em>, <em>z</em>) = <em>a</em>, H(<em>x</em>, <em>y</em>, <em>z</em>) = <em>b</em>, which are so interchanged.</p>
+<p>In regard to primitive groups Lie has shown that any primitive group of the plane can, by a suitably chosen transformation, be transformed into one of three definite types of projective groups; and that any primitive group of space of three dimensions can be transformed into one of eight definite types, which, however, cannot all be represented as projective groups in three dimensions.</p>
+<p>The results which have been arrived at for imprimitive groups in two and three variables do not admit of any such simple statement.</p>
+<p>We shall now explain the conception of contact-transformations and groups of contact-transformations. This conception, like that of continuous groups, owes its origin to</p>
+<h3>Contact transformations.</h3>
+<p>Lie. From a purely analytical point of view a contact-transformation may be defined as a point-transformation in 2<em>n</em> + 1 variables, <em>z</em>, <em>x</em><sub>1</sub>, <em>x</em><sub>2</sub>, . . ., <em>x</em><sub><em>n</em></sub>, <em>p</em><sub>1</sub>, <em>p</em><sub>2</sub>, . . ., <em>p</em><sub><em>n</em></sub> which leaves unaltered the equation <em>dz</em> − <em>p</em><sub>1</sub><em>dx</em><sub>1</sub> − <em>p</em><sub>2</sub><em>dx</em><sub>2</sub> − . . . − <em>p</em><sub><em>n</em></sub><em>dx</em><sub><em>n</em></sub> = 0. Such a definition as this, however, gives no direct clue to the geometrical properties of the transformation, nor does it explain the name given.</p>
+<p>In dealing with contact-transformations we shall restrict ourselves to space of two or of three dimensions; and it will be necessary to begin with some purely geometrical considerations. An infinitesimal surface-element in space of three dimensions is completely specified, apart from its size, by its position and orientation. If <em>x</em>, <em>y</em>, <em>z</em> are the co-ordinates of some one point of the element, and if <em>p</em>, <em>q</em>, −1 give the ratios of the direction-cosines of its normal, <em>x</em>, <em>y</em>, <em>z</em>, <em>p</em>, <em>q</em> are five quantities which completely specify the element. There are, therefore, ∞<sup>5</sup> surface elements in three-dimensional space. The surface-elements of a surface form a system of ∞<sup>2</sup> elements, for there are ∞<sup>2</sup> points on the surface, and at each a definite surface-element. The surface-elements of a curve form, again, a system of ∞<sup>2</sup> elements, for there are ∞<sup>1</sup> points on the curve, and at each ∞<sup>1</sup> surface-elements containing the tangent to the curve at the point. Similarly the surface-elements which contain a given point clearly form a system of ∞<sup>2</sup> elements. Now each of these systems of ∞<sup>2</sup> surface-elements has the property that if (<em>x</em>, <em>y</em>, <em>z</em>, <em>p</em>, <em>q</em>) and (<em>x</em> + <em>dx</em>, <em>y</em> + <em>dy</em>, <em>z</em> + <em>dz</em>, <em>p</em> + <em>d</em>p, <em>q</em> + <em>dq</em>) are consecutive elements from any one of them, then <em>dz</em> − <em>pdx</em> − <em>qdy</em> = 0. In fact, for a system of the first kind <em>dx</em>, <em>dy</em>, <em>dz</em> are proportional to the direction-cosines of a tangent line at a point of the surface, and <em>p</em>, <em>q</em>, −1 are proportional to the direction-cosines of the normal. For a system of the second kind <em>dx</em>, <em>dy</em>, <em>dz</em> are proportional to the direction-cosines of a tangent to the curve, and <em>p</em>, <em>q</em>, −1 give the direction-cosines of the normal to a plane touching the curve; and for a system of the third kind <em>dx</em>, <em>dy</em>, <em>dz</em> are zero. Now the most general way in which a system of ∞<sup>2</sup> surface-elements can be given is by three independent equations between <em>x</em>, <em>y</em>, <em>z</em>, <em>p</em> and q. If these equations do not contain <em>p</em>, <em>q</em>, they determine one or more (a finite number in any case) points in space, and the system of surface-elements consists of the elements containing these points; <em>i.e.</em> it consists of one or more systems of the third kind.</p>
+<p>If the equations are such that two distinct equations independent of <em>p</em> and <em>q</em> can be derived from them, the points of the system of surface-elements lie on a curve. For such a system the equation <em>dz</em> − <em>pdx</em> − <em>qdy</em> = 0 will hold for each two consecutive elements only when the plane of each element touches the curve at its own point.</p>
+<p>If the equations are such that only one equation independent of <em>p</em> and <em>q</em> can be derived from them, the points of the system of surface-elements lie on a surface. Again, for such a system the equation <em>dz</em> − <em>pdx</em> − <em>qdy</em> = 0 will hold for each two consecutive elements only when each element touches the surface at its own point. Hence, when all possible systems of ∞<sup>2</sup> surface-elements in space are considered, the equation <em>dz</em> − <em>pdx</em> − <em>qdy</em> = 0 is characteristic of the three special types in which the elements belong, in the sense explained above, to a point or a curve or a surface.</p>
+<p>Let us consider now the geometrical bearing of any transformation <em>x</em>′ = ƒ<sub>1</sub>(<em>x</em>, <em>y</em>, <em>z</em>, <em>p</em>, <em>q</em>), . . ., <em>q</em>′ = ƒ<sub>5</sub>(<em>x</em>, <em>y</em>, <em>z</em>, <em>p</em>, <em>q</em>), of the five variables. It will interchange the surface-elements of space among themselves, and will change any system of ∞<sup>2</sup> elements into another system of ∞<sup>2</sup> elements. A special system, <em>i.e.</em> a system which belongs to a point, curve or surface, will not, however, in general be changed into another special system. The necessary and sufficient condition that a special system should always be changed into a special system is that the equation <em>dz</em>′ − <em>p</em>′<em>dx</em>′ − <em>q</em>′<em>dy</em> ′ = 0 should be a consequence of the equation <em>dz</em> − <em>pdx</em> − <em>qdy</em> = 0; or, in other words, that this latter equation should be invariant for the transformation.</p>
+<p>When this condition is satisfied the transformation is such as to change the surface-elements of a surface in general into surface-elements of a surface, though in particular cases they may become the surface-elements of a curve or point; and similar statements may be made with respect to a curve or point. The transformation is therefore a veritable geometrical transformation in space of three dimensions. Moreover, two special systems of surface-elements which have an element in common are transformed into two new special systems with an element in common. Hence two curves or surfaces which touch each other are transformed into two new curves or surfaces which touch each other. It is this property which leads to the transformations in question being called contact-transformations. It will be noticed that an ordinary point-transformation is always a contact-transformation, but that a contact-transformation (in space of <em>n</em> dimensions) is not in general a point-transformation (in space of <em>n</em> dimensions), though it may always be regarded as a point-transformation in space of 2<em>n</em> + 1 dimensions. In the analogous theory for space of two dimensions a line-element, defined by (<em>x</em>, <em>y</em>, <em>p</em>), where 1 : <em>p</em> gives the direction-cosines of the line, takes the place of the surface-element; and a transformation of <em>x</em>, <em>y</em> and <em>p</em> which leaves the equation <em>dy</em> − <em>pdx</em> = 0 unchanged transforms the ∞<sup>1</sup> line-elements, which belong to a curve, into ∞<sup>1</sup> line-elements which again belong to a curve; while two curves which touch are transformed into two other curves which touch.</p>
+<p>One of the simplest instances of a contact-transformation that can be given is the transformation by reciprocal polars. By this transformation a point P and a plane <em>p</em> passing through it are changed into a plane <em>p</em>′ and a point P′ upon it; <em>i.e.</em> the surface-element defined by P, <em>p</em> is changed into a definite surface-element defined by P′, <em>p</em>′. The totality of surface-elements which belong to a (non-developable) surface is known from geometrical considerations to be changed into the totality which belongs to another (non-developable) surface. On the other hand, the totality of the surface-elements which belong to a curve is changed into another set which belong to a developable. The analytical formulae for this transformation, when the reciprocation is effected with respect to the paraboloid <em>x</em><sup>2</sup> + <em>y</em><sup>2</sup> − 2<em>z</em> = 0, are <em>x</em>′ = <em>p</em>, <em>y</em> ′ = <em>q</em>, <em>z</em>′ = <em>px</em> + <em>qy</em> − <em>z</em>, <em>p</em>′ = <em>x</em>, <em>q</em>′ = <em>y</em>. That this is, in fact, a contact-transformation is verified directly by noticing that</p>
+<p><em>dz</em>′ − <em>p</em>′<em>dx</em>′ − <em>q</em>′<em>dy</em> ′ = −<em>d</em> (<em>z</em> − <em>px</em> − <em>qy</em> ) − <em>xdp</em> − <em>ydq</em> = −(<em>dz</em> − <em>pdx</em> − <em>qdy</em> ).</p>
+<p>A second simple example is that in which every surface-element is displaced, without change of orientation, normal to itself through a constant distance <em>t</em>. The analytical equations in this case are easily found in the form</p>
+<table>
+<thead>
+<tr>
+<th><em>x</em>′ = <em>x</em> +</th>
+<th><em>pt</em></th>
+<th>,   <em>y</em> ′ = <em>y</em> +</th>
+<th><em>qt</em></th>
+<th>,   <em>z</em>′ = <em>z</em> −</th>
+<th><em>t</em></th>
+<th>,</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>x</em>′ = <em>x</em> +</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><msup><mi>p</mi><mn>2</mn></msup><mo>+</mo><msup><mi>q</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{(1 + p^2 + q^2)}</annotation></semantics></math></td>
+<td>,   <em>y</em> ′ = <em>y</em> +</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><msup><mi>p</mi><mn>2</mn></msup><mo>+</mo><msup><mi>q</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{(1 + p^2 + q^2)}</annotation></semantics></math></td>
+<td>,   <em>z</em>′ = <em>z</em> −</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><msup><mi>p</mi><mn>2</mn></msup><mo>+</mo><msup><mi>q</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{(1 + p^2 + q^2)}</annotation></semantics></math></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><em>p</em>′ = <em>q</em>, <em>q</em>′ = <em>q</em>.</p>
+<p>That this is a contact-transformation is seen geometrically by noticing that it changes a surface into a parallel surface. Every point is changed by it into a sphere of radius <em>t</em>, and when <em>t</em> is regarded as a parameter the equations define a cyclical group of contact-transformations.</p>
+<p>The formal theory of continuous groups of contact-transformations is, of course, in no way distinct from the formal theory of continuous groups in general. On what may be called the geometrical side, the theory of groups of contact-transformations has been developed with very considerable detail in the second volume of Lie-Engel.</p>
+<p>To the manifold applications of the theory of continuous groups in various branches of pure and applied mathematics it is impossible here to refer in any detail. It must suffice to indicate a few of them very briefly. In some of the older theories a new point of view is obtained which</p>
+<h3>Applications of the theory of continuous groups.</h3>
+<p>presents the results in a fresh light, and suggests the natural generalization. As an example, the theory of the invariants of a binary form may be considered. If in the form ƒ = <em>a</em><sub>0</sub><em>x</em><sup><em>n</em></sup> + <em>na</em><sub>1</sub><em>x</em><sup><em>n</em>−1</sup><em>y</em> + ... + <em>a</em><sub><em>n</em></sub><em>y</em> <sup><em>n</em></sup>, the variables be subjected to a homogeneous substitution</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mi>′</mi><mo>=</mo><mi>α</mi><mi>x</mi><mo>+</mo><mi>β</mi><mi>y</mi><mo>,</mo><mi>y</mi><mi>′</mi><mo>=</mo><mi>γ</mi><mi>x</mi><mo>+</mo><mi>δ</mi><mi>y</mi><mo>,</mo></mrow><annotation encoding="application/x-tex">
+x′ = αx + βy, y ′ = γx + δy,
+</annotation></semantics></math></p>
+<p>and if the coefficients in the new form be represented by accenting the old coefficients, then</p>
+<table>
+<thead>
+<tr>
+<th><em>a</em>′<sub>0</sub> = <em>a</em><sub>0</sub>α<sup><em>n</em></sup> + <em>a</em><sub>1</sub><em>n</em>α<sup><em>n</em>−1</sup>γ + . . . + <em>a</em><sub><em>n</em></sub>γ<sup><em>n</em></sup>, <em>a</em>′<sub>1</sub> = <em>a</em><sub>0</sub>α<sup><em>n</em>−1</sup>β + <em>a</em><sub>1</sub> {(<em>n</em>−1) α<sup><em>n</em>−2</sup>βγ + α<sup><em>n</em>−1</sup>δ} + . . . + <em>a</em><sub><em>n</em></sub>γ<sup><em>n</em>−1</sup>δ,  ·      ·      ·      ·      ·      · <em>a</em>′<sub><em>n</em></sub> = <em>a</em><sub>0</sub>β<sup><em>n</em></sup> + <em>a</em><sub>1</sub><em>n</em>β<sup><em>n</em>−1</sup>δ + . . . + <em>a</em><sub><em>n</em></sub>δ<sup><em>n</em></sup>;</th>
+<th>}</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+<p>(ii.)</p>
+<p>and this is a homogeneous linear substitution performed on the coefficients. The totality of the substitutions, (i.), for which αδ − βγ = 1, constitutes a continuous group of order 3, which is generated by the two infinitesimal transformations <em>y</em>(∂/∂<em>x</em>) and <em>x</em>(∂/∂<em>y</em> ). Hence with the same limitations on α, β, γ, δ the totality of the substitutions (ii.) forms a simply isomorphic continuous group of order 3, which is generated by the two infinitesimal transformations</p>
+<table>
+<thead>
+<tr>
+<th><em>a</em><sub>0</sub></th>
+<th>∂</th>
+<th>+ 2<em>a</em><sub>1</sub></th>
+<th>∂</th>
+<th>+ 3<em>a</em><sub>1</sub></th>
+<th>∂</th>
+<th>+ . . . + <em>na</em><sub><em>n</em> − 1</sub></th>
+<th>∂</th>
+<th>,</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>a</em><sub>0</sub></td>
+<td>∂<em>a</em><sub>1</sub></td>
+<td>+ 2<em>a</em><sub>1</sub></td>
+<td>∂<em>a</em><sub>2</sub></td>
+<td>+ 3<em>a</em><sub>1</sub></td>
+<td>∂<em>a</em><sub>3</sub></td>
+<td>+ . . . + <em>na</em><sub><em>n</em> − 1</sub></td>
+<td>∂<em>a</em><sub><em>n</em></sub></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>and</p>
+<table>
+<thead>
+<tr>
+<th><em>na</em><sub>1</sub></th>
+<th>∂</th>
+<th>+ (<em>n</em> − 1)<em>a</em><sub>2</sub></th>
+<th>∂</th>
+<th>+ (<em>n</em> − 2)<em>a</em><sub>3</sub></th>
+<th>∂</th>
+<th>+ . . . + <em>a</em><sub><em>u</em></sub></th>
+<th>∂</th>
+<th>.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>na</em><sub>1</sub></td>
+<td>∂<em>a</em><sub>0</sub></td>
+<td>+ (<em>n</em> − 1)<em>a</em><sub>2</sub></td>
+<td>∂<em>a</em><sub>1</sub></td>
+<td>+ (<em>n</em> − 2)<em>a</em><sub>3</sub></td>
+<td>∂<em>a</em><sub>2</sub></td>
+<td>+ . . . + <em>a</em><sub><em>u</em></sub></td>
+<td>∂<em>a</em><sub><em>u</em>−1</sub></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>The invariants of the binary form, <em>i.e.</em> those functions of the coefficients which are unaltered by all homogeneous substitutions on <em>x</em>, <em>y</em> of determinant unity, are therefore identical with the functions of the coefficients which are invariant for the continuous group generated by the two infinitesimal operations last written. In other words, they are given by the common solutions of the differential equations</p>
+<table>
+<thead>
+<tr>
+<th><em>a</em><sub>0</sub></th>
+<th>∂ƒ</th>
+<th>+ 2<em>a</em><sub>1</sub></th>
+<th>∂ƒ</th>
+<th>+ 3<em>a</em><sub>2</sub></th>
+<th>∂ƒ</th>
+<th>+ . . . = 0,</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>a</em><sub>0</sub></td>
+<td>∂<em>a</em><sub>1</sub></td>
+<td>+ 2<em>a</em><sub>1</sub></td>
+<td>∂<em>a</em><sub>1</sub></td>
+<td>+ 3<em>a</em><sub>2</sub></td>
+<td>∂<em>a</em><sub>2</sub></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th><em>na</em><sub>1</sub></th>
+<th>∂ƒ</th>
+<th>+ (<em>n</em> − 1)<em>a</em><sub>2</sub></th>
+<th>∂ƒ</th>
+<th>+ (<em>n</em> − 2)<em>a</em><sub>3</sub></th>
+<th>∂ƒ</th>
+<th>+ . . . = 0.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>na</em><sub>1</sub></td>
+<td>∂<em>a</em><sub>0</sub></td>
+<td>+ (<em>n</em> − 1)<em>a</em><sub>2</sub></td>
+<td>∂<em>a</em><sub>1</sub></td>
+<td>+ (<em>n</em> − 2)<em>a</em><sub>3</sub></td>
+<td>∂<em>a</em><sub>2</sub></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Both this result and the method by which it is arrived at are well known, but the point of view by which we pass from the transformation group of the variables to the isomorphic transformation group of the coefficients, and regard the invariants as invariants rather of the group than of the forms, is a new and a fruitful one.</p>
+<p>The general theory of curvature of curves and surfaces may in a similar way be regarded as a theory of their invariants for the group of motions. That something more than a mere change of phraseology is here implied will be evident in dealing with minimum curves, <em>i.e.</em> with curves such that at every point of them <em>dx</em><sup>2</sup> + <em>dy</em><sup>2</sup> + <em>dz</em><sup>2</sup> = 0. For such curves the ordinary theory of curvature has no meaning, but they nevertheless have invariant properties in regard to the group of motions.</p>
+<p>The curvature and torsion of a curve, which are invariant for all transformations by the group of motions, are special instances of what are known as <em>differential invariants</em>. If ξ(∂/∂<em>x</em>) + η(∂/∂<em>y</em>) is the general infinitesimal transformation of a group of point-transformations in the plane, and if <em>y</em><sub>1</sub>, <em>y</em><sub>2</sub>, . . . represent the successive differential coefficients of <em>y</em>, the infinitesimal transformation may be written in the extended form</p>
+<table>
+<thead>
+<tr>
+<th>ξ</th>
+<th>∂</th>
+<th>+ η</th>
+<th>∂</th>
+<th>+ η<sub>1</sub></th>
+<th>∂</th>
+<th>+ η<sub>2</sub></th>
+<th>∂</th>
+<th>+ . . .</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ξ</td>
+<td>∂<em>x</em></td>
+<td>+ η</td>
+<td>∂<em>y</em></td>
+<td>+ η<sub>1</sub></td>
+<td>∂<em>y</em><sub>1</sub></td>
+<td>+ η<sub>2</sub></td>
+<td>∂<em>y</em><sub>2</sub></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>where η<sub>1</sub>δ<em>t</em>, η<sub>2</sub>δ<em>t</em>, . . . are the increments of <em>y</em><sub>1</sub>, <em>y</em><sub>2</sub>, . . .. By including a sufficient number of these variables the group must be intransitive in them, and must therefore have one or more invariants. Such invariants are known as differential invariants of the original group, being necessarily functions of the differential coefficients of the original variables. For groups of the plane it may be shown that not more than two of these differential invariants are independent, all others being formed from these by algebraical processes and differentiation. For groups of point-transformations in more than two variables there will be more than one set of differential invariants. For instance, with three variables, one may be regarded as independent and the other two as functions of it, or two as independent and the remaining one as a function. Corresponding to these two points of view, the differential invariants for a curve or for a surface will arise.</p>
+<p>If a differential invariant of a continuous group of the plane be equated to zero, the resulting differential equation remains unaltered when the variables undergo any transformation of the group. Conversely, if an ordinary, differential equation ƒ(<em>x</em>, <em>y</em>, <em>y</em><sub>1</sub>, <em>y</em><sub>2</sub>, . . .) = 0 admits the transformations of a continuous group, <em>i.e.</em> if the equation is unaltered when <em>x</em> and <em>y</em> undergo any transformation of the group, then ƒ(<em>x</em>, <em>y</em>, <em>y</em><sub>1</sub>, <em>y</em><sub>2</sub>, . . .) or some multiple of it must be a differential invariant of the group. Hence it must be possible to find two independent differential invariants α, β of the group, such that when these are taken as variables the differential equation takes the form F(α, β, <em>d</em>β/<em>d</em>α, <em>d</em><sup>2</sup>β/<em>d</em>α<sup>2</sup>, . . .) = 0. This equation in α, β will be of lower order than the original equation, and in general simpler to deal with. Supposing it solved in the form β = φ(α), where for α, β their values in terms of <em>x</em>, <em>y</em>, <em>y</em><sub>1</sub>, <em>y</em><sub>2</sub>, . . . are written, this new equation, containing arbitrary constants, is necessarily again of lower order than the original equation. The integration of the original equation is thus divided into two steps. This will show how, in the case of an ordinary differential equation, the fact that the equation admits a continuous group of transformations may be taken advantage of for its integration.</p>
+<p>The most important of the applications of continuous groups are to the theory of systems of differential equations, both ordinary and partial; in fact, Lie states that it was with a view to systematizing and advancing the general theory of differential equations that he was led to the development of the theory of continuous groups. It is quite impossible here to give any account of all that Lie and his followers have done in this direction. An entirely new mode of regarding the problem of the integration of a differential equation has been opened up, and in the classification that arises from it all those apparently isolated types of equations which in the older sense are said to be integrable take their proper place. It may, for instance, be mentioned that the question as to whether Monge’s method will apply to the integration of a partial differential equation of the second order is shown to depend on whether or not a contact-transformation can be found which will reduce the equation to either ∂<sup>2</sup><em>z</em>/∂<em>x</em><sup>2</sup> = 0 or ∂<sup>2</sup><em>z</em>/∂<em>x</em>∂<em>y</em> = 0. It is in this direction that further advance in the theory of partial differential equations must be looked for. Lastly, it may be remarked that one of the most thorough discussions of the axioms of geometry hitherto undertaken is founded entirely upon the theory of continuous groups.</p>
+<p><em>Discontinuous Groups</em>.</p>
+<p>We go on now to the consideration of discontinuous groups. Although groups of finite order are necessarily contained under this general head, it is convenient for many reasons to deal with them separately, and it will therefore be assumed in the present section that the number of operations in the group is not finite. Many large classes of discontinuous groups have formed the subject of detailed investigation, but a general formal theory of discontinuous groups can hardly be said to exist as yet. It will thus be obvious that in considering discontinuous groups it is necessary to proceed on different lines from those followed with continuous groups, and in fact to deal with the subject almost entirely by way of example.</p>
+<p>The consideration of a discontinuous group as arising from a set of independent generating operations suggests a purely abstract point of view in which any two simply isomorphic groups are indistinguishable. The number of generating operations may be either finite or infinite, but the former case alone</p>
+<h3>Generating operations.</h3>
+<p>will be here considered. Suppose then that S<sub>1</sub>, S<sub>2</sub>, . . ., S<sub><em>n</em></sub> is a set of independent operations from which a group G is generated. The general operation of the group will be represented by the symbol Sα<em>a</em>Sβ<em>b</em> . . . Sδ<em>d</em> , or Σ, where <em>a</em>, <em>b</em>, . . ., <em>d</em> are chosen from 1, 2, . . ., <em>n</em>, and α, β, . . ., δ are any positive or negative integers. It may be assumed that no two successive suffixes in Σ are the same, for if <em>b</em> = <em>a</em>, then Sα<em>a</em>Sβ<em>b</em> may be replaced by Sα+β<em>a</em>. If there are no relations connecting the generating operations and the identical operation, every distinct symbol Σ represents a distinct operation of the group. For if Σ = Σ<sub>1</sub>, or Sα<em>a</em>Sβ<em>b</em> . . . Sδ<em>d</em> = Sα<sub>1</sub><em>a</em><sub>1</sub>Sβ<sub>1</sub><em>b</em><sub>1</sub> . . . Sδ<sub>1</sub><em>d</em><sub>1</sub>, then S−δ<sub>1</sub><em>d</em><sub>1</sub> . . . S−β<sub>1</sub><em>b</em><sub>1</sub>S−α<sub>1</sub><em>a</em><sub>1</sub>Sα<em>a</em>Sβ<em>b</em> . . . Sδ<em>d</em> = 1; and unless <em>a</em> = <em>a</em><sub>1</sub>, <em>b</em> = <em>b</em><sub>1</sub>, . . ., α = α<sub>1</sub>, β = β<sub>1</sub>, . . ., this is a relation connecting the generating operations.</p>
+<p>Suppose now that T<sub>1</sub>, T<sub>2</sub>, . . . are operations of G, and that H is that self-conjugate subgroup of G which is generated by T<sub>1</sub>, T<sub>2</sub>, . . . and the operations conjugate to them. Then, of the operations that can be formed from S<sub>1</sub>, S<sub>2</sub>, . . ., S<sub><em>n</em></sub>, the set ΣH, and no others, reduce to the same operation Σ when the conditions T<sub>1</sub> = 1, T<sub>2</sub> = 1, . . . are satisfied by the generating operations. Hence the group which is generated by the given operations, when subjected to the conditions just written, is simply isomorphic with the factor-group G/H. Moreover, this is obviously true even when the conditions are such that the generating operations are no longer independent. Hence any discontinuous group may be defined abstractly, that is, in regard to the laws of combination of its operations apart from their actual form, by a set of generating operations and a system of relations connecting them. Conversely, when such a set of operations and system of relations are given arbitrarily they define in abstract form a single discontinuous group. It may, of course, happen that the group so defined is a group of finite order, or that it reduces to the identical operation only; but in regard to the general statement these will be particular and exceptional cases.</p>
+<p>An operation of a discontinuous group must necessarily be specified analytically by a system of equations of the form</p>
+<p><em>x</em>′<sub><em>s</em></sub> = ƒ<sub><em>s</em></sub> (<em>x</em><sub>1</sub>, <em>x</em><sub>2</sub>, . . ., <em>x</em><sub><em>n</em></sub>; <em>a</em><sub>1</sub>, <em>a</em><sub>2</sub>, . . ., <em>a</em><sub><em>r</em></sub>), (<em>s</em> = 1, 2, . . ., <em>n</em>), and the different operations of the group will be given by different sets of values of the parameters <em>a</em><sub>1</sub>, <em>a</em><sub>2</sub>, . . ., <em>a</em><sub><em>r</em></sub>. No one of these parameters is susceptible of continuous variations, but at least one must be capable of taking a number of values which is not finite, if the group is not one</p>
+<h3>Properly and improperly discontinuous groups.</h3>
+<p>of finite order. Among the sets of values of the parameters there must be one which gives the identical transformation. No other transformation makes each of the differences <em>x</em>′<sub>1</sub> − <em>x</em><sub>1</sub>, <em>x</em>′<sub>2</sub> − <em>x</em><sub>2</sub>, ..., <em>x</em>′<sub><em>n</em></sub> − <em>x</em><sub><em>n</em></sub> vanish. Let <em>d</em> be an arbitrary assigned positive quantity. Then if a transformation of the group can be found such that the modulus of each of these differences is less than <em>d</em> when the variables have arbitrary values within an assigned range of variation, however small <em>d</em> may be chosen, the group is said to be <em>improperly</em> discontinuous. In the contrary case the group is called <em>properly</em> discontinuous. The range within which the variables are allowed to vary may clearly affect the question whether a given group is properly or improperly discontinuous. For instance, the group defined by the equation <em>x</em>′ = <em>ax</em> + <em>b</em>, where <em>a</em> and <em>b</em> are any rational numbers, is improperly discontinuous; and the group defined by <em>x</em>′ = <em>x</em> + <em>a</em>, where <em>a</em> is an integer, is properly discontinuous, whatever the range of the variable. On the other hand, the group, to be later considered, defined by the equation <em>x</em>′ = <em>ax</em> + <em>b</em>/<em>cx</em> + <em>d</em>, where <em>a</em>, <em>b</em>, <em>c</em>, <em>d</em> are integers satisfying the relation <em>ad</em> − <em>bc</em> = 1, is properly discontinuous when <em>x</em> may take any complex value, and improperly discontinuous when the range of <em>x</em> is limited to real values.</p>
+<p>Among the discontinuous groups that occur in analysis, a large number may be regarded as arising by imposing limitations on the range of variation of the parameters of continuous groups. If</p>
+<p><em>x</em>′<sub><em>s</em></sub> = ƒ<sub><em>s</em></sub> (<em>x</em><sub>1</sub>, <em>x</em><sub>2</sub>, . . ., <em>x</em><sub><em>n</em></sub>; <em>a</em><sub>1</sub>, <em>a</em><sub>2</sub>, . . ., <em>a</em><sub><em>r</em></sub>), (<em>s</em> = 1, 2, . . ., <em>n</em>), are the finite equations of a continuous group, and if C with parameters <em>c</em><sub>1</sub>, <em>c</em><sub>2</sub>, . . ., <em>c</em><sub><em>r</em></sub> is the operation which results from carrying out A and B with corresponding parameters in succession, then the <em>c</em>’s are determined uniquely by the <em>a</em>’s and the <em>b</em>’s. If the <em>c</em>’s are rational functions of the <em>a</em>’s and <em>b</em>’s, and if the <em>a</em>’s and <em>b</em>’s are arbitrary rational numbers of a given corpus (see <a href="../ed11v19/1075.html">Number</a>), the <em>c</em>’s will be rational numbers of the same corpus. If the <em>c</em>’s are rational integral functions of the <em>a</em>’s and <em>b</em>’s, and the latter are arbitrarily chosen integers of a corpus, then the <em>c</em>’s are integers of the same corpus. Hence in the first case the above equations, when the <em>a</em>’s are limited to be rational numbers of a given corpus, will define a discontinuous group; and in the second case they will define such a group when</p>
+<h3>Linear discontinuous groups.</h3>
+<p>the <em>a</em>’s are further limited to be integers of the corpus. A most important class of discontinuous groups are those that arise in this way from the general linear continuous group in a given set of variables. For <em>n</em> variables the finite equations of this continuous group are</p>
+<p><em>x</em>′<sub><em>s</em></sub> = <em>a</em><sub><em>s1</em></sub><em>x</em><sub>1</sub> + <em>a</em><sub><em>s</em>2</sub><em>x</em><sub>2</sub> + . . . + <em>a</em><sub><em>sn</em></sub><em>x</em><sub><em>n</em></sub>, (<em>s</em> = 1, 2, . . ., <em>n</em>), where the determinant of the <em>a</em>’s must not be zero. In this case the <em>c</em>’s are clearly integral lineo-linear functions of the <em>a</em>’s and <em>b</em>’s. Moreover, the determinant of the <em>c</em>’s is the product of the determinant of the <em>a</em>’s and the determinant of the <em>b</em>’s. Hence equations (ii.), where the parameters are restricted to be integers of a given corpus, define a discontinuous group; and if the determinant of the coefficients is limited to the value unity, they define a discontinuous group which is a (self-conjugate) subgroup of the previous one.</p>
+<p>The simplest case which thus presents itself is that in which there are two variables while the coefficients are rational integers. This is the group defined by the equations</p>
+<table>
+<thead>
+<tr>
+<th><em>x</em>′ = <em>ax</em> + <em>by</em>,</th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo minsize="1.8" maxsize="1.8" stretchy="false" form="postfix">}</mo><annotation encoding="application/x-tex">\Big\}</annotation></semantics></math></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>y</em> ′ = <em>cx</em> + <em>dy</em>,</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>where <em>a</em>, <em>b</em>, <em>c</em>, <em>d</em> are integers such that <em>ad</em> − <em>bc</em> = 1. To every operation of this group there corresponds an operation of the set defined by</p>
+<p><em>z</em>′ = <em>az</em> + <em>b</em>/<em>cz</em> + <em>d</em> , in such a way that to the product of two operations of the group there corresponds the product of the two analogous operations of the set. The operations of the set (iv.), where <em>ad</em> − <em>bc</em> = 1, therefore constitute a group which is isomorphic with the previous group. The isomorphism is multiple, since to a single operation of the second set there correspond the two operations of the first for which <em>a</em>, <em>b</em>, <em>c</em>, <em>d</em> and −<em>a</em>, −<em>b</em>, −<em>c</em>, −<em>d</em> are parameters. These two groups, which are of fundamental importance in the theory of quadratic forms and in the theory of modular functions, have been the object of very many investigations.</p>
+<p>Another large class of discontinuous groups, which have far-reaching applications in analysis, are those which arise in the first instance from purely geometrical considerations. By the combination and repetition of a finite number of geometrical operations such as displacements, projective</p>
+<h3>Discontinuous groups arising from geometrical operations.</h3>
+<p>transformations, inversions, &amp;c., a discontinuous group of such operations will arise. Such a group, as regards the points of the plane (or of space), will in general be improperly discontinuous; but when the generating operations are suitably chosen, the group may be properly discontinuous. In the latter case the group may be represented in a graphical form by the division of the plane (or space) into regions such that no point of one region can be transformed into another point of the same region by any operation of the group, while any given region can be transformed into any other by a suitable transformation. Thus, let ABC be a triangle bounded by three circular arcs BC, CA, AB; and consider the figure produced from ABC by inversions in the three circles of which BC, CA, AB are part. By inversion at BC, ABC becomes an equiangular triangle A′BC. An inversion in AB changes ABC and A′BC into equiangular triangles ABC′ and A″BC′. Successive inversions at AB and BC then will change ABC into a series of equiangular triangles with B for a common vertex. These will not overlap and will just fill in the space round B if the angle ABC is a submultiple of two right angles. If then the angles of ABC are submultiples of two right angles (or zero), the triangles formed by any number of inversions will never overlap, and to each operation consisting of a definite series of inversions at BC, CA and AB will correspond a distinct triangle into which ABC is changed by the operation. The network of triangles so formed gives a graphical representation of the group that arises from the three inversions in BC, CA, AB. The triangles may be divided into two sets, those, namely, like A″BC′, which are derived from ABC by an even number of inversions, and those like A′BC or ABC′ produced by an odd number. Each set are interchanged among themselves by any even number of inversions. Hence the operations consisting of an even number of inversions form a group by themselves. For this group the quadrilateral formed by ABC and A′BC constitutes a region, which is changed by every operation of the group into a distinct region (formed of two adjacent triangles), and these regions clearly do not overlap. Their distribution presents in a graphical form the group that arises by pairs of inversions at BC, CA, AB; and this group is generated by the operation which consists of successive inversions at AB, BC and that which consists of successive inversions at BC, CA. The group defined thus geometrically may be presented in many analytical forms. If <em>x</em>, <em>y</em> and <em>x</em>′, <em>y</em> ′ are the rectangular co-ordinates of two points which are inverse to each other with respect to a given circle, <em>x</em>′ and <em>y</em> ′ are rational functions of <em>x</em> and <em>y</em>, and conversely. Thus the group may be presented in a form in which each operation gives a birational transformation of two variables. If <em>x</em> + <em>iy</em> = <em>z</em>, <em>x</em>′ + <em>iy</em> ′ = <em>z</em>′, and if <em>x</em>′, <em>y</em> ′ is the point to which <em>x</em>, <em>y</em> is transformed by any even number of inversions, then <em>z</em>′ and <em>z</em> are connected by a linear relation <em>z</em>′ = α<em>z</em> + β/γ<em>z</em> + δ, where α, β, γ, δ are constants (in general complex) depending on the circles at which the inversions are taken. Hence the group may be presented in the form of a group of linear transformations of a single variable generated by the two linear transformations <em>z</em>′ = α<sub>1</sub><em>z</em> + β<sub>1</sub>/γ<sub>1</sub><em>z</em> + δ<sub>1</sub>, <em>z</em>′ = α<sub>2</sub><em>z</em> + β<sub>2</sub>/γ<sub>2</sub><em>z</em> + δ<sub>2</sub>, which correspond to pairs of inversions at AB, BC and BC, CA respectively. In particular, if the sides of the triangle are taken to be <em>x</em> = 0, <em>x</em><sup>2</sup> + <em>y</em> <sup>2</sup> − 1 = 0, <em>x</em><sup>2</sup> + <em>y</em> <sup>2</sup> + 2<em>x</em> = 0, the generating operations are found to be <em>z</em>′ = <em>z</em> + 1, <em>z</em>′ = −<em>z</em><sup>−1</sup>; and the group is that consisting of all transformations of the form <em>z</em>′ = <em>az</em> + <em>b</em>/<em>cz</em> + <em>d</em>, where <em>ad</em> − <em>bc</em> = 1, <em>a</em>, <em>b</em>, <em>c</em>, <em>d</em> being integers. This is the group already mentioned which underlies the theory of the elliptic modular functions; a modular function being a function of <em>z</em> which is invariant for some subgroup of finite index of the group in question.</p>
+<p>The triangle ABC from which the above geometrical construction started may be replaced by a polygon whose sides are circles. If each angle is a submultiple of two right angles or zero, the construction is still effective to give a set of non-overlapping regions, which represent graphically the group which arises from pairs of inversions in the sides of the polygon. In their analytical form, as groups of linear transformations of a single variable, the groups are those on which the theory of automorphic functions depends. A similar construction in space, the polygons bounded by circular arcs being replaced by polyhedra bounded by spherical faces, has been used by F. Klein and Fricke to give a geometrical representation for groups which are improperly discontinuous when represented as groups of the plane.</p>
+<p>The special classes of discontinuous groups that have been dealt with in the previous paragraphs arise directly from geometrical considerations. As a final example we shall refer briefly to a class of groups whose origin is essentially analytical. Let</p>
+<h3>Group of a linear differential equation.</h3>
+<table>
+<thead>
+<tr>
+<th><em>d <sup>n</sup>y</em></th>
+<th>+ P<sub>1</sub></th>
+<th><em>d</em> <sup><em>n</em>−1</sup><em>y</em></th>
+<th>+ . . . + P<sub><em>n</em>−1</sub></th>
+<th><em>dy</em></th>
+<th>+ P<sub><em>n</em></sub><em>y</em> = 0</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>dx</em><sup><em>n</em></sup></td>
+<td>+ P<sub>1</sub></td>
+<td><em>dx</em><sup><em>n</em>−1</sup></td>
+<td>+ . . . + P<sub><em>n</em>−1</sub></td>
+<td><em>dx</em></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>be a linear differential equation, the coefficients in which are rational functions of <em>x</em>, and let <em>y</em><sub>1</sub>, <em>y</em><sub>2</sub>, . . ., <em>y</em><sub><em>n</em></sub> be a linearly independent set of integrals of the equation. In the neighbourhood of a finite value <em>x</em><sub>0</sub> of <em>x</em>, which is not a singularity of any of the coefficients in the equation, these integrals are ordinary power-series in <em>x</em> − <em>x</em><sub>0</sub>. If the analytical continuations of <em>y</em><sub>1</sub>, <em>y</em><sub>2</sub>, . . ., <em>y</em><sub><em>n</em></sub> be formed for any closed path starting from and returning to <em>x</em><sub>0</sub>, the final values arrived at when <em>x</em><sub>0</sub> is again reached will be another set of linearly independent integrals. When the closed path contains no singular point of the coefficients of the differential equation, the new set of integrals is identical with the original set. If, however, the closed path encloses one or more singular points, this will not in general be the case. Let <em>y</em> ′<sub>1</sub>, <em>y</em> ′<sub>2</sub>, . . ., <em>y</em> ′<sub><em>n</em></sub> be the new integrals arrived at. Since in the neighbourhood of <em>x</em><sub>0</sub> every integral can be represented linearly in terms of <em>y</em><sub>1</sub>, <em>y</em><sub>2</sub>, . . ., <em>y</em><sub><em>n</em></sub>, there must be a system of equations</p>
+<table>
+<thead>
+<tr>
+<th><em>y</em> ′<sub>1</sub> = <em>a</em><sub>11</sub><em>y</em><sub>1</sub> + <em>a</em><sub>12</sub><em>y</em><sub>2</sub> + . . . + <em>a</em><sub>1<em>n</em></sub><em>y</em><sub><em>n</em></sub>, <em>y</em> ′<sub>2</sub> = <em>a</em><sub>21</sub><em>y</em><sub>1</sub> + <em>a</em><sub>22</sub><em>y</em><sub>2</sub> + . . . + <em>a</em><sub>2<em>n</em></sub><em>y</em><sub><em>n</em></sub>,   ·    ·    ·    ·    · <em>y</em> ′<sub><em>n</em></sub> = <em>a</em><sub><em>n</em>1</sub><em>y</em><sub>1</sub> + <em>a</em><sub><em>n</em>2</sub><em>y</em><sub>2</sub> + . . . + <em>a</em><sub><em>nn</em></sub><em>y</em><sub><em>n</em></sub>,</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+<p>where the <em>a</em>’s are constants, expressing the new integrals in terms of the original ones. To each closed path described by <em>x</em><sub>0</sub> there therefore corresponds a definite linear substitution performed on the <em>y</em>’s. Further, if S<sub>1</sub> and S<sub>2</sub> are the substitutions that correspond to two closed paths L<sub>1</sub> and L<sub>2</sub>, then to any closed path which can be continuously deformed, without crossing a singular point, into L<sub>1</sub> followed by L<sub>2</sub>, there corresponds the substitution S<sub>1</sub>S<sub>2</sub>. Let L<sub>1</sub>, L<sub>2</sub>, ..., L<sub><em>r</em></sub> be arbitrarily chosen closed paths starting from and returning to the same point, and each of them enclosing a single one of the (<em>r</em>) finite singular points of the equation. Every closed path in the plane can be formed by combinations of these <em>r</em> paths taken either in the positive or in the negative direction. Also a closed path which does not cut itself, and encloses all the <em>r</em> singular points within it, is equivalent to a path enclosing the point at infinity and no finite singular point. If S<sub>1</sub>, S<sub>2</sub>, S<sub>3</sub>, . . ., S<sub><em>r</em></sub> are the linear substitutions that correspond to these <em>r</em> paths, then the substitution corresponding to every possible path can be obtained by combination and repetition of these <em>r</em> substitutions, and they therefore generate a discontinuous group each of whose operations corresponds to a definite closed path. The group thus arrived at is called the group of the equation. For a given equation it is unique in type. In fact, the only effect of starting from another set of independent integrals is to transform every operation of the group by an arbitrary substitution, while choosing a different set of paths is equivalent to taking a new set of generating operations. The great importance of the group of the equation in connexion with the nature of its integrals cannot here be dealt with, but it may be pointed out that if all the integrals of the equation are algebraic functions, the group must be a group of finite order, since the set of quantities <em>y</em><sub>1</sub>, <em>y</em><sub>2</sub> . . ., <em>y</em><sub><em>n</em></sub> can then only take a finite number of distinct values.</p>
+<p><em>Groups of Finite Order</em>.</p>
+<p>We shall now pass on to groups of finite order. It is clear that here we must have to do with many properties which have no direct analogues in the theory of continuous groups or in that of discontinuous groups in general; those properties, namely, which depend on the fact that the number of distinct operations in the group is finite.</p>
+<p>Let S<sub>1</sub>, S<sub>2</sub>, S<sub>3</sub>, . . ., S<sub>N</sub> denote the operations of a group G of finite order N, S<sub>1</sub> being the identical operation. The tableau</p>
+<table>
+<thead>
+<tr>
+<th>S<sub>1</sub>,</th>
+<th>S<sub>2</sub>,</th>
+<th>S<sub>3</sub>,</th>
+<th>. . .,</th>
+<th>S<sub>N</sub>,</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S<sub>1</sub>S<sub>2</sub>,</td>
+<td>S<sub>2</sub>S<sub>2</sub>,</td>
+<td>S<sub>3</sub>S<sub>3</sub>,</td>
+<td>. . .,</td>
+<td>S<sub>N</sub>S<sub>2</sub>,</td>
+</tr>
+<tr>
+<td>S<sub>1</sub>S<sub>3</sub>,</td>
+<td>S<sub>2</sub>S<sub>3</sub>,</td>
+<td>S<sub>3</sub>S<sub>3</sub>,</td>
+<td>. . .,</td>
+<td>S<sub>N</sub>S<sub>3</sub>,</td>
+</tr>
+<tr>
+<td>·</td>
+<td>·</td>
+<td>·</td>
+<td>·</td>
+<td>·</td>
+</tr>
+<tr>
+<td>S<sub>1</sub>S<sub>N</sub>,</td>
+<td>S<sub>2</sub>S<sub>N</sub>,</td>
+<td>S<sub>3</sub>S<sub>N</sub>,</td>
+<td>. . .,</td>
+<td>S<sub>N</sub>S<sub>N</sub>,</td>
+</tr>
+</tbody>
+</table>
+<p>when in it each compound symbol S<sub><em>p</em></sub>S<sub><em>q</em></sub> is replaced by the single symbol S<sub><em>r</em></sub> that is equivalent to it, is called the multiplication table of the group. It indicates directly the result of multiplying together in an assigned sequence any number of operations of the group. In each line (and in each column) of the tableau every operation of the group occurs just once. If the letters in the tableau are regarded as mere symbols, the operation of replacing each symbol in the first line by the symbol which stands under it in the <em>p</em>th line is a permutation performed on the set of N symbols. Thus to the N lines of the tableau there corresponds a set of N permutations performed on the N symbols, which includes the identical permutation that leaves each unchanged. Moreover, if S<sub><em>p</em></sub>S<sub><em>q</em></sub> = S<sub><em>r</em></sub>, then the result of carrying out in succession the permutations which correspond to the <em>p</em>th and <em>q</em>th lines gives the permutation which corresponds to the rth line. Hence the set of permutations constitutes a group which is simply isomorphic with the given group.</p>
+<p>Every group of finite order N can therefore be represented in concrete form as a transitive group of permutations on N symbols.</p>
+<p>The order of any subgroup or operation of G is necessarily finite. If T<sub>1</sub>(= S<sub>1</sub>), T<sub>2</sub>, . . ., T<sub><em>n</em></sub> are the operations of a subgroup H of G, and if Σ is any operation of G which is not contained in H, the set of operations ΣT<sub>1</sub>, ΣT<sub>2</sub>, . . ., ΣT<sub><em>n</em></sub>, or ΣH, are all distinct from each other and from the operations of H.</p>
+<h3>Properties of a group which depend on the order.</h3>
+<p>If the sets H and ΣH do not exhaust the operations of G, and if Σ′ is an operation not belonging to them, then the operations of the set Σ′H are distinct from each other and from those of H and ΣH. This process may be continued till the operations of G are exhausted. The order <em>n</em> of H must therefore be a factor of the order N of G. The ratio N/<em>n</em> is called the index of the subgroup H. By taking for H the cyclical subgroup generated by any operation S of G, it follows that the order of S must be a factor of the order of G.</p>
+<p>Every operation S is permutable with its own powers. Hence there must be some subgroup H of G of greatest possible order, such that every operation of H is permutable with S. Every operation of H transforms S into itself, and every operation of the set HΣ transforms S into the same operation. Hence, when S is transformed by every operation of G, just N/<em>n</em> distinct operations arise if <em>n</em> is the order of H. These operations, and no others, are conjugate to S within G; they are said to form a set of conjugate operations. The number of operations in every conjugate set is therefore a factor of the order of G. In the same way it may be shown that the number of subgroups which are conjugate to a given subgroup is a factor of the order of G. An operation which is permutable with every operation of the group is called a <em>self-conjugate</em> operation. The totality of the self-conjugate operations of a group forms a self-conjugate Abelian subgroup, each of whose operations is permutable with every operation of the group.</p>
+<p>An Abelian group contains subgroups whose orders are any given factors of the order of the group. In fact, since every subgroup H of an Abelian group G and the corresponding factor groups G/H are Abelian, this result follows immediately by an induction from the case in which the order contains <em>n</em> prime factors to that in which it contains <em>n</em> + 1. For a group which is not Abelian no general</p>
+<h3>Sylow’s theorem.</h3>
+<p>law can be stated as to the existence or non-existence of a subgroup whose order is an arbitrarily assigned factor of the order of the group. In this connexion the most important general result, which is independent of any supposition as to the order of the group, is known as Sylow’s theorem, which states that if <em>p</em><sup><em>a</em></sup> is the highest power of a prime <em>p</em> which divides the order of a group G, then G contains a single conjugate set of subgroups of order <em>p</em><sup><em>a</em></sup>, the number in the set being of the form 1 + <em>kp</em>. Sylow’s theorem may be extended to show that if <em>p**a</em>′ is a factor of the order of a group, the number of subgroups of order <em>p**a</em>′ is of the form 1 + <em>kp</em>. If, however, <em>p**a</em>′ is not the highest power of <em>p</em> which divides the order, these groups do not in general form a single conjugate set.</p>
+<p>The importance of Sylow’s theorem in discussing the structure of a group of given order need hardly be insisted on. Thus, as a very simple instance, a group whose order is the product <em>p</em><sub>1</sub><em>p</em><sub>2</sub> of two primes (<em>p</em><sub>1</sub> &lt; <em>p</em><sub>2</sub>) must have a self-conjugate subgroup of order <em>p</em><sub>2</sub>, since the order of the group contains no factor, other than unity, of the form 1 + <em>kp</em><sub>2</sub>. The same again is true for a group of order <em>p</em><sub>1</sub><sup>2</sup><em>p</em><sub>2</sub>, unless <em>p</em><sub>1</sub> = 2, and <em>p</em><sub>2</sub> = 3.</p>
+<p>There is one other numerical property of a group connected with its order which is quite general. If N is the order of G, and <em>n</em> a factor of N, the number of operations of G, whose orders are equal to or are factors of <em>n</em>, is a multiple of <em>n</em>.</p>
+<p>As already defined, a composite group is a group which contains one or more self-conjugate subgroups, whose orders are greater than unity. If H is a self-conjugate subgroup of G, the factor-group G/H may be either simple or composite. In the former case G can contain no self-conjugate subgroup K,</p>
+<h3>Composition-series of a group.</h3>
+<p>which itself contains H; for if it did K/H would be a self-conjugate subgroup of G/H. When G/H is simple, H is said to be a maximum self-conjugate subgroup of G. Suppose now that G being a given composite group, G, G<sub>1</sub>, G<sub>2</sub>, ..., G<sub><em>n</em></sub>, 1 is a series of subgroups of G, such that each is a maximum self-conjugate subgroup of the preceding; the last term of the series consisting of the identical operation only. Such a series is called a <em>composition-series</em> of G. In general it is not unique, since a group may have two or more maximum self-conjugate subgroups. A composition-series of a group, however it may be chosen, has the property that the number of terms of which it consists is always the same, while the factor-groups G/G<sub>1</sub>, G<sub>1</sub>/G<sub>2</sub>, . . ., G<sub><em>n</em></sub> differ only in the sequence in which they occur. It should be noticed that though a group defines uniquely the set of factor-groups that occur in its composition-series, the set of factor-groups do not conversely in general define a single type of group. When the orders of all the factor-groups are primes the group is said to be <em>soluble</em>.</p>
+<p>If the series of subgroups G, H, K, . . ., L, 1 is chosen so that each is the greatest self-conjugate subgroup of G contained in the previous one, the series is called a chief composition-series of G. All such series derived from a given group may be shown to consist of the same number of terms, and to give rise to the same set of factor-groups, except as regards sequence. The factor-groups of such a series will not, however, necessarily be simple groups. From any chief composition-series a composition-series may be formed by interpolating between any two terms H and K of the series for which H/K is not a simple group, a number of terms <em>h</em><sub>1</sub>, <em>h</em><sub>2</sub>, . . ., <em>h</em><sub><em>r</em></sub>; and it may be shown that the factor-groups H/<em>h</em><sub>1</sub>, <em>h</em><sub>1</sub>/<em>h</em><sub>2</sub>, . . ., <em>h</em><sub><em>r</em></sub>/K are all simply isomorphic with each other.</p>
+<p>A group may be represented as isomorphic with itself by transforming all its operations by any one of them. In fact, if S<sub><em>p</em></sub>S<sub><em>q</em></sub> = S<sub><em>r</em></sub>, then S<sup>−1</sup>S<sub><em>p</em></sub>S·S<sup>−1</sup>S<sub><em>q</em></sub>S = S<sup>−1</sup>S<sub><em>r</em></sub>S. An isomorphism of the group with itself, established in this way, is called an inner isomorphism. It may be regarded as an operation</p>
+<h3>Isomorphism of a group with itself.</h3>
+<p>carried out on the symbols of the operations, being indeed a permutation performed on these symbols. The totality of these operations clearly constitutes a group isomorphic with the given group, and this group is called the group of inner isomorphisms. A group is simply or multiply isomorphic with its group of inner isomorphisms according as it does not or does contain self-conjugate operations other than identity. It may be possible to establish a correspondence between the operations of a group other than those given by the inner isomorphisms, such that if S′ is the operation corresponding to S, then S′<sub><em>p</em></sub>S′<sub><em>q</em></sub> = S′<sub><em>r</em></sub> is a consequence of S<sub><em>p</em></sub>S<sub><em>q</em></sub> = S<sub><em>r</em></sub>. The substitution on the symbols of the operations of a group resulting from such a correspondence is called an outer isomorphism. The totality of the isomorphisms of both kinds constitutes the group of isomorphisms of the given group, and within this the group of inner isomorphisms is a self-conjugate subgroup. Every set of conjugate operations of a group is necessarily transformed into itself by an inner isomorphism, but two or more sets may be interchanged by an outer isomorphism.</p>
+<p>A subgroup of a group G, which is transformed into itself by every isomorphism of G, is called a <em>characteristic</em> subgroup. A series of groups G, G<sub>1</sub>, G<sub>2</sub>, . . ., 1, such that each is a maximum characteristic subgroup of G contained in the preceding, may be shown to have the same invariant properties as the subgroups of a composition series. A group which has no characteristic subgroup must be either a simple group or the direct product of a number of simply isomorphic simple groups.</p>
+<p>It has been seen that every group of finite order can be represented as a group of permutations performed on a set of symbols whose number is equal to the order of the group. In general such a representation is possible with a smaller number of symbols. Let H be a subgroup of G, and let the operations</p>
+<h3>Permutation-groups.</h3>
+<p>of G be divided, in respect of H, into the sets H, S<sub>2</sub>H, S<sub>3</sub>H, ..., S<sub><em>m</em></sub>H. If S is any operation of G, the sets SH, SS<sub>2</sub>H, SS<sub>3</sub>H, ..., SS<sub><em>m</em></sub>H differ from the previous sets only in the sequence in which they occur. In fact, if SS<sub><em>p</em></sub> belong to the set S<sub><em>q</em></sub>H, then since H is a group, the set SS<sub><em>p</em></sub>H is identical with the set S<sub><em>q</em></sub>H. Hence, to each operation S of the group will correspond a permutation performed on the symbols of the <em>m</em> sets, and to the product of two operations corresponds the product of the two analogous permutations. The set of permutations, therefore, forms a group isomorphic with the given group. Moreover, the isomorphism is simple unless for one or more operations, other than identity, the sets all remain unaltered. This can only be the case for S, when every operation conjugate to S belongs to H. In this case H would contain a self-conjugate subgroup, and the isomorphism is multiple.</p>
+<p>The fact that every group of finite order can be represented, generally in several ways, as a group of permutations, gives special importance to such groups. The number of symbols involved in such a representation is called the <em>degree</em> of the group. In accordance with the general definitions already given, a permutation-group is called transitive or intransitive according as it does or does not contain permutations changing any one of the symbols into any other. It is called imprimitive or primitive according as the symbols can or cannot be arranged in sets, such that every permutation of the group changes the symbols of any one set either among themselves or into the symbols of another set. When a group is imprimitive the number of symbols in each set must clearly be the same.</p>
+<p>The total number of permutations that can be performed on <em>n</em> symbols is <em>n</em>!, and these necessarily constitute a group. It is known as the <em>symmetric</em> group of degree <em>n</em>, the only rational functions of the symbols which are unaltered by all possible permutations being the symmetric functions. When any permutation is carried out on the product of the <em>n</em>(<em>n</em> − 1)/2, differences of the <em>n</em> symbols, it must either remain unaltered or its sign must be changed. Those permutations which leave the product unaltered constitute a group of order <em>n</em>!/2, which is called the <em>alternating</em> group of degree <em>n</em>; it is a self-conjugate subgroup of the symmetric group. Except when <em>n</em> = 4 the alternating group is a simple group. A group of degree <em>n</em>, which is not contained in the alternating group, must necessarily have a self-conjugate subgroup of index 2, consisting of those of its permutations which belong to the alternating group.</p>
+<p>Among the various concrete forms in which a group of finite order can be presented the most important is that of a group of linear substitutions. Such groups have already been referred to in connexion with discontinuous groups. Here the number of distinct substitutions is necessarily finite; and</p>
+<h3>Groups of linear substitutions.</h3>
+<p>to each operation S of a group G of finite order there will correspond a linear substitution s, viz. <em>x</em><sub><em>i</em></sub> = Σ<em>j</em>=<em>m**j</em>=1 <em>s</em><sub><em>ij</em></sub> <em>x</em><sub><em>j</em></sub> (<em>i</em>, <em>j</em> = 1, 2, ..., <em>m</em>), on a set of <em>m</em> variables, such that if ST = U, then <em>st</em> = <em>u</em>. The linear substitutions <em>s</em>, <em>t</em>, <em>u</em>, ... then constitute a group <em>g</em> with which G is isomorphic; and whether the isomorphism is simple or multiple <em>g</em> is said to give a “representation” of G as a group of linear substitutions. If all the substitutions of <em>g</em> are transformed by the same substitution on the <em>m</em> variables, the (in general) new group of linear substitutions so constituted is said to be “equivalent” with <em>g</em> as a representation of G; and two representations are called “non-equivalent,” or “distinct,” when one is not capable of being transformed into the other.</p>
+<p>A group of linear substitutions on <em>m</em> variables is said to be “reducible” when it is possible to choose <em>m</em>′ (&lt; <em>m</em>) linear functions of the variables which are transformed among themselves by every substitution of the group. When this cannot be done the group is called “irreducible.” It can be shown that a group of linear substitutions, of finite order, is always either irreducible, or such that the variables, when suitably chosen, may be divided into sets, each set being irreducibly transformed among themselves. This being so, it is clear that when the irreducible representations of a group of finite order are known, all representations may be built up.</p>
+<p>It has been seen at the beginning of this section that every group of finite order N can be presented as a group of permutations (<em>i.e.</em> linear substitutions in a limited sense) on N symbols. This group is obviously reducible; in fact, the sum of the symbols remain unaltered by every substitution of the group. The fundamental theorem in connexion with the representations, as an irreducible group of linear substitutions, of a group of finite order N is the following.</p>
+<p>If <em>r</em> is the number of different sets of conjugate operations in the group, then, when the group of N permutations is completely reduced,</p>
+<p>(i.) just <em>r</em> distinct irreducible representations occur:</p>
+<p>(ii.) each of these occurs a number of times equal to the number of symbols on which it operates:</p>
+<p>(iii.) these irreducible representations exhaust all the distinct irreducible representations of the group.</p>
+<p>Among these representations what is called the “identical” representation necessarily occurs, <em>i.e.</em> that in which each operation of the group corresponds to leaving a single symbol unchanged. If these representations are denoted by Γ<sub>1</sub>, Γ<sub>2</sub>, ..., Γ<sub><em>r</em></sub>, then any representation of the group as a group of linear substitutions, or in particular as a group of permutations, may be uniquely represented by a symbol Σα<sub><em>i</em></sub>Γ<sub><em>i</em></sub>, in the sense that the representation when completely reduced will contain the representation Γ<sub><em>i</em></sub> just α<sub><em>i</em></sub> times for each suffix <em>i</em>.</p>
+<p>A representation of a group of finite order as an irreducible group of linear substitutions may be presented in an infinite number of equivalent forms.</p>
+<h3>Group characteristics.</h3>
+<p>If</p>
+<p><em>x</em>′<sub><em>i</em></sub> = Σ<em>s</em><sub><em>ij</em></sub> <em>x</em><sub><em>j</em></sub> (<em>i</em>, <em>j</em> = 1, 2, . . ., <em>m</em>), is the linear substitution which, in a given irreducible representation of a group of finite order G, corresponds to the operation S, the determinant</p>
+<table>
+<thead>
+<tr>
+<th><em>s</em><sub>11</sub> − λ</th>
+<th><em>s</em><sub>12</sub></th>
+<th>. . .</th>
+<th><em>s</em><sub>1<em>m</em></sub></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>s</em><sub>21</sub></td>
+<td><em>s</em><sub>22</sub> − λ</td>
+<td>. . .</td>
+<td><em>s</em><sub>2<em>m</em></sub></td>
+</tr>
+<tr>
+<td>.</td>
+<td>.</td>
+<td>. . .</td>
+<td>.</td>
+</tr>
+<tr>
+<td>.</td>
+<td>.</td>
+<td>. . .</td>
+<td>.</td>
+</tr>
+<tr>
+<td>.</td>
+<td>.</td>
+<td>. . .</td>
+<td>.</td>
+</tr>
+<tr>
+<td><em>s</em><sub><em>m</em>1</sub></td>
+<td><em>s</em><sub>2<em>m</em></sub></td>
+<td>. . .</td>
+<td><em>s</em><sub><em>mm</em></sub> − λ</td>
+</tr>
+</tbody>
+</table>
+<p>is invariant for all equivalent representations, when written as a polynomial in λ. Moreover, it has the same value for S and S′, if these are two conjugate operations in G. Of the various invariants that thus arise the most important is <em>s</em><sub>11</sub> + <em>s</em><sub>22</sub> + ... + <em>s</em><sub><em>mm</em></sub>, which is called the “characteristic” of S. If S is an operation of order p, its characteristic is the sum of <em>m</em> <em>p</em>th roots of unity; and in particular, if S is the identical operation its characteristic is <em>m</em>. If <em>r</em> is the number of sets of conjugate operations in G, there is, for each representation of G as an irreducible group, a set of <em>r</em> characteristics: X<sub>1</sub>, X<sub>2</sub>, ... X<sub><em>r</em></sub>, one corresponding to each conjugate set; so that for the <em>r</em> irreducible representations just <em>r</em> such sets of characteristics arise. These are distinct, in the sense that if Ψ<sub>1</sub>, Ψ<sub>2</sub>, ..., Ψ<sub><em>r</em></sub> are the characteristics for a distinct representation from the above, then X<sub><em>i</em></sub> and Ψ<sub><em>i</em></sub> are not equal for all values of the suffix <em>i</em>. It may be the case that the <em>r</em> characteristics for a given representation are all real. If this is so the representation is said to be self-inverse. In the contrary case there is always another representation, called the “inverse” representation, for which each characteristic is the conjugate imaginary of the corresponding one in the original representation. The characteristics are subject to certain remarkable relations. If <em>h</em><sub><em>p</em></sub> denotes the number of operations in the <em>p</em>th conjugate set, while X<em>i</em><sub><em>p</em></sub>, and X<em>j</em><sub><em>p</em></sub> are the characteristics of the <em>p</em>th conjugate set in Γ<sub><em>i</em></sub> and Γ<sub><em>j</em></sub>, then</p>
+<p>Σ<em>p</em>=<em>r**p</em>=1 <em>h</em><sub><em>p</em></sub> X<em>i</em><sub><em>p</em></sub> X<em>j</em><sub><em>p</em></sub> = 0 or <em>n</em>, according to Γ<sub><em>i</em></sub> and Γ<sub><em>j</em></sub> are not or are inverse representations, <em>n</em> being the order of G.</p>
+<p>Again</p>
+<p>Σ<em>i</em>=<em>r**i</em>=1 X<em>i</em><sub><em>p</em></sub> X<em>i</em><sub><em>q</em></sub> = 0 or <em>n</em>/<em>h</em><sub><em>p</em></sub></p>
+<p>according as the <em>p</em>th and <em>q</em>th conjugate sets are not or are inverse; the <em>q</em>th set being called the inverse of the <em>p</em>th if it consists of the inverses of the operations constituting the <em>p</em>th.</p>
+<p>Another form in which every group of finite order can be represented is that known as a linear homogeneous group. If in the</p>
+<h3>Linear homogeneous groups.</h3>
+<p>equations</p>
+<p><em>x</em>′<sub><em>r</em></sub> = <em>a</em><sub><em>r</em>1</sub><em>x</em><sub>1</sub> + <em>a</em><sub><em>r</em>2</sub><em>x</em><sub>2</sub> + . . . + <em>a</em><sub><em>rm</em></sub><em>x</em><sub><em>m</em></sub>, (<em>r</em> = 1, 2, . . ., <em>m</em>), which define a linear homogeneous substitution, the coefficients are integers, and if the equations are replaced by congruences to a finite modulus <em>n</em>, the system of congruences will give a definite operation, provided that the determinant of the coefficients is relatively prime to <em>n</em>. The product of two such operations is another operation of the same kind; and the total number of distinct operations is finite, since there is only a limited number of choices for the coefficients. The totality of these operations, therefore, constitutes a group of finite order; and such a group is known as a <em>linear homogeneous</em> group. If <em>n</em> is a prime the order of the group is</p>
+<p>(<em>n</em><sup><em>m</em></sup> − 1) (<em>n</em><sup><em>m</em></sup> − <em>n</em>) . . . (<em>n</em><sup><em>m</em></sup> − <em>n</em><sup><em>m</em>−1</sup>).</p>
+<p>The totality of the operations of the linear homogeneous group for which the determinant of the coefficients is congruent to unity forms a subgroup. Other subgroups arise by considering those operations which leave a function of the variables unchanged (mod. <em>n</em>). All such subgroups are known as linear homogeneous groups.</p>
+<p>When the ratios only of the variables are considered, there arises a <em>linear fractional</em> group, with which the corresponding linear homogeneous group is isomorphic. Thus, if <em>p</em> is a prime the totality of the congruences</p>
+<table>
+<thead>
+<tr>
+<th><em>z</em>′ ≡</th>
+<th><em>az</em> + <em>b</em></th>
+<th>, <em>ad</em> − <em>bc</em> ≠ 0, (mod. <em>p</em>)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>z</em>′ ≡</td>
+<td><em>cz</em> + <em>d</em></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>constitutes a group of order <em>p</em>(<em>p</em><sup>2</sup> − 1). This class of groups for various values of <em>p</em> is almost the only one which has been as yet exhaustively analysed. For all values of <em>p</em> except 3 it contains a simple self-conjugate subgroup of index 2.</p>
+<p>A great extension of the theory of linear homogeneous groups has been made in recent years by considering systems of congruences of the form</p>
+<p><em>x</em>′<sub><em>r</em></sub> ≡ <em>a</em><sub><em>r</em>1</sub><em>x</em><sub>1</sub> + <em>a</em><sub><em>r</em>2</sub><em>x</em><sub>2</sub> + ... + <em>a</em><sub><em>rm</em></sub><em>x</em><sub><em>m</em></sub>, (<em>r</em> ＝ 1, 2, ..., <em>m</em>), in which the coefficients <em>a<sub>rs</sub></em>, are integral functions with real integral coefficients of a root of an irreducible congruence to a prime modulus. Such a system of congruences is obviously limited in numbers and defines a group which contains as a subgroup the group defined by the same congruences with ordinary integral coefficients.</p>
+<p>The chief application of the theory of groups of finite order is to the theory of algebraic equations. The analogy of equations of the second, third and fourth degrees would give rise to the expectation that a root of an equation of any finite degree could be expressed in terms of the coefficients by a finite</p>
+<h3>Applications.</h3>
+<p>number of the operations of addition, subtraction, multiplication, division, and the extraction of roots; in other words, that the equation could be solved by radicals. This, however, as proved by Abel and Galois, is not the case: an equation of a higher degree than the fourth in general defines an algebraic irrationality which cannot be expressed by means of radicals, and the cases in which such an equation can be solved by radicals must be regarded as exceptional. The theory of groups gives the means of determining whether an equation comes under this exceptional case, and of solving the equation when it does. When it does not, the theory provides the means of reducing the problem presented by the equation to a normal form. From this point of view the theory of equations of the fifth degree has been exhaustively treated, and the problems presented by certain equations of the sixth and seventh degrees have actually been reduced to normal form.</p>
+<p>Galois (see <a href="../ed11v09/487.html">Equation</a>) showed that, corresponding to every irreducible equation of the <em>n</em>th degree, there exists a transitive substitution-group of degree <em>n</em>, such that every function of the roots, the numerical value of which is unaltered by all the substitutions of the group can be expressed rationally in terms of the coefficients, while conversely every function of the roots which is expressible rationally in terms of the coefficients is unaltered by the substitutions of the group. This group is called the group of the equation. In general, if the equation is given arbitrarily, the group will be the symmetric group. The necessary and sufficient condition that the equation may be soluble by radicals is that its group should be a soluble group. When the coefficients in an equation are rational integers, the determination of its group may be made by a finite number of processes each of which involves only rational arithmetical operations. These processes consist in forming resolvents of the equation corresponding to each distinct type of subgroup of the symmetric group whose degree is that of the equation. Each of the resolvents so formed is then examined to find whether it has rational roots. The group corresponding to any resolvent which has a rational root contains the group of the equation; and the least of the groups so found is the group of the equation. Thus, for an equation of the fifth degree the various transitive subgroups of the symmetric group of degree five have to be considered. These are (i.) the alternating group; (ii.) a soluble group of order 20; (iii.) a group of order 10, self-conjugate in the preceding; (iv.) a cyclical group of order 5, self-conjugate in both the preceding. If <em>x</em><sub>0</sub>, <em>x</em><sub>1</sub>, <em>x</em><sub>2</sub>, <em>x</em><sub>3</sub>, <em>x</em><sub>4</sub> are the roots of the equation, the corresponding resolvents may be taken to be those which have for roots (i.) the square root of the discriminant; (ii.) the function (<em>x</em><sub>0</sub><em>x</em><sub>1</sub> + <em>x</em><sub>1</sub><em>x</em><sub>2</sub> + <em>x</em><sub>2</sub><em>x</em><sub>3</sub> + <em>x</em><sub>3</sub><em>x</em><sub>4</sub> + <em>x</em><sub>4</sub><em>x</em><sub>0</sub>) (<em>x</em><sub>0</sub><em>x</em><sub>2</sub> + <em>x</em><sub>2</sub><em>x</em><sub>4</sub> + <em>x</em><sub>4</sub><em>x</em><sub>1</sub> + <em>x</em><sub>1</sub><em>x</em><sub>3</sub> + <em>x</em><sub>3</sub><em>x</em><sub>0</sub>); (iii.) the function <em>x</em><sub>0</sub><em>x</em><sub>1</sub> + <em>x</em><sub>1</sub><em>x</em><sub>2</sub> + <em>x</em><sub>2</sub><em>x</em><sub>3</sub> + <em>x</em><sub>3</sub><em>x</em><sub>4</sub> + <em>x</em><sub>4</sub><em>x</em><sub>0</sub>; and (iv.) the function <em>x</em><sub>0</sub><sup>2</sup><em>x</em><sub>1</sub> + <em>x</em><sub>1</sub><sup>2</sup><em>x</em><sub>2</sub> + <em>x</em><sub>2</sub><sup>2</sup><em>x</em><sub>3</sub> + <em>x</em><sub>3</sub><sup>2</sup><em>x</em><sub>4</sub> + <em>x</em><sub>4</sub><sup>2</sup><em>x</em><sub>0</sub>. Since the groups for which (iii.) and (iv.) are invariant are contained in that for which (ii.) is invariant, and since these are the only soluble groups of the set, the equation will be soluble by radicals only when the function (ii.) can be expressed rationally in terms of the coefficients. If</p>
+<p>(<em>x</em><sub>0</sub><em>x</em><sub>1</sub> + <em>x</em><sub>1</sub><em>x</em><sub>2</sub> + <em>x</em><sub>2</sub><em>x</em><sub>3</sub> + <em>x</em><sub>3</sub><em>x</em><sub>4</sub> + <em>x</em><sub>4</sub><em>x</em><sub>0</sub>) (<em>x</em><sub>0</sub><em>x</em><sub>2</sub> + <em>x</em><sub>2</sub><em>x</em><sub>4</sub> + <em>x</em><sub>4</sub><em>x</em><sub>1</sub> + <em>x</em><sub>1</sub><em>x</em><sub>3</sub> + <em>x</em><sub>3</sub><em>x</em><sub>0</sub>)</p>
+<p>is known, then clearly <em>x</em><sub>0</sub><em>x</em><sub>1</sub> + <em>x</em><sub>1</sub><em>x</em><sub>2</sub> + <em>x</em><sub>2</sub><em>x</em><sub>3</sub> + <em>x</em><sub>3</sub><em>x</em><sub>4</sub> + <em>x</em><sub>4</sub><em>x</em><sub>0</sub> can be determined by the solution of a quadratic equation. Moreover, the sum and product (<em>x</em><sub>0</sub> + ε<em>x</em><sub>1</sub> + ε<sup>2</sup><em>x</em><sub>2</sub> + ε<sup>3</sup><em>x</em><sub>3</sub> + ε<sup>4</sup><em>x</em><sub>4</sub>)<sup>5</sup> and (<em>x</em><sub>0</sub> + ε<sup>4</sup><em>x</em><sub>1</sub> + ε<sup>3</sup><em>x</em><sub>2</sub> + ε<sup>2</sup><em>x</em><sub>3</sub> + ε<em>x</em><sub>4</sub>)<sup>5</sup> can be expressed rationally in terms of <em>x</em><sub>0</sub><em>x</em><sub>1</sub> + <em>x</em><sub>1</sub><em>x</em><sub>2</sub> + <em>x</em><sub>2</sub><em>x</em><sub>3</sub> + <em>x</em><sub>3</sub><em>x</em><sub>4</sub> + <em>x</em><sub>4</sub><em>x</em><sub>0</sub>, ε, and the symmetric functions; ε being a fifth root of unity. Hence (<em>x</em><sub>0</sub> + ε<em>x</em><sub>1</sub> + ε<sup>2</sup><em>x</em><sub>2</sub> + ε<sup>3</sup><em>x</em><sub>3</sub> + ε<sup>4</sup><em>x</em><sub>4</sub>)<sup>5</sup> can be determined by the solution of a quadratic equation. The roots of the original equation are then finally determined by the extraction of a fifth root. The problem of reducing an equation of the fifth degree, when not soluble by radicals, to a normal form, forms the subject of Klein’s <em>Vorlesungen über das Ikosaeder</em>. Another application of groups of finite order is to the theory of linear differential equations whose integrals are algebraic functions. It has been already seen, in the discussion of discontinuous groups in general, that the groups of such equations must be groups of finite order. To every group of finite order which can be represented as an irreducible group of linear substitutions on n variables will correspond a class of irreducible linear differential equations of the <em>n</em>th order whose integrals are algebraic. The complete determination of the class of linear differential equations of the second order with all their integrals algebraic, whose group has the greatest possible order, viz. 120, has been carried out by Klein.</p>
+<p>Authorities.—<strong>Continuous groups:</strong> Lie and Engel, <em>Theorie der</em> <em>Transformationsgruppen</em> (Leipzig, vol. i., 1888; vol. ii., 1890; vol. iii., 1893); Lie and Scheffers, <em>Vorlesungen über gewöhnliche Differentialgleichungen</em> <em>mit bekannten infinitesimalen Transformationen</em> (Leipzig, 1891); <em>Idem</em>, <em>Vorlesungen über continuierliche Gruppen</em> (Leipzig, 1893); <em>Idem</em>, <em>Geometrie der Berührungstransformationen</em> (Leipzig, 1896); Klein and Schilling, <em>Höhere Geometrie</em>, vol. ii. (lithographed) (Göttingen, 1893, for both continuous and discontinuous groups). Campbell, <em>Introductory Treatise on Lie’s Theory of</em> <em>Finite Continuous Transformation Groups</em> (Oxford, 1903). <strong>Discontinuous</strong> <strong>groups:</strong> Klein and Fricke, <em>Vorlesungen über die Theorie</em> <em>der elliptischen Modulfunktionen</em> (vol. i., Leipzig, 1890) (for a full discussion of the modular group); <em>Idem</em>, <em>Vorlesungen über die</em> <em>Theorie der automorphen Funktionen</em> (vol. i., Leipzig, 1897; vol. ii. pt. i., 1901) (for the general theory of discontinuous groups); Schoenflies, <em>Krystallsysteme und Krystallstruktur</em> (Leipzig, 1891) (for discontinuous groups of motions); <strong>Groups of finite order:</strong> Galois, <em>Œuvres mathématiques</em> (Paris, 1897, reprint); Jordan, <em>Traité des</em> <em>substitutions et des équations algébriques</em> (Paris, 1870); Netto, <em>Substitutionentheorie und ihre Anwendung auf die Algebra</em> (Leipzig, 1882; Eng. trans. by Cole, Ann Arbor, U.S.A., 1892); Klein, <em>Vorlesungen über das Ikosaeder</em> (Leipzig, 1884; Eng. trans. by Morrice, London, 1888); H. Vogt, <em>Leçons sur la résolution algébrique</em> <em>des équations</em> (Paris, 1895); Weber, <em>Lehrbuch der Algebra</em> (Braunschweig, vol. i., 1895; vol. ii., 1896; a second edition appeared in 1898); Burnside, <em>Theory of Groups of Finite Order</em> (Cambridge, 1897); Bianchi, <em>Teoria dei gruppi di sostituzioni e delle equazioni algebriche</em> (Pisa, 1899); Dickson, <em>Linear Groups with an Exposition of the Galois</em> <em>Field Theory</em> (Leipzig, 1901); De Séguier, <em>Éléments de la théorie des</em> <em>groupes abstraits</em> (Paris, 1904), A summary with many references will be found in the <em>Encyklopädie der mathematischen Wissenschaften</em> (Leipzig, vol. i., 1898, 1899).(W. Bu.)</p>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr />
+<ol>
+<li id="fn1"><p>The word “group,” which appears first in English in the sense of an assemblage of figures in an artistic design, picture, &amp;c., is adapted from the Fr. <em>groupe</em>, which is to be referred to the Teutonic word meaning “knot,” “mass,” “bunch,” represented in English by “<a href="../ed11v07/684.html">crop</a>” (<em>q.v.</em>). The technical mathematical sense is not older than 1870.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section>
+</div></main><footer class="site">Text transcribed by <a href="https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica">Wikisource</a> volunteers, from the <a href="https://britannica11.org/">britannica11.org</a> corpus; reformatted here · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Images: Wikimedia Commons · <a href="https://jimclifford.ca/britannica-wiki/about.html">About &amp; method</a> · <a href="https://github.com/jburnford/britannica-wiki/issues">Suggest a correction</a></footer></div></body></html>

@@ -1,0 +1,812 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FOURIER’S SERIES — 11th ed. (1910–11)</title><link rel="canonical" href="https://jimclifford.ca/britannica-articles-5/a/ED11/ed11v10/1085.html"><meta name="description" content="in mathematics, those series which proceed according to sines and cosines of multiples of a variable, the various multiples being in the ratio of the natural…"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "name": "FOURIER’S SERIES", "url": "https://jimclifford.ca/britannica-articles-5/a/ED11/ed11v10/1085.html", "inLanguage": "en", "datePublished": "1910", "isPartOf": {"@type": "CreativeWork", "name": "Encyclopædia Britannica, 11th ed. (1910–11)"}, "isBasedOn": "https://en.wikisource.org/wiki/Page:EB1911_-_Volume_10.djvu/774"}</script><link rel="stylesheet" href="../../../style.css"><script src="../../../site.js"></script></head><body><header class="bar"><a class="brand" href="https://jimclifford.ca/britannica-wiki/"><i></i><span>Encyclopædia Britannica<small>1771–1860</small></span></a><nav><a href="https://jimclifford.ca/britannica-wiki/about.html">About</a><a href="https://jimclifford.ca/">jimclifford.ca</a><button class="mode" id="mode" type="button">Dark mode</button></nav></header><div class="wrap"><main data-pagefind-body data-pagefind-filter="edition:11th ed. (1910–11)" data-pagefind-filter="type:article"><div class="folio"><a href="1084.html">‹ FOURIER, JEAN BAPTISTE JOSEPH</a><span class="pg">11th ed. (1910–11) · vol. 10 · p. 753</span><a href="1086.html">FOURMIES ›</a></div><h1 class="headword">FOURIER’S SERIES</h1><p class="provenance">article · 48,567 chars · <a href="https://jimclifford.ca/britannica-wiki/l/F/FOURIERSSERIES.html">lineage ↗</a> · <a href="https://en.wikisource.org/wiki/Page:EB1911_-_Volume_10.djvu/774">page scan at Wikisource ↗</a> · <a href="https://britannica11.org/article/10-0774-8ad6e7">britannica11.org ↗</a> · by Ernest William Hobson</p><div class="article-body"><p>in mathematics, those series which proceed according to sines and cosines of multiples of a variable, the various multiples being in the ratio of the natural numbers; they are used for the representation of a function of the variable for values of the variable which lie between prescribed finite limits. Although the importance of such series, especially in the theory of vibrations, had been recognized by D. Bernoulli, Lagrange and other mathematicians, and had led to some discussion of their properties, <a href="../ed11v10/1084.html">J. B. J. Fourier</a> (see above) was the first clearly to recognize the arbitrary character of the functions which the series can represent, and to make any serious attempt to prove the validity of such representation; the series are consequently usually associated with the name of Fourier. More general cases of trigonometrical series, in which the multiples are given as the roots of certain transcendental equations, were also considered by Fourier.</p>
+<p>Before proceeding to the consideration of the special class of series to be discussed, it is necessary to define with some precision what is to be understood by the representation of an arbitrary function by an infinite series. Suppose a function of a variable <em>x</em> to be arbitrarily given for values of <em>x</em> between two fixed values <em>a</em> and <em>b</em>; this means that, corresponding to every value of <em>x</em> such that <em>a</em> ≦ <em>x</em> ≦ <em>b</em>, a definite arithmetical value of the function is assigned by means of some prescribed set of rules. A function so defined may be denoted by ƒ(<em>x</em>); the rules by which the values of the function are determined may be embodied in a single explicit analytical formula, or in several such formulae applicable to different portions of the interval, but it would be an undue restriction of the nature of an arbitrarily given function to assume <em>à priori</em> that it is necessarily given in this manner, the possibility of the representation of such a function by means of a single analytical expression being the very point which we have to discuss. The variable <em>x</em> may be represented by a point at the extremity of an interval measured along a straight line from a fixed origin; thus we may speak of the point <em>c</em> as synonymous with the value <em>x</em> = <em>c</em> of the variable, and of ƒ(<em>c</em>) as the value of the function assigned to the point <em>c</em>. For any number of points between <em>a</em> and <em>b</em> the function may be discontinuous, <em>i.e.</em> it may at such points undergo abrupt changes of value; it will here be assumed that the number of such points is finite. The only discontinuities here considered will be those known as ordinary discontinuities. Such a discontinuity exists at the point <em>c</em> if ƒ(<em>c</em> + ε), ƒ(<em>c</em> − ε) have distinct but definite limiting values as ε is indefinitely diminished; these limiting values are known as the limits on the right and on the left respectively of the function at c, and may be denoted by ƒ(<em>c</em> + 0), ƒ(<em>c</em> − 0). The discontinuity consists therefore of a sudden change of value of the function from ƒ(<em>c</em> − 0) to ƒ(<em>c</em> + 0), as <em>x</em> increases through the value <em>c</em>. If there is such a discontinuity at the point <em>x</em> = 0, we may denote the limits on the right and on the left respectively by ƒ(+0), ƒ(−0).</p>
+<p>Suppose we have an infinite series <em>u</em><sub>1</sub>(<em>x</em>) + <em>u</em><sub>2</sub>(<em>x</em>) + ... + <em>u<sub>n</sub></em>(<em>x</em>) + ... in which each term is a function of <em>x</em>, of known analytical form; let any value <em>x</em> = <em>c</em> (<em>a</em> ≦ <em>c</em> ≦ <em>b</em>) be substituted in the terms of the series, and suppose the sum of <em>n</em> terms of the arithmetical series so obtained approaches a definite limit as <em>n</em> is indefinitely increased; this limit is known as the sum of the series. If for every value of <em>c</em> such that <em>a</em> ≦ <em>c</em> ≦ <em>b</em> the sum exists and agrees with the value of ƒ(<em>c</em>), the series <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mo>∑</mo><mn>1</mn><mi>∞</mi></msubsup><msub><mi>u</mi><mi>n</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\sum_{1}^{\infty}u_n(x)</annotation></semantics></math> is said to represent the function (ƒ<em>x</em>) between the values <em>a</em>, <em>b</em> of the variable. If this is the case for all points within the given interval with the exception of a finite number, at any one of which either the series has no sum, or has a sum which does not agree with the value of the function, the series is said to represent “in general” the function for the given interval. If the sum of <em>n</em> terms of the series be denoted by S<sub><em>n</em></sub>(<em>c</em>), the condition that S<sub><em>n</em></sub>(<em>c</em>) converges to the value ƒ(<em>c</em>) is that, corresponding to any finite positive number δ as small as we please, a value <em>n</em><sub>1</sub> of <em>n</em> can be found such that if <em>n</em> ≧ <em>n</em><sub>1</sub>, |ƒ(<em>c</em>) − S<em>n</em>(<em>c</em>)| &lt; δ.</p>
+<p>Functions have also been considered which for an infinite number of points within the given interval have no definite value, and series have also been discussed which at an infinite number of points in the interval cease either to have a sum, or to have one which agrees with the value of the function; the narrower conception above will however be retained in the treatment of the subject in this article, reference to the wider class of cases being made only in connexion with the history of the theory of Fourier’s Series.</p>
+<p><em>Uniform Convergence of Series</em>.—If the series <em>u</em><sub>1</sub>(<em>x</em>) + <em>u</em><sub>2</sub>(<em>x</em>) + ... + <em>u</em><sub><em>n</em></sub>(<em>x</em>) + ... converge for every value of <em>x</em> in a given interval <em>a</em> to <em>b</em>, and its sum be denoted by S(<em>x</em>), then if, corresponding to a finite positive number δ, as small as we please, a finite number <em>n</em><sub>1</sub> can be found such that the arithmetical value of S(<em>x</em>) − S<sub><em>n</em></sub>(<em>x</em>), where <em>n</em> ⪚ <em>n</em><sub>1</sub> is less than δ for every value of <em>x</em> in the given interval, the series is said to converge uniformly in that interval. It may however happen that as <em>x</em> approaches a particular value the number of terms of the series which must be taken so that |S(<em>x</em>) − S<sub><em>n</em></sub>(<em>x</em>)| may be &lt; δ, increases indefinitely; the convergence of the series is then infinitely slow in the neighbourhood of such a point, and the series is not uniformly convergent throughout the given interval, although it converges at each point of the interval. If the number of such points in the neighbourhood of which the series ceases to converge uniformly be finite, they may be excluded by taking intervals of finite magnitude as small as we please containing such points, and considering the convergence of the series in the given interval with such sub-intervals excluded; the convergence of the series is now uniform throughout the remainder of the interval. The series is said to be <em>in general</em> uniformly convergent within the given interval <em>a</em> to <em>b</em> if it can be made uniformly convergent by the exclusion of a finite number of portions of the interval, each such portion being arbitrarily small. It is known that the sum of an infinite series of continuous terms can be discontinuous only at points in the neighbourhood of which the convergence of the series is not uniform, but non-uniformity of convergence of the series does not necessarily imply discontinuity in the sum.</p>
+<p><em>Form of Fourier’s Series</em>.—If it be assumed that a function ƒ(<em>x</em>) arbitrarily given for values of <em>x</em> such that 0 ≦ <em>x</em> ≦ <em>l</em> is capable of being represented in general by an infinite series of the form</p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mtext mathvariant="normal">A</mtext><mn>1</mn></msub><mo>sin</mo><mfrac><mrow><mi>π</mi><mi>x</mi></mrow><mi>l</mi></mfrac><mo>+</mo><msub><mtext mathvariant="normal">A</mtext><mn>2</mn></msub><mo>sin</mo><mfrac><mrow><mn>2</mn><mi>π</mi><mi>x</mi></mrow><mi>l</mi></mfrac><mo>+</mo><mi>…</mi><mo>+</mo><msub><mtext mathvariant="normal">A</mtext><mi>n</mi></msub><mo>sin</mo><mfrac><mrow><mi>n</mi><mi>π</mi><mi>x</mi></mrow><mi>l</mi></mfrac><mo>+</mo><mi>…</mi><mo>,</mo></mrow><annotation encoding="application/x-tex">\text{A}_1\sin \frac{\pi x}{l} + \text{A}_2\sin \frac{2\pi x}{l} + \dots + \text{A}_n\sin \frac{n\pi x }{l} + \dots,</annotation></semantics></math> and if it be further assumed that the series is in general uniformly convergent throughout the interval 0 to <em>l</em>, the form of the coefficients A can be determined. Multiply each term of the series by <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>sin</mo><mfrac><mrow><mi>n</mi><mi>π</mi><mi>x</mi></mrow><mi>l</mi></mfrac></mrow><annotation encoding="application/x-tex">\textstyle \sin \frac{n\pi x}{l}</annotation></semantics></math>, and integrate the product between the limits 0 and <em>l</em>, then in virtue of the property <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mo>∫</mo><mn>0</mn><mi>l</mi></msubsup><mo>sin</mo><mfrac><mrow><mi>n</mi><mi>π</mi><mi>x</mi></mrow><mi>l</mi></mfrac><mo>sin</mo><mfrac><mrow><msup><mi>n</mi><mi>′</mi></msup><mi>π</mi><mi>x</mi></mrow><mi>l</mi></mfrac><mi>d</mi><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\textstyle\int_0^l \sin\frac{n\pi x}{l} \sin\frac{n^\prime\pi x}{l}dx = 0</annotation></semantics></math>, or <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>l</mi></mrow><annotation encoding="application/x-tex">\textstyle\frac{1}{2}l</annotation></semantics></math>, according as <em>n</em>′ is not, or is, equal to <em>n</em>, we have <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>l</mi><msub><mtext mathvariant="normal">A</mtext><mi>n</mi></msub><mo>=</mo><msubsup><mo>∫</mo><mn>0</mn><mi>l</mi></msubsup><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>sin</mo><mfrac><mrow><mi>n</mi><mi>π</mi><mi>x</mi></mrow><mi>l</mi></mfrac><mi>d</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">\textstyle\frac{1}{2}l\text{A}_n = \int_0^l f(x) \sin\frac{n\pi x}{l}dx</annotation></semantics></math>, and thus the series is of the form</p>
+<p>$$ <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>2</mn><mi>l</mi></mfrac><msubsup><mo>∑</mo><mn>1</mn><mi>∞</mi></msubsup><mo>sin</mo><mfrac><mrow><mi>n</mi><mi>π</mi><mi>x</mi></mrow><mi>l</mi></mfrac><msubsup><mo>∫</mo><mn>0</mn><mi>l</mi></msubsup><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>sin</mo><mfrac><mrow><mi>n</mi><mi>π</mi><mi>x</mi></mrow><mi>l</mi></mfrac><mi>d</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">\textstyle\frac{2}{l}\sum_1^\infty\sin \frac{n\pi x}{l}\int_0^l f(x)\sin \frac{n\pi x}{l}dx</annotation></semantics></math> $$</p>
+<p>This method of determining the coefficients in the series would not be valid without the assumption that the series is in general uniformly convergent, for in accordance with a known theorem the sum of the integrals of the separate terms of the series is otherwise not necessarily equal to the integral of the sum. This assumption being made, it is further assumed that ƒ(<em>x</em>) is such that <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mo>∫</mo><mn>0</mn><mi>l</mi></msubsup><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>sin</mo><mfrac><mrow><mi>n</mi><mi>π</mi><mi>x</mi></mrow><mi>l</mi></mfrac><mi>d</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">\textstyle\int_0^l f(x)\sin \frac{n\pi x}{l}dx</annotation></semantics></math> has a definite meaning for every value of <em>n</em>.</p>
+<p>Before we proceed to examine the justification for the assumptions made, it is desirable to examine the result obtained, and to deduce other series from it. In order to obtain a series of the form</p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mtext mathvariant="normal">B</mtext><mn>0</mn></msub><mo>+</mo><msub><mtext mathvariant="normal">B</mtext><mn>1</mn></msub><mo>cos</mo><mfrac><mrow><mi>π</mi><mi>x</mi></mrow><mi>l</mi></mfrac><mo>+</mo><msub><mtext mathvariant="normal">B</mtext><mn>2</mn></msub><mo>cos</mo><mfrac><mrow><mn>2</mn><mi>π</mi><mi>x</mi></mrow><mi>l</mi></mfrac><mo>+</mo><mi>…</mi><mo>+</mo><msub><mtext mathvariant="normal">B</mtext><mi>n</mi></msub><mo>cos</mo><mfrac><mrow><mi>n</mi><mi>π</mi><mi>x</mi></mrow><mi>l</mi></mfrac><mo>+</mo><mi>…</mi></mrow><annotation encoding="application/x-tex">\text{B}_0 + \text{B}_1\cos\frac{\pi x}{l} + \text{B}_2\cos\frac{2\pi x}{l} + \dots + \text{B}_n\cos\frac{n\pi x}{l} + \dots</annotation></semantics></math></p>
+<p>for the representation of ƒ(<em>x</em>) in the interval 0 to <em>l</em>, let us apply the series (1) to represent the function <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>sin</mo><mfrac><mrow><mi>π</mi><mi>x</mi></mrow><mi>l</mi></mfrac></mrow><annotation encoding="application/x-tex">\textstyle f(x)\sin \frac{\pi x}{l}</annotation></semantics></math>; we thus find</p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>2</mn><mi>l</mi></mfrac><msubsup><mo>∑</mo><mn>1</mn><mi>∞</mi></msubsup><mo>sin</mo><mfrac><mrow><mi>n</mi><mi>π</mi><mi>x</mi></mrow><mi>l</mi></mfrac><munderover><mo>∫</mo><mn>0</mn><mi>l</mi></munderover><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>sin</mo><mfrac><mrow><mi>π</mi><mi>x</mi></mrow><mi>l</mi></mfrac><mo>sin</mo><mfrac><mrow><mi>n</mi><mi>π</mi><mi>x</mi></mrow><mi>l</mi></mfrac><mi>d</mi><mi>x</mi><mo>,</mo></mrow><annotation encoding="application/x-tex">\frac{2}{l} \sum_1^\infty \sin\frac{n\pi x}{l}\int\limits_0^l f(x)\sin\frac{\pi x}{l}\sin\frac{n\pi x}{l}dx,</annotation></semantics></math> or</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1</mn><mi>l</mi></mfrac><munderover><mo>∑</mo><mn>1</mn><mo accent="false">∞</mo></munderover><mo>sin</mo><mfrac><mrow><mi>n</mi><mi>π</mi><mi>x</mi></mrow><mi>l</mi></mfrac><munderover><mo>∫</mo><mn>0</mn><mi>l</mi></munderover><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">{</mo><mo>cos</mo><mfrac><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>π</mi><mi>x</mi></mrow><mi>l</mi></mfrac><mo>−</mo><mo>cos</mo><mfrac><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo>+</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>π</mi><mi>x</mi></mrow><mi>l</mi></mfrac><mo stretchy="true" form="postfix">}</mo></mrow><mi>d</mi><mi>x</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">
+\frac{1}{l} \sum_1^\infty \sin\frac{n\pi x}{l} \int\limits_0^l f(x)\left\{\cos \frac{(n-1)\pi x}{l} - \cos\frac{(n+1)\pi x}{l}\right \}dx.
+</annotation></semantics></math></p>
+<p>On rearrangement of the terms this becomes</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1</mn><mi>l</mi></mfrac><mo>sin</mo><mfrac><mrow><mi>π</mi><mi>x</mi></mrow><mi>l</mi></mfrac><munderover><mo>∫</mo><mn>0</mn><mi>l</mi></munderover><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>d</mi><mi>x</mi><mo>+</mo><mfrac><mn>2</mn><mi>l</mi></mfrac><mo>∑</mo><mo>sin</mo><mfrac><mrow><mi>π</mi><mi>x</mi></mrow><mi>l</mi></mfrac><mo>cos</mo><mfrac><mrow><mi>n</mi><mi>π</mi><mi>x</mi></mrow><mi>l</mi></mfrac><munderover><mo>∫</mo><mn>0</mn><mi>l</mi></munderover><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>cos</mo><mfrac><mrow><mi>n</mi><mi>π</mi><mi>x</mi></mrow><mi>l</mi></mfrac><mi>d</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">
+\frac{1}{l}\sin\frac{\pi x}{l}\int\limits_0^l f(x) dx + \frac{2}{l}\sum\sin\frac{\pi x}{l}\cos\frac{n \pi x}{l}\int\limits_0^l f(x)\cos\frac{n\pi x}{l}dx
+</annotation></semantics></math></p>
+<p>hence ƒ(<em>x</em>) is represented for the interval 0 to <em>l</em> by the series of cosines</p>
+<p>$$ <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1</mn><mi>l</mi></mfrac><munderover><mo>∫</mo><mn>0</mn><mi>l</mi></munderover><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>d</mi><mi>x</mi><mo>+</mo><mfrac><mn>2</mn><mi>l</mi></mfrac><msubsup><mo>∑</mo><mn>1</mn><mi>∞</mi></msubsup><mo>cos</mo><mfrac><mrow><mi>n</mi><mi>π</mi><mi>x</mi></mrow><mi>l</mi></mfrac><munderover><mo>∫</mo><mn>0</mn><mi>l</mi></munderover><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>cos</mo><mfrac><mrow><mi>n</mi><mi>π</mi><mi>x</mi></mrow><mi>l</mi></mfrac><mi>d</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">\frac{1}{l}\int\limits_0^l f(x)dx + \frac{2}{l}\sum_1^\infty\cos\frac{n\pi x}{l}\int\limits_0^l f(x)\cos\frac{n\pi x}{l}dx</annotation></semantics></math> $$</p>
+<p>We have thus seen, that with the assumptions made, the arbitrary function ƒ(<em>x</em>) may be represented, for the given interval, either by a series of sines, as in (1), or by a series of cosines, as in (2). Some important differences between the two series must, however, be noticed. In the first place, the series of sines has a vanishing sum when <em>x</em> = 0 or <em>x</em> = <em>l</em>; it therefore does not represent the function at the point <em>x</em> = 0, unless ƒ(0) = 0, or at the point <em>x</em> = <em>l</em>, unless ƒ(<em>l</em>) = 0, whereas the series (2) of cosines may represent the function at both these points. Again, let us consider what is represented by (1) and (2) for values of <em>x</em> which do not lie between 0 and <em>l</em>. As ƒ(<em>x</em>) is given only for values of <em>x</em> between 0 and <em>l</em>, the series at points beyond these limits have no necessary connexion with ƒ(<em>x</em>) unless we suppose that ƒ(<em>x</em>) is also given for such general values of <em>x</em> in such a way that the series continue to represent that function. If in (1) we change <em>x</em> into −<em>x</em>, leaving the coefficients unaltered, the series changes sign, and if <em>x</em> be changed into <em>x</em> + 2<em>l</em>, the series is unaltered; we infer that the series (1) represents an odd function of <em>x</em> and is periodic of period 2<em>l</em>; thus (1) will represent ƒ(<em>x</em>) in general for values of <em>x</em> between ±∞, only if ƒ(<em>x</em>) is odd and has a period 2<em>l</em>. If in (2) we change <em>x</em> into −<em>x</em>, the series is unaltered, and it is also unaltered by changing <em>x</em> into <em>x</em> + 2<em>l</em>; from this we see that the series (2) represents ƒ(<em>x</em>) for values of <em>x</em> between ±∞, only if ƒ(<em>x</em>) is an even function, and is periodic of period 2<em>l</em>. In general a function ƒ(<em>x</em>) arbitrarily given for all values of <em>x</em> between ±∞ is neither periodic nor odd, nor even, and is therefore not represented by either (1) or (2) except for the interval 0 to <em>l</em>.</p>
+<p>From (1) and (2) we can deduce a series containing both sines and cosines, which will represent a function ƒ(<em>x</em>) arbitrarily given in the interval −<em>l</em> to <em>l</em>, for that interval. We can express by (1) the function <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac><mrow><mo stretchy="true" form="prefix">{</mo><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>−</mo><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>−</mi><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">}</mo></mrow></mrow><annotation encoding="application/x-tex">\textstyle\frac{1}{2}\left\{f(x) - f(-x)\right\}</annotation></semantics></math> which is an odd function, and thus this function is represented for the interval −<em>l</em> to +<em>l</em> by</p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>2</mn><mi>l</mi></mfrac><mo>∑</mo><mo>sin</mo><mfrac><mrow><mi>n</mi><mi>π</mi><mi>x</mi></mrow><mi>l</mi></mfrac><munderover><mo>∫</mo><mn>0</mn><mi>l</mi></munderover><mfrac><mn>1</mn><mn>2</mn></mfrac><mrow><mo stretchy="true" form="prefix">{</mo><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>−</mo><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>−</mi><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">}</mo></mrow><mo>sin</mo><mfrac><mrow><mi>n</mi><mi>π</mi><mi>x</mi></mrow><mi>l</mi></mfrac><mi>d</mi><mi>x</mi><mo>;</mo></mrow><annotation encoding="application/x-tex">\frac{2}{l}\sum\sin\frac{n\pi x}{l}\int\limits_0^l\frac{1}{2}\left\{f(x)-f(-x)\right\}\sin\frac{n\pi x}{l}dx;</annotation></semantics></math> we can also express <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac><mrow><mo stretchy="true" form="prefix">{</mo><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>−</mi><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">}</mo></mrow></mrow><annotation encoding="application/x-tex">\textstyle\frac{1}{2}\left\{f(x) + f(-x)\right\}</annotation></semantics></math>, which is an even function, by means of (2), thus for the interval −<em>l</em> to +<em>l</em> this function is represented by</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1</mn><mi>l</mi></mfrac><munderover><mo>∫</mo><mn>0</mn><mi>l</mi></munderover><mfrac><mn>1</mn><mn>2</mn></mfrac><mrow><mo stretchy="true" form="prefix">{</mo><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>−</mi><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">}</mo></mrow><mi>d</mi><mi>x</mi><mo>+</mo><mfrac><mn>2</mn><mi>l</mi></mfrac><munderover><mo>∑</mo><mn>1</mn><mo accent="false">∞</mo></munderover><mo>cos</mo><mfrac><mrow><mi>n</mi><mi>π</mi><mi>x</mi></mrow><mi>l</mi></mfrac><munderover><mo>∫</mo><mn>0</mn><mi>l</mi></munderover><mfrac><mn>1</mn><mn>2</mn></mfrac><mrow><mo stretchy="true" form="prefix">{</mo><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>−</mi><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">}</mo></mrow><mo>cos</mo><mfrac><mrow><mi>n</mi><mi>π</mi><mi>x</mi></mrow><mi>l</mi></mfrac><mi>d</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">
+\frac{1}{l}\int\limits_0^l\frac{1}{2}\left\{f(x)+f(-x)\right\}dx + \frac{2}{l}\sum_1^\infty\cos\frac{n\pi x}{l}\int\limits_0^l\frac{1}{2}\left\{f(x)+f(-x)\right\}\cos\frac{n\pi x}{l}dx
+</annotation></semantics></math></p>
+<p>It must be observed that ƒ(−<em>x</em>) is absolutely independent of ƒ(<em>x</em>), the former being not necessarily deducible from the latter by putting −<em>x</em> for <em>x</em> in a formula; both ƒ(<em>x</em>) and ƒ(−<em>x</em>) are functions given arbitrarily and independently for the interval 0 to <em>l</em>. On adding the expressions together we obtain a series of sines and cosines which represents ƒ(<em>x</em>) for the interval −<em>l</em> to <em>l</em>. The integrals</p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><munderover><mo>∫</mo><mn>0</mn><mi>l</mi></munderover><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>−</mi><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>cos</mo><mfrac><mrow><mi>n</mi><mi>π</mi><mi>x</mi></mrow><mi>l</mi></mfrac><mi>d</mi><mi>x</mi><mo>,</mo><munderover><mo>∫</mo><mn>0</mn><mi>l</mi></munderover><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>−</mi><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>sin</mo><mfrac><mrow><mi>n</mi><mi>π</mi><mi>x</mi></mrow><mi>l</mi></mfrac><mi>d</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">\int\limits_0^l f(-x)\cos\frac{n\pi x}{l}dx, \int\limits_0^l f(-x)\sin\frac{n\pi x}{l}dx</annotation></semantics></math></p>
+<p>are equivalent to</p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><munderover><mo>∫</mo><mn>0</mn><mrow><mi>−</mi><mi>l</mi></mrow></munderover><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>cos</mo><mfrac><mrow><mi>n</mi><mi>π</mi><mi>x</mi></mrow><mi>l</mi></mfrac><mi>d</mi><mi>x</mi><mo>,</mo><mspace width="1.0em"></mspace><mo>+</mo><munderover><mo>∫</mo><mn>0</mn><mrow><mi>−</mi><mi>l</mi></mrow></munderover><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>sin</mo><mfrac><mrow><mi>n</mi><mi>π</mi><mi>x</mi></mrow><mi>l</mi></mfrac><mi>d</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">-\int\limits_0^{-l} f(x)\cos\frac{n\pi x}{l}dx, \quad +\int\limits_0^{-l} f(x)\sin\frac{n\pi x}{l}dx</annotation></semantics></math></p>
+<p>thus the series is</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1</mn><mrow><mn>2</mn><mi>l</mi></mrow></mfrac><munderover><mo>∫</mo><mrow><mi>−</mi><mi>l</mi></mrow><mi>l</mi></munderover><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>d</mi><mi>x</mi><mo>+</mo><mfrac><mn>1</mn><mi>l</mi></mfrac><munderover><mo>∑</mo><mn>1</mn><mo accent="false">∞</mo></munderover><mo>cos</mo><mfrac><mrow><mi>n</mi><mi>π</mi><mi>x</mi></mrow><mi>l</mi></mfrac><munderover><mo>∫</mo><mrow><mi>−</mi><mi>l</mi></mrow><mi>l</mi></munderover><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>cos</mo><mfrac><mrow><mi>n</mi><mi>π</mi><mi>x</mi></mrow><mi>l</mi></mfrac><mi>d</mi><mi>x</mi><mo>+</mo><mfrac><mn>1</mn><mi>l</mi></mfrac><munderover><mo>∑</mo><mn>1</mn><mo accent="false">∞</mo></munderover><mo>sin</mo><mfrac><mrow><mi>n</mi><mi>π</mi><mi>x</mi></mrow><mi>l</mi></mfrac><munderover><mo>∫</mo><mrow><mi>−</mi><mi>l</mi></mrow><mi>l</mi></munderover><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>sin</mo><mfrac><mrow><mi>n</mi><mi>π</mi><mi>x</mi></mrow><mi>l</mi></mfrac><mi>d</mi><mi>x</mi><mo>,</mo></mrow><annotation encoding="application/x-tex">
+\frac{1}{2l}\int\limits_{-l}^l f(x) dx + \frac{1}{l}\sum_1^\infty\cos\frac{n\pi x}{l}\int\limits_{-l}^lf(x)\cos\frac{n\pi x}{l}dx + \frac{1}{l}\sum_1^\infty\sin\frac{n\pi x}{l}\int\limits_{-l}^lf(x)\sin\frac{n\pi x}{l}dx,
+</annotation></semantics></math></p>
+<p>which may be written</p>
+<p>$$ <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1</mn><mrow><mn>2</mn><mi>l</mi></mrow></mfrac><munderover><mo>∫</mo><mrow><mi>−</mi><mi>l</mi></mrow><mi>l</mi></munderover><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mi>′</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>d</mi><mi>x</mi><mi>′</mi><mo>+</mo><mfrac><mn>1</mn><mi>l</mi></mfrac><msubsup><mo>∑</mo><mn>1</mn><mi>∞</mi></msubsup><munderover><mo>∫</mo><mrow><mi>−</mi><mi>l</mi></mrow><mi>l</mi></munderover><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mi>′</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>cos</mo><mfrac><mrow><mi>n</mi><mi>π</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>−</mo><mi>x</mi><mi>′</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mi>l</mi></mfrac><mi>d</mi><mi>x</mi><mi>′</mi></mrow><annotation encoding="application/x-tex">\frac{1}{2l}\int\limits_{-l}^l f(x&#39;)dx&#39; + \frac{1}{l}\sum_1^\infty\int\limits_{-l}^l f(x&#39;)\cos\frac{n\pi(x-x&#39;)}{l}dx&#39;</annotation></semantics></math> $$</p>
+<p>The series (3), which represents a function ƒ(<em>x</em>) arbitrarily given for the interval −<em>l</em> to <em>l</em>, is what is known as Fourier’s Series; the expressions (1) and (2) being regarded as the particular forms which (3) takes in the two cases, in which ƒ(−<em>x</em>) = −ƒ(<em>x</em>), or ƒ(−<em>x</em>) = ƒ(<em>x</em>) respectively. The expression (3) does not represent ƒ(<em>x</em>) at points beyond the interval −<em>l</em> to <em>l</em>, unless ƒ(<em>x</em>) has a period 2<em>l</em>. For a value of <em>x</em> within the interval, at which ƒ(<em>x</em>) is discontinuous, the sum of the series may cease to represent ƒ(<em>x</em>), but, as will be seen hereafter, has the value <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac><mrow><mo stretchy="true" form="prefix">{</mo><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>+</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>−</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">}</mo></mrow></mrow><annotation encoding="application/x-tex">\textstyle\frac{1}{2}\left\{f(x+0)+f(x-0)\right\}</annotation></semantics></math>, the mean of the limits at the points on the right and the left. The series represents the function at <em>x</em> = 0, unless the function is there discontinuous, in which case the series is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac><mrow><mo stretchy="true" form="prefix">{</mo><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>+</mi><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>−</mi><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">}</mo></mrow></mrow><annotation encoding="application/x-tex">\textstyle\frac{1}{2}\left\{f(+0)+f(-0)\right\}</annotation></semantics></math>; the series does not necessarily represent the function at the points <em>l</em> and −<em>l</em>, unless ƒ(<em>l</em>) = ƒ(−<em>l</em>). Its sum at either of these points is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac><mrow><mo stretchy="true" form="prefix">{</mo><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>l</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>−</mi><mi>l</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">}</mo></mrow></mrow><annotation encoding="application/x-tex">\textstyle\frac{1}{2}\left\{f(l)+f(-l)\right\}</annotation></semantics></math>.</p>
+<p><em>Examples of Fourier’s Series</em>.—(<em>a</em>) Let ƒ(<em>x</em>) be given from 0 to <em>l</em>, by ƒ(<em>x</em>) = <em>c</em>, when 0 ≦ <em>x</em> &lt; ½<em>l</em>, and by f(<em>x</em>)= −<em>c</em> from ½<em>l</em> to <em>l</em>; it is required to find a sine series, and also a cosine series, which shall represent the function in the interval.</p>
+<p>We have</p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><munderover><mo>∫</mo><mn>0</mn><mi>l</mi></munderover><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>sin</mo><mfrac><mrow><mi>n</mi><mi>π</mi><mi>x</mi></mrow><mi>l</mi></mfrac><mi>d</mi><mi>x</mi><mo>=</mo><mi>c</mi><munderover><mo>∫</mo><mn>0</mn><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>l</mi></mrow></munderover><mo>sin</mo><mfrac><mrow><mi>n</mi><mi>π</mi><mi>x</mi></mrow><mi>l</mi></mfrac><mi>d</mi><mi>x</mi><mo>−</mo><mi>c</mi><munderover><mo>∫</mo><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>l</mi></mrow><mi>l</mi></munderover><mo>sin</mo><mfrac><mrow><mi>n</mi><mi>π</mi><mi>x</mi></mrow><mi>l</mi></mfrac><mi>d</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">\int\limits_0^l f(x)\sin\frac{n\pi x}{l}dx =c\int\limits_0^{\frac{1}{2}l}\sin\frac{n\pi x}{l}dx - c\int\limits_{\frac{1}{2}l}^l\sin\frac{n\pi x}{l}dx</annotation></semantics></math></p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mfrac><mrow><mi>c</mi><mi>l</mi></mrow><mrow><mi>n</mi><mi>π</mi></mrow></mfrac><mrow><mo stretchy="true" form="prefix">(</mo><mo>cos</mo><mi>n</mi><mi>π</mi><mo>−</mo><mn>2</mn><mo>cos</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>n</mi><mi>π</mi><mo>+</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">=\frac{cl}{n\pi}(\cos n\pi - 2\cos \frac{1}{2}n\pi + 1).</annotation></semantics></math></p>
+<p>This vanishes if <em>n</em> is odd, and if <em>n</em> = 4<em>m</em>, but if <em>n</em> = 4<em>m</em> + 2 it is equal to <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mfrac><mrow><mn>4</mn><mi>c</mi><mi>l</mi></mrow><mrow><mi>n</mi><mi>π</mi></mrow></mfrac><annotation encoding="application/x-tex">\textstyle \frac{4cl}{n\pi}</annotation></semantics></math>; the series is therefore</p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>4</mn><mi>c</mi></mrow><mi>π</mi></mfrac><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>sin</mo><mfrac><mrow><mn>2</mn><mi>π</mi><mi>x</mi></mrow><mi>l</mi></mfrac><mo>+</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>sin</mo><mfrac><mrow><mn>6</mn><mi>π</mi><mi>x</mi></mrow><mi>l</mi></mfrac><mo>+</mo><mfrac><mn>1</mn><mn>5</mn></mfrac><mo>sin</mo><mfrac><mrow><mn>10</mn><mi>π</mi><mi>x</mi></mrow><mi>l</mi></mfrac><mo>+</mo><mi>…</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\frac{4c}{\pi}\left(\frac{1}{2}\sin\frac{2\pi x}{l} + \frac{1}{3}\sin\frac{6\pi x}{l} + \frac{1}{5}\sin\frac{10\pi x}{l}+\dots\right)</annotation></semantics></math></p>
+<p>For unrestricted values of <em>x</em>, this series represents the ordinates of the series of straight lines in <a href="../ed11v10/1085.html">fig. 1</a>, except that it vanishes at the points 0, ½<em>l</em>, <em>l</em>, 3/2<em>l</em> ... <a class="figlink" href="https://commons.wikimedia.org/wiki/File:EB1911_-_Fourier%27s_series_-_Fig._1.png"><img class="fig" loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/EB1911_-_Fourier%27s_series_-_Fig._1.png?width=500" alt=""></a><br />
+Fig. 1.</p>
+<p>We find similarly that the same function is represented by the series</p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>4</mn><mi>c</mi></mrow><mi>π</mi></mfrac><mrow><mo stretchy="true" form="prefix">(</mo><mo>cos</mo><mfrac><mrow><mi>π</mi><mi>x</mi></mrow><mi>l</mi></mfrac><mo>−</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>cos</mo><mfrac><mrow><mn>3</mn><mi>π</mi><mi>x</mi></mrow><mi>l</mi></mfrac><mo>+</mo><mfrac><mn>1</mn><mn>5</mn></mfrac><mo>cos</mo><mfrac><mrow><mn>5</mn><mi>π</mi><mi>x</mi></mrow><mi>l</mi></mfrac><mo>−</mo><mi>+</mi><mi>…</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\frac{4c}{\pi}\left(\cos\frac{\pi x}{l} - \frac{1}{3}\cos\frac{3\pi x}{l} + \frac{1}{5}\cos\frac{5\pi x}{l} - + \dots\right)</annotation></semantics></math></p>
+<p>during the interval 0 to <em>l</em>; for general values of <em>x</em> the series represents the ordinate of the broken line in <a href="../ed11v10/1085.html">fig. 2</a>, except that it vanishes at the points ½<em>l</em>, 3/2<em>l</em> ...</p>
+<p><a class="figlink" href="https://commons.wikimedia.org/wiki/File:EB1911_-_Fourier%27s_series_-_Fig._2.png"><img class="fig" loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/EB1911_-_Fourier%27s_series_-_Fig._2.png?width=500" alt=""></a><br />
+Fig. 2.</p>
+<p>(<em>b</em>) Let ƒ(<em>x</em>) = <em>x</em> from 0 to ½<em>l</em>, and f(<em>x</em>) = <em>l</em> − <em>x</em>, from ½<em>l</em> to <em>l</em>; then</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><munderover><mo>∫</mo><mn>0</mn><mi>l</mi></munderover><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>sin</mo><mfrac><mrow><mi>n</mi><mi>π</mi><mi>x</mi></mrow><mi>l</mi></mfrac><mi>d</mi><mi>x</mi><mo>=</mo><munderover><mo>∫</mo><mn>0</mn><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>l</mi></mrow></munderover><mi>x</mi><mo>sin</mo><mfrac><mrow><mi>n</mi><mi>π</mi><mi>x</mi></mrow><mi>l</mi></mfrac><mi>d</mi><mi>x</mi><mo>+</mo><munderover><mo>∫</mo><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>l</mi></mrow><mi>l</mi></munderover><mrow><mo stretchy="true" form="prefix">(</mo><mi>l</mi><mo>−</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>sin</mo><mfrac><mrow><mi>n</mi><mi>π</mi><mi>x</mi></mrow><mi>l</mi></mfrac><mi>d</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">
+\int\limits_0^l f(x) \sin\frac{n\pi x}{l}dx = \int\limits_0^{\frac{1}{2}l}x\sin\frac{n\pi x}{l}dx + \int\limits_{\frac{1}{2}l}^l(l-x)\sin\frac{n\pi x}{l}dx
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mi>−</mi><mfrac><msup><mi>l</mi><mn>2</mn></msup><mrow><mn>2</mn><mi>n</mi><mi>π</mi></mrow></mfrac><mo>cos</mo><mfrac><mrow><mi>n</mi><mi>π</mi></mrow><mn>2</mn></mfrac><mo>+</mo><mfrac><msup><mi>l</mi><mn>2</mn></msup><mrow><msup><mi>n</mi><mn>2</mn></msup><msup><mi>π</mi><mn>2</mn></msup></mrow></mfrac><mo>sin</mo><mfrac><mrow><mi>n</mi><mi>π</mi></mrow><mn>2</mn></mfrac><mo>+</mo><mfrac><msup><mi>l</mi><mn>2</mn></msup><mrow><mi>n</mi><mi>π</mi></mrow></mfrac><mrow><mo stretchy="true" form="prefix">(</mo><mo>cos</mo><mfrac><mrow><mi>n</mi><mi>π</mi></mrow><mn>2</mn></mfrac><mo>−</mo><mo>cos</mo><mi>n</mi><mi>π</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mfrac><msup><mi>l</mi><mn>2</mn></msup><mrow><mi>n</mi><mi>π</mi></mrow></mfrac><mo>cos</mo><mi>n</mi><mi>π</mi><mo>−</mo><mfrac><msup><mi>l</mi><mn>2</mn></msup><mrow><mn>2</mn><mi>n</mi><mi>π</mi></mrow></mfrac><mo>cos</mo><mfrac><mrow><mi>n</mi><mi>π</mi></mrow><mn>2</mn></mfrac><mo>+</mo><mfrac><msup><mi>l</mi><mn>2</mn></msup><mrow><msup><mi>n</mi><mn>2</mn></msup><msup><mi>π</mi><mn>2</mn></msup></mrow></mfrac><mo>sin</mo><mfrac><mrow><mi>n</mi><mi>π</mi></mrow><mn>2</mn></mfrac></mrow><annotation encoding="application/x-tex">
+=-\frac{l^2}{2n\pi}\cos\frac{n\pi}{2} + \frac{l^2}{n^2\pi^2}\sin\frac{n\pi}{2} + \frac{l^2}{n\pi}\left(\cos\frac{n\pi}{2}-\cos n\pi\right)+ \frac{l^2}{n\pi}\cos n\pi - \frac{l^2}{2n\pi}\cos\frac{n\pi}{2} + \frac{l^2}{n^2\pi^2}\sin\frac{n\pi}{2}
+</annotation></semantics></math></p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mfrac><mrow><mn>2</mn><msup><mi>l</mi><mn>2</mn></msup></mrow><mrow><msup><mi>n</mi><mn>2</mn></msup><msup><mi>π</mi><mn>2</mn></msup></mrow></mfrac><mo>sin</mo><mfrac><mrow><mi>n</mi><mi>π</mi></mrow><mn>2</mn></mfrac></mrow><annotation encoding="application/x-tex">= \frac{2l^2}{n^2\pi^2}\sin\frac{n\pi}{2}</annotation></semantics></math></p>
+<p>hence the sine series is</p>
+<table>
+<thead>
+<tr>
+<th>4<em>l</em></th>
+<th>( sin</th>
+<th><em>nx</em></th>
+<th>−</th>
+<th>1</th>
+<th>sin</th>
+<th>3π<em>x</em></th>
+<th>+</th>
+<th>1</th>
+<th>sin</th>
+<th>5π<em>x</em></th>
+<th>− . . . )</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>π<sup>2</sup></td>
+<td>( sin</td>
+<td><em>l</em></td>
+<td>−</td>
+<td>3<sup>2</sup></td>
+<td>sin</td>
+<td><em>l</em></td>
+<td>+</td>
+<td>5<sup>2</sup></td>
+<td>sin</td>
+<td><em>l</em></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>For general values of <em>x</em>, the series represents the ordinates of the row of broken lines in <a href="../ed11v10/1085.html">fig. 3</a>. <a class="figlink" href="https://commons.wikimedia.org/wiki/File:EB1911_-_Fourier%27s_series_-_Fig._3.png"><img class="fig" loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/EB1911_-_Fourier%27s_series_-_Fig._3.png?width=500" alt=""></a><br />
+Fig. 3.</p>
+<p>The cosine series, which represents the same function for the interval 0 to <em>l</em>, may be found to be</p>
+<table>
+<thead>
+<tr>
+<th>1</th>
+<th><em>l</em> −</th>
+<th>2<em>l</em></th>
+<th>( cos</th>
+<th>2πx</th>
+<th>+</th>
+<th>1</th>
+<th>cos</th>
+<th>6πx</th>
+<th>+</th>
+<th>1</th>
+<th>cos</th>
+<th>10πx</th>
+<th>+ ... )</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4</td>
+<td><em>l</em> −</td>
+<td>π<sup>2</sup></td>
+<td>( cos</td>
+<td><em>l</em></td>
+<td>+</td>
+<td>3<sup>2</sup></td>
+<td>cos</td>
+<td><em>l</em></td>
+<td>+</td>
+<td>5<sup>2</sup></td>
+<td>cos</td>
+<td><em>l</em></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>This series represents for general values of <em>x</em> the ordinate of the set of broken lines in <a href="../ed11v10/1085.html">fig. 4</a>.</p>
+<p><a class="figlink" href="https://commons.wikimedia.org/wiki/File:EB1911_-_Fourier%27s_series_-_Fig._4.png"><img class="fig" loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/EB1911_-_Fourier%27s_series_-_Fig._4.png?width=500" alt=""></a><br />
+Fig. 4.</p>
+<p><em>Dirichlet’s Integral</em>.—The method indicated by Fourier, but first carried out rigorously by Dirichlet, of proving that, with certain restrictions as to the nature of the function ƒ(<em>x</em>), that function is in general represented by the series (3), consists in finding the sum of <em>n</em>+1 terms of that series, and then investigating the limiting value of the sum, when <em>n</em> is increased indefinitely. It thus appears that the series is convergent, and that the value towards which its sum converges is ½ {ƒ(<em>x</em> + 0) + ƒ(<em>x</em> − 0)}, which is in general equal to ƒ(<em>x</em>). It will be convenient throughout to take −π to π as the given interval; any interval −<em>l</em> to <em>l</em> may be reduced to this by changing <em>x</em> into <em>lx</em>/π, and thus there is no loss of generality.</p>
+<p>We find by an elementary process that</p>
+<table>
+<thead>
+<tr>
+<th>½ + cos (<em>x</em> − <em>x</em>′) + cos 2(<em>x</em> − <em>x</em>′) + . . . + cos <em>n</em>(<em>x</em> − <em>x</em>′) =</th>
+<th>sin 2<em>n</em> + 1/2 (<em>x</em>′ – <em>x</em>)</th>
+<th>.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>½ + cos (<em>x</em> − <em>x</em>′) + cos 2(<em>x</em> − <em>x</em>′) + . . . + cos <em>n</em>(<em>x</em> − <em>x</em>′) =</td>
+<td>2 sin ½ (<em>x</em>′ – <em>x</em>)</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Hence, with the new notation, the sum of the first <em>n</em>+1 terms of (3) is</p>
+<table>
+<thead>
+<tr>
+<th>1/π ∫ π –π ƒ(<em>x</em>′)</th>
+<th>sin 2<em>n</em> + 1/2 (<em>x</em>′ – <em>x</em>)</th>
+<th><em>dx</em>′.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1/π ∫ π –π ƒ(<em>x</em>′)</td>
+<td>2 sin ½ (<em>x</em>′ – <em>x</em>)</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>If we suppose ƒ(<em>x</em>) to be continued beyond the interval −π to π, in such a way that ƒ(<em>x</em>) = ƒ(<em>x</em> + 2π), we may replace the limits in this integral by <em>x</em> + π, <em>x</em> − π respectively; if we then put <em>x</em>′ − <em>x</em> = 2<em>z</em>, and let ƒ(<em>x</em>′) = F(<em>z</em>), the expression becomes <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1</mn><mi>π</mi></mfrac><msubsup><mo>∫</mo><mrow><mi>−</mi><mfrac><mi>π</mi><mn>2</mn></mfrac></mrow><mfrac><mi>π</mi><mn>2</mn></mfrac></msubsup><mi>F</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>z</mi><mo stretchy="true" form="postfix">)</mo></mrow><mfrac><mrow><mrow><mtext mathvariant="normal">sin </mtext><mspace width="0.333em"></mspace></mrow><mi>m</mi><mi>z</mi></mrow><mrow><mrow><mtext mathvariant="normal">sin </mtext><mspace width="0.333em"></mspace></mrow><mi>z</mi></mrow></mfrac><mi>d</mi><mi>z</mi></mrow><annotation encoding="application/x-tex">\frac{1}{\pi} \int_{-\frac{\pi}{2}}^{\frac{\pi}{2}} F(z)\frac{\text{sin } mz}{\text{sin } z} dz</annotation></semantics></math>, where <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>=</mo><mn>2</mn><mi>n</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">m = 2n + 1</annotation></semantics></math>; this expression may be written in the form</p>
+<p>$$ <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1</mn><mi>π</mi></mfrac><msubsup><mo>∫</mo><mn>0</mn><mfrac><mi>π</mi><mn>2</mn></mfrac></msubsup><mi>F</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>z</mi><mo stretchy="true" form="postfix">)</mo></mrow><mfrac><mrow><mrow><mtext mathvariant="normal">sin </mtext><mspace width="0.333em"></mspace></mrow><mi>m</mi><mi>z</mi></mrow><mrow><mrow><mtext mathvariant="normal">sin </mtext><mspace width="0.333em"></mspace></mrow><mi>z</mi></mrow></mfrac><mi>d</mi><mi>z</mi><mo>+</mo><mfrac><mn>1</mn><mi>π</mi></mfrac><msubsup><mo>∫</mo><mn>0</mn><mfrac><mi>π</mi><mn>2</mn></mfrac></msubsup><mi>F</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>−</mi><mi>z</mi><mo stretchy="true" form="postfix">)</mo></mrow><mfrac><mrow><mrow><mtext mathvariant="normal">sin </mtext><mspace width="0.333em"></mspace></mrow><mi>m</mi><mi>z</mi></mrow><mrow><mrow><mtext mathvariant="normal">sin </mtext><mspace width="0.333em"></mspace></mrow><mi>z</mi></mrow></mfrac><mi>d</mi><mi>z</mi><mi>.</mi><mi>.</mi><mi>.</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">\frac{1}{\pi} \int_{0}^{\frac{\pi}{2}} F(z)\frac{\text{sin } mz}{\text{sin } z} dz + \frac{1}{\pi} \int_{0}^{\frac{\pi}{2}} F(-z)\frac{\text{sin } mz}{\text{sin } z} dz....</annotation></semantics></math> $$</p>
+<p>We require therefore to find the limiting value, when <em>m</em> is indefinitely increased, of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mo>∫</mo><mn>0</mn><mfrac><mi>π</mi><mn>2</mn></mfrac></msubsup><mi>F</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>z</mi><mo stretchy="true" form="postfix">)</mo></mrow><mfrac><mrow><mrow><mtext mathvariant="normal">sin </mtext><mspace width="0.333em"></mspace></mrow><mi>m</mi><mi>z</mi></mrow><mrow><mrow><mtext mathvariant="normal">sin </mtext><mspace width="0.333em"></mspace></mrow><mi>z</mi></mrow></mfrac><mi>d</mi><mi>z</mi></mrow><annotation encoding="application/x-tex">\int_{0}^{\frac{\pi}{2}} F(z)\frac{\text{sin } mz}{\text{sin } z} dz</annotation></semantics></math>; the form of the second integral being essentially the same. This integral, or rather the slightly more general one <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mo>∫</mo><mn>0</mn><mi>h</mi></msubsup><mi>F</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>z</mi><mo stretchy="true" form="postfix">)</mo></mrow><mfrac><mrow><mrow><mtext mathvariant="normal">sin </mtext><mspace width="0.333em"></mspace></mrow><mi>m</mi><mi>z</mi></mrow><mrow><mrow><mtext mathvariant="normal">sin </mtext><mspace width="0.333em"></mspace></mrow><mi>z</mi></mrow></mfrac><mi>d</mi><mi>z</mi></mrow><annotation encoding="application/x-tex">\int_{0}^{h} F(z)\frac{\text{sin } mz}{\text{sin } z} dz</annotation></semantics></math>, when 0 &lt; <em>h</em> ≦ ½π, is known as Dirichlet’s integral. If we write <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>z</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>F</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>z</mi><mo stretchy="true" form="postfix">)</mo></mrow><mfrac><mi>z</mi><mrow><mrow><mtext mathvariant="normal">sin </mtext><mspace width="0.333em"></mspace></mrow><mi>z</mi></mrow></mfrac></mrow><annotation encoding="application/x-tex">X(z) = F(z) \frac{z}{\text{sin } z}</annotation></semantics></math>, the integral becomes <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mo>∫</mo><mn>0</mn><mi>h</mi></msubsup><mi>X</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>z</mi><mo stretchy="true" form="postfix">)</mo></mrow><mfrac><mrow><mrow><mtext mathvariant="normal">sin </mtext><mspace width="0.333em"></mspace></mrow><mi>m</mi><mi>z</mi></mrow><mrow><mrow><mtext mathvariant="normal">sin </mtext><mspace width="0.333em"></mspace></mrow><mi>z</mi></mrow></mfrac><mi>d</mi><mi>z</mi></mrow><annotation encoding="application/x-tex">\int_{0}^{h} X(z)\frac{\text{sin } mz}{\text{sin } z} dz</annotation></semantics></math>, which is the form in which the integral is frequently considered.</p>
+<p><em>The Second Mean-Value Theorem</em>.—The limiting value of Dirichlet’s integral may be conveniently investigated by means of a theorem in the integral calculus known as the second mean-value theorem. Let <em>a</em>, <em>b</em> be two fixed finite numbers such that <em>a</em> &lt; <em>b</em>, and suppose ƒ(<em>x</em>), φ(<em>x</em>) are two functions which have finite and determinate values everywhere in the interval except for a finite number of points; suppose further that the functions ƒ(<em>x</em>), φ(<em>x</em>) are integrable throughout the interval, and that as <em>x</em> increases from <em>a</em> to <em>b</em> the function ƒ(<em>x</em>) is monotone, <em>i.e.</em> either never diminishes or never increases; the theorem is that <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mo>∫</mo><mi>a</mi><mi>b</mi></msubsup><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>ϕ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>d</mi><mi>x</mi><mo>=</mo><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><msubsup><mo>∫</mo><mi>a</mi><mi>ξ</mi></msubsup><mi>ϕ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>d</mi><mi>x</mi><mo>+</mo><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo>−</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><msubsup><mo>∫</mo><mi>ξ</mi><mi>b</mi></msubsup><mi>ϕ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>d</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">\int_{a}^{b}f(x)\phi(x)dx=f(a+0)\int_{a}^{\xi}\phi (x)dx+f(b-0) \int_{\xi}^{b}\phi (x)dx</annotation></semantics></math></p>
+<p>when ξ is some point between <em>a</em> and <em>b</em>, and ƒ(<em>a</em>), ƒ(<em>b</em>) may be written for ƒ(<em>a</em> + 0), ƒ(<em>b</em> − 0) unless <em>a</em> or <em>b</em> is a point of discontinuity of the function ƒ(<em>x</em>).</p>
+<p>To prove this theorem, we observe that, since the product of two integrable functions is an integrable function, ∫ <em>b</em> <em>a</em> ƒ(<em>x</em>) φ(<em>x</em>) <em>dx</em> exists, and may be regarded as the limit of the sum of a series</p>
+<p>ƒ(<em>x</em><sub>0</sub>) φ(<em>x</em><sub>0</sub>) (<em>x</em><sub>1</sub> − <em>x</em><sub>0</sub>) + ƒ(<em>x</em><sub>1</sub>) φ(<em>x</em><sub>1</sub>) (<em>x</em><sub>2</sub> − <em>x</em><sub>1</sub>) + . . . + ƒ(<em>x</em><sub><em>n</em>−1</sub>) φ(<em>x</em><sub><em>n</em>−1</sub>) (<em>x</em><sub><em>n</em></sub> − <em>x</em><sub><em>n</em>−1</sub>)</p>
+<p>where <em>x</em><sub>0</sub> = <em>a</em>, <em>x</em><sub><em>n</em></sub> = <em>b</em> and <em>x</em><sub>1</sub>, <em>x</em><sub>2</sub> . . . <em>x</em><sub><em>n</em>−1</sub> are <em>n</em> − 1 intermediate points. We can express φ(<em>x</em><sub><em>r</em></sub>) (<em>x</em><sub><em>r</em>+1</sub> − <em>x</em><sub><em>r</em></sub>) in the form Y<sub><em>r</em>+1</sub> − Y<sub><em>r</em></sub>, by putting</p>
+<p>Y<sub><em>r</em></sub> = ΣK=<em>r</em> K=1 φ (<em>x</em>K−1) (<em>x</em>K − <em>x</em>K−1), Y<sub>0</sub> = 0.</p>
+<p>Writing X<sub><em>r</em></sub> for ƒ(<em>x</em><sub><em>r</em></sub>), the series becomes</p>
+<p>X<sub>0</sub> (Y<sub>1</sub> − Y<sub>0</sub>) + X<sub>1</sub> (Y<sub>2</sub> − Y<sub>1</sub>) + ... + X<sub><em>n</em>−1</sub> (Y<sub><em>n</em></sub> − Y<sub><em>n</em>−1</sub>)</p>
+<p>or</p>
+<p>Y<sub>1</sub> (X<sub>0</sub> − X<sub>1</sub>) + Y<sub>2</sub> (X<sub>1</sub> − X<sub>2</sub>) + ... + Y<sub><em>n</em></sub>(X<sub><em>n</em>−1</sub> − X<sub><em>n</em></sub>) + Y<sub><em>n</em></sub>X<sub><em>n</em></sub>.</p>
+<p>Now, by supposition, all the numbers Y<sub>1</sub>, Y<sub>2</sub> ... Y<sub><em>n</em></sub> are finite, and all the numbers X<em>r</em>−1 − X<sub><em>r</em></sub> are of the same sign, hence by a known algebraical theorem the series is equal to M (X<sub>0</sub> − X<sub><em>n</em></sub>) + Y<sub><em>n</em></sub>X<sub><em>n</em></sub>, where M is a number intermediate between the greatest and the least of the numbers Y<sub>1</sub>, Y<sub>2</sub>, ... Y<sub><em>n</em></sub>. This remains true however many partial intervals are taken, and therefore, when their number is increased indefinitely, and their breadths are diminished indefinitely according to any law, we have <span class="math inline">$\int_{a}^{b} f(x) \phi (x)dx=\{f(a)-f(b)\} \bar \text{M} + f(b) \int_{a}^{b} \phi (x)dx$</span></p>
+<p>when M is intermediate between the greatest and least values which <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mo>∫</mo><mi>a</mi><mi>x</mi></msubsup><mi>ϕ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>d</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">\int_{a}^{x} \phi (x)dx</annotation></semantics></math> can have, when <em>x</em> is in the given integral. Now this integral is a continuous function of its upper limit <em>x</em>, and therefore there is a value of <em>x</em> in the interval, for which it takes any particular value between the greatest and least values that it has. There is therefore a value φ between <em>a</em> and <em>b</em>, such that <span class="math inline">$\bar \text{M} = \int_{a}^{\xi}\phi (x)dx$</span>, hence</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mo>∫</mo><mi>a</mi><mi>b</mi></msubsup><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>ϕ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>d</mi><mi>x</mi><mo>=</mo><mo stretchy="false" form="prefix">{</mo><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>−</mo><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="false" form="postfix">}</mo><msubsup><mo>∫</mo><mi>a</mi><mi>ξ</mi></msubsup><mi>ϕ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>d</mi><mi>x</mi><mo>+</mo><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow><msubsup><mo>∫</mo><mi>a</mi><mi>b</mi></msubsup><mi>ϕ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>d</mi><mi>x</mi><mo>=</mo><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow><msubsup><mo>∫</mo><mi>a</mi><mi>ξ</mi></msubsup><mi>ϕ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>d</mi><mi>x</mi><mo>+</mo><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow><msubsup><mo>∫</mo><mi>ξ</mi><mi>b</mi></msubsup><mi>ϕ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>d</mi><mi>x</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">
+\int_{a}^{b}f(x)\phi(x)dx=\{f(a) - f(b)\} \int_{a}^{\xi} \phi(x)dx+f(b) \int_{a}^{b}\phi(x)dx = f(a)\int_{a}^{\xi} \phi(x)dx+f(b)\int_{\xi}^{b}\phi(x)dx.
+</annotation></semantics></math></p>
+<p>If the interval contains any finite numbers of points of discontinuity of ƒ(<em>x</em>) or φ(<em>x</em>), the method of proof still holds good, provided these points are avoided in making the subdivisions; in particular if either of the ends be a point of discontinuity of ƒ(<em>x</em>), we write ƒ(<em>a</em> + 0) or ƒ(<em>b</em> − 0), for ƒ(<em>a</em>) or ƒ(<em>b</em>), it being assumed that these limits exist.</p>
+<p><em>Functions, with Limited Variation.</em>—The condition that ƒ(<em>x</em>), in the mean-value theorem, either never increases or never diminishes as <em>x</em> increases from a to b, places a restriction upon the applications of the theorem. We can, however, show that a function ƒ(<em>x</em>) which is finite and continuous between <em>a</em> and <em>b</em>, except for a finite number of ordinary discontinuities, and which only changes from increasing to diminishing or vice versa, a finite number of times, as <em>x</em> increases from a to b, may be expressed as the difference of two functions ƒ<sub>1</sub>(<em>x</em>), ƒ<sub>2</sub>(<em>x</em>), neither of which ever diminishes as <em>x</em> passes from a to b, and that these functions are finite and continuous, except that one or both of them are discontinuous at the points where the given function is discontinuous. Let α, β be two consecutive points at which ƒ(<em>x</em>) is discontinuous, consider any point <em>x</em><sub>1</sub>, such that α ≦ <em>x</em><sub>1</sub> ≦ β, and suppose that at the points M<sub>1</sub>, M<sub>2</sub> ... M<sub><em>r</em></sub> between α and <em>x</em><sub>1</sub>, ƒ(<em>x</em>) is a maximum, and at <em>m</em><sub>1</sub>, <em>m</em><sub>2</sub> ... <em>m</em><sub><em>r</em></sub>, it is a minimum; we will suppose, for example, that the ascending order of values is α, M<sub>1</sub>, <em>m</em><sub>1</sub>, M<sub>2</sub>, <em>m</em><sub>2</sub> ... M<sub><em>r</em></sub>, <em>m</em><sub><em>r</em></sub>, <em>x</em><sub>1</sub>; it will make no essential difference in the argument if <em>m</em><sub>1</sub> comes before M<sub>1</sub>, or if M<sub><em>r</em></sub> immediately precedes <em>x</em><sub>1</sub>, M<sub><em>r</em>−1</sub> being then the last minimum.</p>
+<p>Let</p>
+<p>ψ(<em>x</em><sub>1</sub>) = [ƒ(M<sub>1</sub>) − ƒ(α + 0)] + [ƒ(M<sub>2</sub>) − ƒ(<em>m</em><sub>1</sub>)] + ... + [ƒ(M<sub><em>r</em></sub>) − ƒ(<em>m**r</em>−1)] + [ƒ(<em>x</em><sub>1</sub>) − ƒ(<em>m</em><sub><em>r</em></sub>)]; now let (<em>x</em><sub>1</sub>) increase until it reaches the value (M<sub><em>r</em>+1</sub>) at which ƒ(<em>x</em>) is again a maximum, then let</p>
+<p>ψ(<em>x</em><sub>1</sub>) = [ƒ(M<sub>1</sub>) − ƒ(α + 0)] + [ƒ(M<sub>2</sub>) − ƒ(<em>m</em><sub>1</sub>)] + . . . + [ƒ(M<sub><em>r</em></sub>) − ƒ(<em>m</em><sub><em>r</em>−1</sub>)] + [ƒ(M<sub><em>r</em>+1</sub>) − ƒ(<em>m</em><sub><em>r</em></sub>)]; and suppose as <em>x</em> increases beyond the value M<sub><em>r</em>+1</sub>, ψ(<em>x</em><sub>1</sub>) remains constant until the next minimum <em>m</em><sub><em>r</em>+1</sub> is reached, when it again becomes variable; we see that ψ(<em>x</em><sub>1</sub>) is essentially positive and never diminishes as <em>x</em> increases.</p>
+<p>Let</p>
+<p>χ(<em>x</em><sub>1</sub>) = [ƒ(M<sub>1</sub>) − f(<em>m</em><sub>1</sub>)] + [ƒ(M<sub>2</sub>) − ƒ(<em>m</em><sub>1</sub>)] + ... + [ƒ(M<sub><em>r</em></sub>) − ƒ(<em>m</em><sub><em>r</em></sub>)], then let <em>x</em><sub>1</sub> increase until it is beyond the next maximum M<sub><em>r</em>+1</sub>, and then let</p>
+<p>χ(<em>x</em><sub>1</sub>) = [ƒ(M<sub>1</sub>) − ƒ(<em>m</em><sub>1</sub>)] + [ƒ(M<sub>2</sub>) − ƒ(<em>m</em><sub>1</sub>)] + . . . + [ƒ(M<sub><em>r</em></sub>) − ƒ(<em>m</em><sub><em>r</em></sub>)] + [ƒ(M<sub><em>r</em>+1</sub>) − ƒ(<em>x</em><sub>1</sub>)]</p>
+<p>thus χ(<em>x</em><sub>1</sub>) never diminishes, and is alternately constant and variable. We see that ψ(<em>x</em><sub>1</sub>) − χ(<em>x</em><sub>1</sub>) is continuous as <em>x</em><sub>1</sub> increases from α to β, and that ψ(<em>x</em><sub>1</sub>) − χ(<em>x</em><sub>1</sub>) = ƒ(<em>x</em><sub>1</sub>) − ƒ(α + 0), and when <em>x</em><sub>1</sub> reaches β, we have ψ(β) − χ(<em>x</em><sub>1</sub>) = ƒ(β − 0) − ƒ(α + 0). Hence it is seen that between α and β, ƒ(<em>x</em>) = [ψ(<em>x</em>) + ƒ(α + 0)] − χ(<em>x</em>), where ψ(<em>x</em>) + ƒ(α + 0), χ(<em>x</em>) are continuous and never diminish as <em>x</em> increases; the same reasoning applies to every continuous portion of ƒ(<em>x</em>), for which the functions ψ(<em>x</em>), χ(<em>x</em>) are formed in the same manner; we now take ƒ<sub>1</sub>(<em>x</em>) = ψ(<em>x</em>) + ƒ(α + 0) + C, ƒ<sub>2</sub>(<em>x</em>) = χ(<em>x</em>) + C, where C is constant between consecutive discontinuities, but may have different values in the next interval between discontinuities; the C can be so chosen that neither ƒ<sub>1</sub>(<em>x</em>) nor ƒ<sub>2</sub>(<em>x</em>) diminishes as <em>x</em> increases through a value for which ƒ(<em>x</em>) is discontinuous. We thus see that ƒ(<em>x</em>) = ƒ<sub>1</sub>(<em>x</em>) − ƒ<sub>2</sub>(<em>x</em>), where ƒ<sub>1</sub>(<em>x</em>), ƒ<sub>2</sub>(<em>x</em>) never diminish as <em>x</em> increases from a to b, and are discontinuous only where ƒ(<em>x</em>) is so. The function ƒ(<em>x</em>) is a particular case of a class of functions defined and discussed by Jordan, under the name “functions with limited variation” (<em>fonctions à variation bornée</em>); in general such functions have not necessarily only a finite number of maxima and minima.</p>
+<p><em>Proof of the Convergence of Fourier’s Series.</em>—It will now be assumed that a function ƒ(<em>x</em>) arbitrarily given between the values −π and +π, has the following properties:—</p>
+<p>(<em>a</em>) The function is everywhere numerically less than some fixed positive number, and continuous except for a finite number of values of the variable, for which it may be ordinarily discontinuous.</p>
+<p>(<em>b</em>) The function only changes from increasing to diminishing or vice versa, a finite number of times within the interval; this is usually expressed by saying that the number of maxima and minima is finite.</p>
+<p>These limitations on the nature of the function are known as Dirichlet’s conditions; it follows from them that the function is integrable throughout the interval.</p>
+<p>On these assumptions, we can investigate the limiting value of Dirichlet’s integral; it will be necessary to consider only the case of a function F(<em>z</em>) which does not diminish as <em>z</em> increases from 0 to ½π, since it has been shown that in the general case the difference of two such functions may be taken. The following lemmas will be required:</p>
+<ol type="1">
+<li>Since</li>
+</ol>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mo>∫</mo><mn>0</mn><mfrac><mi>π</mi><mn>2</mn></mfrac></msubsup><mfrac><mrow><mrow><mtext mathvariant="normal">sin </mtext><mspace width="0.333em"></mspace></mrow><mi>m</mi><mi>z</mi></mrow><mrow><mrow><mtext mathvariant="normal">sin </mtext><mspace width="0.333em"></mspace></mrow><mi>z</mi></mrow></mfrac><mi>d</mi><mi>z</mi><mo>=</mo><msubsup><mo>∫</mo><mn>0</mn><mfrac><mi>π</mi><mn>2</mn></mfrac></msubsup><mo stretchy="false" form="prefix">{</mo><mn>1</mn><mo>+</mo><mn>2</mn><mrow><mtext mathvariant="normal">cos </mtext><mspace width="0.333em"></mspace></mrow><mn>2</mn><mi>z</mi><mo>+</mo><mn>2</mn><mrow><mtext mathvariant="normal">cos </mtext><mspace width="0.333em"></mspace></mrow><mn>4</mn><mi>z</mi><mo>+</mo><mi>.</mi><mi>.</mi><mi>.</mi><mo>+</mo><mn>2</mn><mrow><mtext mathvariant="normal">cos </mtext><mspace width="0.333em"></mspace></mrow><mn>2</mn><mi>n</mi><mi>z</mi><mo stretchy="false" form="postfix">}</mo><mi>d</mi><mi>z</mi><mo>=</mo><mfrac><mi>π</mi><mn>2</mn></mfrac><mo>;</mo></mrow><annotation encoding="application/x-tex">
+\int_{0}^{\frac{\pi}{2}} \frac{\text{sin } mz}{\text{sin } z} dz=\int_{0}^{\frac{\pi}{2}}\{1+2 \text{cos } 2z+2 \text{cos } 4z +...+2 \text{cos } 2nz\}dz=\frac{\pi}{2};
+</annotation></semantics></math></p>
+<p>this result holds however large the odd integer <em>m</em> may be.</p>
+<ol start="2" type="1">
+<li>If 0 &lt; α &lt; β ≦ π/2,</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mo>∫</mo><mi>α</mi><mi>β</mi></msubsup><annotation encoding="application/x-tex">\int_{\alpha}^{\beta}</annotation></semantics></math></th>
+<th>sin <em>mz</em></th>
+<th><em>dz</em> =</th>
+<th>1</th>
+<th>∫ γ α sin <em>mz dz</em> +</th>
+<th>1</th>
+<th>∫ β γ sin <em>mz dz</em></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mo>∫</mo><mi>α</mi><mi>β</mi></msubsup><annotation encoding="application/x-tex">\int_{\alpha}^{\beta}</annotation></semantics></math></td>
+<td>sin <em>z</em></td>
+<td><em>dz</em> =</td>
+<td>sin α</td>
+<td>∫ γ α sin <em>mz dz</em> +</td>
+<td>sin β</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>where α &lt; γ &lt; β, hence</p>
+<table>
+<thead>
+<tr>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mo>∫</mo><mi>α</mi><mi>β</mi></msubsup><annotation encoding="application/x-tex">\int_{\alpha}^{\beta}</annotation></semantics></math></th>
+<th>sin <em>mz</em></th>
+<th><em>dz</em> | &lt;</th>
+<th>2</th>
+<th>(</th>
+<th>1</th>
+<th>+</th>
+<th>1</th>
+<th>) &lt;</th>
+<th>4</th>
+<th>;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mo>∫</mo><mi>α</mi><mi>β</mi></msubsup><annotation encoding="application/x-tex">\int_{\alpha}^{\beta}</annotation></semantics></math></td>
+<td>sin <em>z</em></td>
+<td><em>dz</em> | &lt;</td>
+<td><em>m</em></td>
+<td>(</td>
+<td>sin α</td>
+<td>+</td>
+<td>sin β</td>
+<td>) &lt;</td>
+<td><em>m</em> sin α</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>a precisely similar proof shows that |∫ β α sin <em>mz</em>/<em>z</em> <em>dz</em> | &lt; 4/<em>m</em>α,</p>
+<p>hence the integrals ∫ β α sin <em>mz</em>/sin <em>z**dz</em>, ∫ β α sin <em>mz</em>/<em>z**dz</em>, converge to the limit zero, as <em>m</em> is indefinitely increased.</p>
+<ol start="3" type="1">
+<li>If α &gt; 0, |∫ ∞ α sin θ/θ <em>d</em>θ | cannot exceed ½π. For by the mean-value theorem |∫ <em>h</em> α sin θ/θ<em>d</em>θ | &lt; 2/α + 2/<em>h</em>,</li>
+</ol>
+<p>hence | L<em>h</em> = ∞ ∫ <em>h</em> α sin θ/θ <em>d</em>θ | ≦ 2/α</p>
+<p>in particular if α ≧ π |∫ ∞ α sin θ/θ<em>d</em>θ | ≦ 2/π &lt; π/2.</p>
+<p>Again <em>d</em>/<em>d</em>α ∫ ∞ α sin θ/θ<em>d</em>θ = − sin α/α, α &gt; 0,</p>
+<p>therefore ∫ ∞ α sin θ/θ<em>d</em>θ increases as α diminishes, when θ &lt; α &lt; π;</p>
+<p>but lim α=0∫ ∞ α sin θ/θ<em>d</em>θ = π/2, hence |∫ ∞ α sin θ/θ) <em>d</em>θ | &lt; π/2,</p>
+<p>where α &lt; π, and &lt; 2/π where α ≧ π. It follows that</p>
+<table>
+<thead>
+<tr>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mo>∫</mo><mi>α</mi><mi>β</mi></msubsup><annotation encoding="application/x-tex">\int_{\alpha}^{\beta}</annotation></semantics></math></th>
+<th>sinθ</th>
+<th><em>d</em>θ | ≦ π, provided 0 ≦ α &lt; β.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mo>∫</mo><mi>α</mi><mi>β</mi></msubsup><annotation encoding="application/x-tex">\int_{\alpha}^{\beta}</annotation></semantics></math></td>
+<td>θ</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>To find the limit of ∫ π/2 0 F(<em>z</em>) sin <em>mz</em>/sin <em>z**dz</em>, we observe that it may be written in the form</p>
+<table>
+<thead>
+<tr>
+<th>F(0)   ∫ π/2 0</th>
+<th>sin <em>mz</em></th>
+<th><em>dz</em> + ∫ μ 0 {F(<em>z</em>) − F(0)}</th>
+<th>sin <em>mz</em></th>
+<th><em>dz</em> + ∫ π/2 μ {F(<em>z</em>) − F(0)}</th>
+<th>sin <em>mz</em></th>
+<th><em>dz</em></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>F(0)   ∫ π/2 0</td>
+<td>sin <em>z</em></td>
+<td><em>dz</em> + ∫ μ 0 {F(<em>z</em>) − F(0)}</td>
+<td>sin <em>z</em></td>
+<td><em>dz</em> + ∫ π/2 μ {F(<em>z</em>) − F(0)}</td>
+<td>sin <em>z</em></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>where μ is a fixed number as small as we please; hence if we use lemma (1), and apply the second mean-value theorem,</p>
+<table>
+<thead>
+<tr>
+<th>∫ π/2 0 F(<em>z</em>)</th>
+<th>sin <em>mz</em></th>
+<th><em>dz</em> −</th>
+<th>π</th>
+<th>F(0) = ∫ μ 0 {F(<em>z</em>) − F(0)}</th>
+<th><em>z</em></th>
+<th></th>
+<th>sin <em>mz</em></th>
+<th><em>dz</em></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>∫ π/2 0 F(<em>z</em>)</td>
+<td>sin <em>z</em></td>
+<td><em>dz</em> −</td>
+<td>2</td>
+<td>F(0) = ∫ μ 0 {F(<em>z</em>) − F(0)}</td>
+<td>sin <em>z</em></td>
+<td></td>
+<td><em>z</em></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>+ {F(μ + 0) − F(0)} ∫ ξ¹ μ</th>
+<th>sin <em>mz</em></th>
+<th><em>dz</em> + [F (½π − 0) − F(0)] ∫ π/2 ξ¹</th>
+<th>sin <em>mz</em></th>
+<th><em>dz</em></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>+ {F(μ + 0) − F(0)} ∫ ξ¹ μ</td>
+<td>sin <em>z</em></td>
+<td><em>dz</em> + [F (½π − 0) − F(0)] ∫ π/2 ξ¹</td>
+<td>sin <em>z</em></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>when ξ¹ lies between μ and ½π. When <em>m</em> is indefinitely increased, the two last integrals have the limit zero in virtue of lemma (2). To evaluate the first integral on the right-hand side, let G(<em>z</em>) = {F(<em>z</em>) − F(0)} (<em>z</em> / sin <em>z</em>), and observe that G(<em>z</em>) increases as <em>z</em> increases from 0 to μ, hence if we apply the mean value theorem</p>
+<table>
+<thead>
+<tr>
+<th>∫ μ 0 G(μ)</th>
+<th>sin <em>mz</em></th>
+<th><em>dz</em> | = | G(μ) ∫ μ ξ</th>
+<th>sin <em>mz</em></th>
+<th><em>dz</em> | = | G(μ) ∫ <em>m</em>μ <em>m</em>ξ</th>
+<th>sin θ</th>
+<th><em>d</em>θ | &lt; πG(μ),</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>∫ μ 0 G(μ)</td>
+<td><em>z</em></td>
+<td><em>dz</em> | = | G(μ) ∫ μ ξ</td>
+<td><em>z</em></td>
+<td><em>dz</em> | = | G(μ) ∫ <em>m</em>μ <em>m</em>ξ</td>
+<td>θ</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>where 0 &lt; ξ &lt; μ, since G(<em>z</em>) has the limit zero when <em>z</em> = 0. If ε be an arbitrarily chosen positive number, a fixed value of μ may be so chosen that πG(μ) &lt; ½ ε, and thus that |∫ μ 0 G(<em>z</em>) sin <em>mx</em>/<em>z</em> <em>dz</em> | &lt; ½ ε. When μ has been so fixed, <em>m</em> may now be so chosen that</p>
+<table>
+<thead>
+<tr>
+<th>∫ ½π 0 F(<em>z</em>)</th>
+<th>sin <em>mz</em></th>
+<th><em>dz</em> −</th>
+<th>π</th>
+<th>F(0) | &lt; ε.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>∫ ½π 0 F(<em>z</em>)</td>
+<td>sin <em>z</em></td>
+<td><em>dz</em> −</td>
+<td>2</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>It has now been shown that when <em>m</em> is indefinitely increased ∫ π/2 0 F(<em>z</em>) sin <em>mz</em>/sin <em>z</em> <em>dz</em> − π/2 F(0) has the limit zero.</p>
+<p>Returning to the form (4), we now see that the limiting value of</p>
+<table>
+<thead>
+<tr>
+<th>1</th>
+<th>∫ π/2 0 F(<em>z</em>)</th>
+<th>sin <em>mz</em></th>
+<th>+</th>
+<th>1</th>
+<th>∫ π/2 0 F(−<em>z</em>)</th>
+<th>sin <em>mz</em></th>
+<th><em>dz</em> is ½ {F(+0) + F(−0)};</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>π</td>
+<td>∫ π/2 0 F(<em>z</em>)</td>
+<td>sin <em>z</em></td>
+<td>+</td>
+<td>π</td>
+<td>∫ π/2 0 F(−<em>z</em>)</td>
+<td>sin <em>z</em></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>hence the sum of <em>n</em> + 1 terms of the series</p>
+<table>
+<thead>
+<tr>
+<th>1</th>
+<th>∫ <em>l</em> −<em>l</em> ƒ(<em>x</em>) <em>dx</em> +</th>
+<th>1</th>
+<th>Σ ∫ <em>l</em> −<em>l</em> ƒ(<em>x</em>¹) cos</th>
+<th><em>n</em>π(<em>x</em> − <em>x</em>¹)</th>
+<th><em>dx</em></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2<em>l</em></td>
+<td>∫ <em>l</em> −<em>l</em> ƒ(<em>x</em>) <em>dx</em> +</td>
+<td><em>l</em></td>
+<td>Σ ∫ <em>l</em> −<em>l</em> ƒ(<em>x</em>¹) cos</td>
+<td><em>l</em></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>converges to the value ½ {ƒ(<em>x</em> + 0) + ƒ(<em>x</em> − 0)}, or to ƒ(<em>x</em>) at a point where ƒ(<em>x</em>) is continuous, provided ƒ(<em>x</em>) satisfies Dirichlet’s conditions for the interval from −<em>l</em> to <em>l</em>.</p>
+<p><em>Proof that Fourier’s Series is in General Uniformly Convergent</em>.—To prove that Fourier’s Series converges uniformly to its sum for all values of <em>x</em>, provided that the immediate neighbourhoods of the points of discontinuity of ƒ(<em>x</em>) are excluded, we have</p>
+<table>
+<thead>
+<tr>
+<th>∫ π/2 F(<em>z</em>)</th>
+<th>sin <em>mz</em></th>
+<th><em>dz</em> −</th>
+<th>π</th>
+<th>F(0) | &lt; πG(μ) +</th>
+<th>4</th>
+<th>{F(μ + 0) − F(0)} +</th>
+<th>4</th>
+<th>{F(½π − 0) − F(0)}</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>∫ π/2 F(<em>z</em>)</td>
+<td>sin <em>z</em></td>
+<td><em>dz</em> −</td>
+<td>2</td>
+<td>F(0) | &lt; πG(μ) +</td>
+<td><em>m</em> sin μ</td>
+<td>{F(μ + 0) − F(0)} +</td>
+<td><em>m</em> sin ξ¹</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>&lt;</th>
+<th>πμ</th>
+<th>{ƒ(<em>x</em> + 2μ) − ƒ(<em>x</em>)} +</th>
+<th>4</th>
+<th>{ƒ(<em>x</em> + 2μ) − ƒ(<em>x</em>)} +</th>
+<th>4</th>
+<th>{ƒ(<em>x</em> + π) − ƒ(<em>x</em>)}.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>&lt;</td>
+<td>sin μ</td>
+<td>{ƒ(<em>x</em> + 2μ) − ƒ(<em>x</em>)} +</td>
+<td><em>m</em> sin μ</td>
+<td>{ƒ(<em>x</em> + 2μ) − ƒ(<em>x</em>)} +</td>
+<td><em>m</em> sin ξ¹</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Using this inequality and the corresponding one for F(−<em>z</em>), we have</p>
+<p>|S<sub>2<em>n</em>+1</sub>(<em>x</em>) − ƒ(<em>x</em>)| &lt; μ cosec μ [|ƒ(<em>x</em> + 2μ) − ƒ(<em>x</em>)| + |ƒ(<em>x</em> − 2μ) − ƒ(<em>x</em>)|] + A|<em>m</em> cosec μ, where A is some fixed number independent of <em>m</em>. In any interval (<em>a</em>, <em>b</em>) in which ƒ(<em>x</em>) is continuous, a value μ<sub>1</sub> of μ can be chosen such that, for every value of <em>x</em> in (<em>a</em>, <em>b</em>), |ƒ(<em>x</em> + 2μ) − ƒ(<em>x</em>)|, |ƒ(<em>x</em> − 2μ) − ƒ(<em>x</em>)| are less than an arbitrarily prescribed positive number ε, provided μ = μ<sub>1</sub>. Also a value μ<sub>2</sub> of μ can be so chosen that εμ<sub>2</sub> cosec μ<sub>2</sub> &lt; ½ η, where η is an arbitrarily assigned positive number. Take for μ the lesser of the numbers μ<sub>1</sub>, μ<sub>2</sub>, then |S<sub>2<em>n</em>+1</sub> − ƒ(<em>x</em>)| &lt; η + A|<em>m</em> cosec μ for every value of <em>x</em> in (<em>a</em>, <em>b</em>). It follows that, since η and <em>m</em> are independent of <em>x</em>, |S<sub>2<em>n</em>+1</sub> − ƒ(<em>x</em>)| &lt; 2ε, provided <em>n</em> is greater than some fixed value <em>n</em><sub>1</sub> dependent only on ε. Therefore S<sub>2<em>n</em>+1</sub> converges to ƒ(<em>x</em>) uniformly in the interval (<em>a</em>, <em>b</em>).</p>
+<p><em>Case of a Function with Infinities</em>.—The limitation that ƒ(<em>x</em>) must be numerically less than a fixed positive number throughout the interval may, under a certain restriction, be removed. Suppose F(<em>z</em>) is indefinitely great in the neighbourhood of the point <em>z</em> = <em>c</em>, and is such that the limits of the two integrals ∫ <em>c</em>±ε <em>c</em> F(<em>z</em>) <em>dz</em> are both zero, as ε is indefinitely diminished, then</p>
+<p>∫ π/2 0 F(<em>z</em>) sin <em>mz</em>/sin <em>z**dz</em> denotes the limit when ε = 0, ε¹ = 0 of ∫ <em>c</em>−ε 0 F(<em>z</em>) sin <em>mz</em>/sin <em>z**dz</em> + ∫ π/2 <em>c</em>+ε¹ F(<em>z</em>) sin <em>mz</em>/sin <em>z**dz</em>, both these limits existing; the first of these integrals has ½πF(+0) for its limiting value when <em>m</em> is indefinitely increased, and the second has zero for its limit. The theorem therefore holds if F(<em>z</em>) has an infinity up to which it is absolutely integrable; this will, for example, be the case if F(<em>z</em>) near the point C is of the form <em>x</em>(<em>z</em>)(<em>z</em> − <em>c</em>)−μ + ψ(<em>z</em>), where χ(<em>c</em>), ψ(<em>c</em>) are finite, and 0 &lt; μ &lt; 1. It is thus seen that ƒ(<em>x</em>) may have a finite number of infinities within the given interval, provided the function is integrable through any one of these points; the function is in that case still representable by Fourier’s Series.</p>
+<p><em>The Ultimate Values of the Coefficients in Fourier’s Series</em>.—If ƒ(<em>x</em>) is everywhere finite within the given interval −π to +π, it can be shown that <em>a</em><sub><em>n</em></sub>, <em>b</em><sub><em>n</em></sub>, the coefficients of cos <em>nx</em>, sin <em>nx</em> in the series which represent the function, are such that <em>na</em><sub><em>n</em></sub>, <em>nb</em><sub><em>n</em></sub>, however great <em>n</em> is, are each less than a fixed finite quantity. For writing ƒ(<em>x</em>) = ƒ<sub>1</sub>(<em>x</em>) − ƒ<sub>2</sub>(<em>x</em>), we have</p>
+<p>∫ π −π ƒ<sub>1</sub>(<em>x</em>) cos <em>nxdx</em> = ƒ<sub>1</sub>(−π + 0) ∫ ξ −π cos <em>nxdx</em> + ƒ<sub>1</sub>(π − 0) ∫ π ξ cos <em>nxdx</em></p>
+<p>hence</p>
+<table>
+<thead>
+<tr>
+<th>∫ π −π ƒ<sub>1</sub>(<em>x</em>) cos <em>nxdx</em> = ƒ<sub>1</sub>(−π + 0)</th>
+<th>sin <em>n</em>ξ</th>
+<th>+ ƒ<sub>1</sub>(π − 0)</th>
+<th>sin <em>n</em>ξ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>∫ π −π ƒ<sub>1</sub>(<em>x</em>) cos <em>nxdx</em> = ƒ<sub>1</sub>(−π + 0)</td>
+<td><em>n</em></td>
+<td>+ ƒ<sub>1</sub>(π − 0)</td>
+<td><em>n</em></td>
+</tr>
+</tbody>
+</table>
+<p>with a similar expression, with ƒ<sub>2</sub>(<em>x</em>) for ƒ<sub>1</sub>(<em>x</em>), ξ being between π and −π; the result then follows at once, and is obtained similarly for the other coefficient.</p>
+<p>If ƒ(<em>x</em>) is infinite at <em>x</em> = <em>c</em>, and is of the form φ(<em>x</em>) / (<em>x</em> − <em>c</em>)K near the point <em>c</em>, where 0 &lt; K &lt; 1, the integral ∫ π −π ƒ(<em>x</em>)cos <em>nxdx</em> contains portions of the form ∫ ε+ε <em>c</em> φ(<em>x</em>)/<em>x</em> − <em>c</em><sup>K</sup> cos <em>nxdx</em> ∫ <em>c</em> <em>c</em>−ε φ(<em>x</em>)/<em>x</em> − <em>c</em><sup>K</sup> cos <em>nxdx</em>; consider the first of these, and put <em>x</em> = <em>c</em> + <em>u</em>, it thus becomes ∫ ε 0 φ(<em>c</em> + <em>u</em>)/<em>u</em><sup>K</sup> cos <em>n</em>(<em>c</em> + <em>u</em>)<em>du</em>, which is of the form</p>
+<p>φ(<em>c</em> + θε) ∫ ε 0 cos <em>n</em>(<em>c</em> + <em>u</em>)/<em>u</em><sup>K</sup><em>du</em>; now let <em>nu</em> = <em>v</em>, the integral becomes</p>
+<table>
+<thead>
+<tr>
+<th>φ(<em>c</em> + θε) {</th>
+<th>cos <em>nc</em></th>
+<th>∫ <em>n</em>ε 0</th>
+<th>cos <em>v</em></th>
+<th><em>dv</em> −</th>
+<th>sin <em>nc</em></th>
+<th>∫ <em>n</em>ε 0</th>
+<th>sin <em>v</em></th>
+<th><em>dv</em> };</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>φ(<em>c</em> + θε) {</td>
+<td><em>n</em><sup>1−K</sup></td>
+<td>∫ <em>n</em>ε 0</td>
+<td><em>v</em>K</td>
+<td><em>dv</em> −</td>
+<td><em>n</em><sup>1−K</sup></td>
+<td>∫ <em>n</em>ε 0</td>
+<td><em>v</em>K</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>hence <em>n</em><sup>1−K</sup> ∫ π −π ƒ(<em>x</em>) cos <em>nxdx</em> becomes, as <em>n</em> is definitely increased, of the form</p>
+<table>
+<thead>
+<tr>
+<th>φ(<em>c</em>) { cos <em>nc</em> ∫ ∞ 0</th>
+<th>cos <em>v</em></th>
+<th><em>dv</em> − sin <em>nc</em> ∫ ∞ 0</th>
+<th>sin <em>v</em></th>
+<th><em>dv</em> }</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>φ(<em>c</em>) { cos <em>nc</em> ∫ ∞ 0</td>
+<td><em>v</em>K</td>
+<td><em>dv</em> − sin <em>nc</em> ∫ ∞ 0</td>
+<td><em>v</em>K</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>which is finite, both the integrals being convergent and of known value. The other integral has a similar property, and we infer that <em>n</em><sup>1−K</sup> a<sub><em>n</em></sub>, <em>n</em><sup>1−K</sup> <em>b</em><sub><em>n</em></sub> are less than fixed finite numbers.</p>
+<p><em>The Differentiation of Fourier’s Series</em>.—If we assume that the differential coefficient of a function ƒ(<em>x</em>) represented by a Fourier’s Series exists, that function ƒ′(<em>x</em>) is not necessarily representable by the series obtained by differentiating the terms of the Fourier’s Series, such derived series being in fact not necessarily convergent. Stokes has obtained general formulae for finding the series which represent ƒ′(<em>x</em>), ƒ″(<em>x</em>)—the successive differential coefficients of a limited function ƒ(<em>x</em>). As an example of such formulae, consider the sine series (1); ƒ(<em>x</em>) is represented by</p>
+<table>
+<thead>
+<tr>
+<th>2</th>
+<th>Σ sin</th>
+<th><em>n</em>π<em>x</em></th>
+<th>∫ <em>l</em> 0 ƒ(<em>x</em>) sin</th>
+<th><em>n</em>π<em>x</em></th>
+<th><em>dx</em>;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>l</em></td>
+<td>Σ sin</td>
+<td><em>l</em></td>
+<td>∫ <em>l</em> 0 ƒ(<em>x</em>) sin</td>
+<td><em>l</em></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>on integration by parts we have</p>
+<table>
+<thead>
+<tr>
+<th>∫ <em>l</em> 0 ƒ(<em>x</em>) sin</th>
+<th><em>n</em>π<em>x</em></th>
+<th><em>dx</em> =</th>
+<th><em>l</em></th>
+<th>[ ƒ(+0) ± ƒ(<em>l</em> − 0) + Σ cos</th>
+<th><em>n</em>πa</th>
+<th>{ƒ(α + 0) − ƒ(α − 0)} ]</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>∫ <em>l</em> 0 ƒ(<em>x</em>) sin</td>
+<td><em>l</em></td>
+<td><em>dx</em> =</td>
+<td><em>n</em>π</td>
+<td>[ ƒ(+0) ± ƒ(<em>l</em> − 0) + Σ cos</td>
+<td><em>l</em></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>+</th>
+<th><em>l</em></th>
+<th>∫ <em>l</em> 0 ƒ′(<em>x</em>) cos</th>
+<th><em>n</em>π<em>x</em></th>
+<th><em>dx</em></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>+</td>
+<td><em>n</em>π</td>
+<td>∫ <em>l</em> 0 ƒ′(<em>x</em>) cos</td>
+<td><em>l</em></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>where α represent the points where ƒ(<em>x</em>) is discontinuous. Hence if f(<em>x</em>) is represented by the series Σa<sub><em>n</em></sub> sin <em>n</em>π<em>x</em>/<em>l</em>, and ƒ′(<em>x</em>) by the series Σ<em>b</em><sub><em>n</em></sub> cos <em>n</em>π<em>x</em>/<em>l</em>, we have the relation</p>
+<table>
+<thead>
+<tr>
+<th><em>b</em><sub><em>n</em></sub> =</th>
+<th><em>n</em>π</th>
+<th><em>a</em><sub><em>n</em></sub> −</th>
+<th>2</th>
+<th>[ ƒ(+0) = ƒ(<em>l</em> − 0) + Σ cos</th>
+<th><em>n</em>πα</th>
+<th>{ƒ(α + 0) − ƒ(α − 0)} ]</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>b</em><sub><em>n</em></sub> =</td>
+<td><em>l</em></td>
+<td><em>a</em><sub><em>n</em></sub> −</td>
+<td><em>l</em></td>
+<td>[ ƒ(+0) = ƒ(<em>l</em> − 0) + Σ cos</td>
+<td><em>l</em></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>hence only when the function is everywhere continuous, and ƒ(+0) ƒ(l − 0) are both zero, is the series which represents ƒ′(<em>x</em>) obtained at once by differentiating that which represents ƒ(<em>x</em>). The form of the coefficient a<sub><em>n</em></sub> discloses the discontinuities of the function and of its differential coefficients, for on continuing the integration by parts we find</p>
+<table>
+<thead>
+<tr>
+<th>α<sub><em>n</em></sub> =</th>
+<th>2</th>
+<th>[ ƒ(+0) = ƒ(l − 0) + Σ cos</th>
+<th><em>n</em>πα</th>
+<th>{ƒ(α + 0) − ƒ(α − 0)} ]</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>α<sub><em>n</em></sub> =</td>
+<td><em>n</em>π</td>
+<td>[ ƒ(+0) = ƒ(l − 0) + Σ cos</td>
+<td><em>l</em></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>+</th>
+<th>2<em>l</em></th>
+<th>[ ƒ′(+0) = ƒ′(l − 0) + Σ cos</th>
+<th><em>n</em>πβ</th>
+<th>{ƒ′(β + 0) − ƒ′(β − 0)} ] + &amp;c.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>+</td>
+<td><em>n</em><sup>2</sup>π<sup>2</sup></td>
+<td>[ ƒ′(+0) = ƒ′(l − 0) + Σ cos</td>
+<td><em>l</em></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>where β are the points at which ƒ′(<em>x</em>) is discontinuous.</p>
+<p>History and Literature of the theory</p>
+<p>The history of the theory of the representation of functions by series of sines and cosines is of great interest in connexion with the progressive development of the notion of an arbitrary function of a real variable, and of the peculiarities which such a function may possess; the modern views on the foundations of the infinitesimal calculus have been to a very considerable extent formed in this connexion (see <a href="../ed11v11/319.html">Function</a>). The representation of functions by these series was first considered in the 18th century, in connexion with the problem of a vibrating cord, and led to a controversy as to the possibility of such expansions. In a memoir published in 1747 (<em>Memoirs of the Academy of Berlin</em>, vol. iii.) D’Alembert showed that the ordinate <em>y</em> at any time <em>t</em> of a vibrating cord satisfies a differential equation of the form δ<sup>2</sup><em>y</em>/δ<em>t</em><sup>2</sup> = <em>a</em><sup>2</sup>δ<sup>2</sup><em>y</em>/δ<em>x</em><sup>2</sup>, where <em>x</em> is measured along the undisturbed length of the cord, and that with the ends of the cord of length <em>l</em> fixed, the appropriate solution is <em>y</em> = ƒ(<em>at</em> + <em>x</em>) − ƒ(<em>at</em> − <em>x</em>), where ƒ is a function such that ƒ(<em>x</em>) = ƒ(<em>x</em> + 2<em>l</em>); in another memoir in the same volume he seeks for functions which satisfy this condition. In the year 1748 (<em>Berlin Memoirs</em>, vol. iv.) Euler, in discussing the problem, gave ƒ(<em>x</em>) = α sin π<em>x</em>/<em>l</em> + β sin 2π<em>x</em>/<em>l</em> + . . . as a particular solution, and maintained that every curve, whether regular or irregular, must be representable in this form. This was objected to by D’Alembert (1750) and also by Lagrange on the ground that irregular curves are inadmissible. D. Bernoulli (<em>Berlin Memoirs</em>, vol. ix., 1753) based a similar result to that of Euler on physical intuition; his method was criticized by Euler (1753). The question was then considered from a new point of view by Lagrange, in a memoir on the nature and propagation of sound (<em>Miscellanea</em> <em>Taurensia</em>, 1759; <em>Œuvres</em>, vol. i.), who, while criticizing Euler’s method, considers a finite number of vibrating particles, and then makes the number of them infinite; he did not, however, quite fully carry out the determination of the coefficients in Bernoulli’s Series. These mathematicians were hampered by the narrow conception of a function, in which it is regarded as necessarily continuous; a discontinuous function was considered only as a succession of several different functions. Thus the possibility of the expansion of a broken function was not generally admitted. The first cases in which rational functions are expressed in sines and cosines were given by Euler (<em>Subsidium calculi sinuum</em>, Novi Comm. Petrop., vol. v., 1754–1755), who obtained the formulae</p>
+<p>½ φ = sin φ − ½ sin 2φ + ⅓ sin 3φ ...</p>
+<table>
+<thead>
+<tr>
+<th>π<sup>2</sup></th>
+<th>−</th>
+<th>φ<sup>2</sup></th>
+<th>= cos φ − ¼ cos 2φ + 1/9 cos 3φ ...</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>12</td>
+<td>−</td>
+<td>4</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>In a memoir presented to the Academy of St Petersburg in 1777, but not published until 1798, Euler gave the method afterwards used by Fourier, of determining the coefficients in the expansions; he remarked that if Φ is expansible in the form</p>
+<table>
+<thead>
+<tr>
+<th>A + B cos φ + C cos 2φ + ..., then A =</th>
+<th>1</th>
+<th>∫ π 0 Φ <em>d</em>φ, B =</th>
+<th>2</th>
+<th>∫ π 0 Φ cos φ <em>d</em>φ, &amp;c.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A + B cos φ + C cos 2φ + ..., then A =</td>
+<td>π</td>
+<td>∫ π 0 Φ <em>d</em>φ, B =</td>
+<td>π</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>The second period in the development of the theory commenced in 1807, when Fourier communicated his first memoir on the Theory of Heat to the French Academy. His exposition of the present theory is contained in a memoir sent to the Academy in 1811, of which his great treatise the <em>Théorie analytique de la chaleur</em>, published in 1822, is, in the main, a reproduction. Fourier set himself to consider the representation of a function given graphically, and was the first fully to grasp the idea that a single function may consist of detached portions given arbitrarily by a graph. He had an accurate conception of the convergence of a series, and although he did not give a formally complete proof that a function with discontinuities is representable by the series, he indicated in particular cases the method of procedure afterwards carried out by Dirichlet. As an exposition of principles, Fourier’s work is still worthy of careful perusal by all students of the subject. Poisson’s treatment of the subject, which has been adopted in English works (see the <em>Journal de l’école polytechnique</em>, vol. xi., 1820, and vol. xii., 1823, and also his treatise, <em>Théorie de la chaleur</em>, 1835), depends upon the equality</p>
+<table>
+<thead>
+<tr>
+<th>∫ π −π ƒ(α)</th>
+<th><em>1</em> − <em>h</em><sup>2</sup></th>
+<th><em>d</em>α =</th>
+<th>1</th>
+<th>∫ π −π ƒ(α) <em>d</em>α +</th>
+<th>1</th>
+<th>Σ <em>h</em><sup><em>n</em></sup> ∫ π −π ƒ(α) cos <em>n</em>(<em>x</em> − α) <em>d</em>α</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>∫ π −π ƒ(α)</td>
+<td>1 − 2<em>h</em> cos (<em>x</em> − α) + <em>h</em><sup>2</sup></td>
+<td><em>d</em>α =</td>
+<td>2π</td>
+<td>∫ π −π ƒ(α) <em>d</em>α +</td>
+<td>π</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>where 0 &lt; <em>h</em> &lt; 1; the limit of the integral on the left-hand side is evaluated when <em>h</em> = 1, and found to be ½ {ƒ(<em>x</em> + 0) + ƒ(<em>x</em> − 0)}, the series on the right-hand side becoming Fourier’s Series. The equality of the two limits is then inferred. If the series is assumed to be convergent when <em>h</em> = 1, by a theorem of Abel’s its sum is continuous with the sum for values of <em>h</em> less than unity, but a proof of the convergency for <em>h</em> = 1 is requisite for the validity of Poisson’s proof; as Poisson gave no such proof of convergency, his proof of the general theorem cannot be accepted. The deficiency cannot be removed except by a process of the same nature as that afterwards applied by Dirichlet. The definite integral has been carefully studied by Schwarz (see two memoirs in his collected works on the integration of the equation δ<sup>2</sup><em>u</em>/δ<em>x</em><sup>2</sup> + δ<sup>2</sup><em>u</em>/δ<em>y</em><sup>2</sup> = 0), who showed that the limiting value of the integral depends upon the manner in which the limit is approached. Investigations of Fourier’s Series were also given by Cauchy (see his “Mémoire sur les développements des fonctions en séries périodiques,” <em>Mém. de l’Inst</em>., vol. vi., also <em>Œuvres complètes</em>, vol. vii.); his method, which depends upon a use of complex variables, was accepted, with some modification, as valid by Riemann, but one at least of his proofs is no longer regarded as satisfactory. The first completely satisfactory investigation is due to Dirichlet; his first memoir appeared in <em>Crelle’s</em> <em>Journal</em> for 1829, and the second, which is a model of clearness, in Dove’s <em>Repertorium der Physik</em>. Dirichlet laid down certain definite sufficient conditions in regard to the nature of a function which is expansible, and found under these conditions the limiting value of the sum of <em>n</em> terms of the series. Dirichlet’s determination of the sum of the series at a point of discontinuity has been criticized by Schläfli (see <em>Crelle’s Journal</em>, vol. lxxii.) and by Du Bois-Reymond (<em>Mathem. Annalen</em>, vol. vii.), who maintained that the sum is really indeterminate. Their objection appears, however, to rest upon a misapprehension as to the meaning of the sum of the series; if <em>x</em><sub>1</sub> be the point of discontinuity, it is possible to make <em>x</em> approach <em>x</em><sub>1</sub>, and <em>n</em> become indefinitely great, so that the sum of the series takes any assigned value in a certain interval, whereas we ought to make <em>x</em> = <em>x</em><sub>1</sub> first and afterwards <em>n</em> = ∞, and no other way of going to the double limit is really admissible. Other papers by Dircksen (<em>Crelle</em>, vol. iv.) and Bessel (<em>Astronomische Nachrichten</em>, vol. xvi.), on similar lines to those by Dirichlet, are of inferior importance. Many of the investigations subsequent to Dirichlet’s have the object of freeing a function from some of the restrictions which were imposed upon it in Dirichlet’s proof, but no complete set of necessary and sufficient conditions as to the nature of the function has been obtained. Lipschitz (“De explicatione per series trigonometricas,” <em>Crelle’s Journal</em>, vol. lxiii., 1864) showed that, under a certain condition, a function which has an infinite number of maxima and minima in the neighbourhood of a point is still expansible; his condition is that at the point of discontinuity β, |ƒ(β + δ) − f(β)| &lt; Bδ<sup>α</sup> as δ converges to zero, B being a constant, and α a positive exponent. A somewhat wider condition is</p>
+<p>ƒ(β + δ) − ƒ(β)} log δ = 0,<br />
+δ = 0</p>
+<p>for which Lipschitz’s results would hold. This last condition is adopted by Dini in his treatise (<em>Sopra la serie di Fourier</em>, &amp;c., Pisa, 1880).</p>
+<p>The modern period in the theory was inaugurated by the publication by Riemann in 1867 of his very important memoir, written in 1854, <em>Über die Darstellbarkeit einer Function durch eine trigonometrische</em> <em>Reihe</em>. The first part of his memoir contains a historical account of the work of previous investigators; in the second part there is a discussion of the foundations of the Integral Calculus, and the third part is mainly devoted to a discussion of what can be inferred as to the nature of a function respecting the changes in its value for a continuous change in the variable, if the function is capable of representation by a trigonometrical series. Dirichlet and probably Riemann thought that all continuous functions were everywhere representable by the series; this view was refuted by Du Bois-Reymond (<em>Abh. der Bayer. Akad.</em> vol. xii. 2). It was shown by Riemann that the convergence or non-convergence of the series at a particular point <em>x</em> depends only upon the nature of the function in an arbitrarily small neighbourhood of the point x. The first to call attention to the importance of the theory of uniform convergence of series in connexion with Fourier’s Series was Stokes, in his memoir “On the Critical Values of the Sums of Periodic Series” (<em>Camb. Phil.</em> <em>Trans.</em>, 1847; <em>Collected Papers</em>, vol. i.). As the method of determining the coefficients in a trigonometrical series is invalid unless the series converges in general uniformly, the question arose whether series with coefficients other than those of Fourier exist which represent arbitrary functions. Heine showed (<em>Crelle’s Journal</em>, vol. lxxi., 1870, and in his treatise <em>Kugelfunctionen</em>, vol. i.) that Fourier’s Series is in general uniformly convergent, and that if there is a uniformly convergent series which represents a function, it is the only one of the kind. G. Cantor then showed (<em>Crelle’s</em> <em>Journal</em>, vols. lxxii. lxxiii.) that even if uniform convergence be not demanded, there can be but one convergent expansion for a function, and that it is that of Fourier. In the <em>Math. Ann.</em> vol. v., Cantor extended his investigation to functions having an infinite number of discontinuities. Important contributions to the theory of the series have been published by Du Bois-Reymond (<em>Abh. der Bayer. Akademie</em>, vol. xii., 1875, two memoirs, also in Crelle’s Journal, vols. lxxiv. lxxvi. lxxix.), by Kronecker (<em>Berliner</em> <em>Berichte</em>, 1885), by O. Hölder (<em>Berliner Berichte</em>, 1885), by Jordan (<em>Comptes rendus</em>, 1881, vol. xcii.), by Ascoli (<em>Math. Annal.</em>, 1873, and <em>Annali di matematica</em>, vol. vi.), and by Genocchi (<em>Atti della</em> <em>R. Acc. di Torino</em>, vol. x., 1875). Hamilton’s memoir on “Fluctuating Functions” (<em>Trans. R.I.A.</em>, vol. xix., 1842) may also be studied with profit in this connexion. A memoir by Brodén (<em>Math. Annalen</em>, vol. lii.) contains a good investigation of some of the most recent results on the subject. The scope of Fourier’s Series has been extended by Lebesgue, who introduced a conception of integration wider than that due to Riemann. Lebesgue’s work on Fourier’s Series will be found in his treatise, <em>Leçons sur les séries trigonométriques</em> (1906); also in a memoir, “Sur les séries trigonométriques,” <em>Annales sc. de l’école normale supérieure</em>, series ii. vol. xx. (1903), and in a paper “Sur la convergence des séries de Fourier,” <em>Math.</em> <em>Annalen</em>, vol. lxiv. (1905).</p>
+<p>Authorities.—The foregoing historical account has been mainly drawn from A. Sachse’s work, “Versuch einer Geschichte der Darstellung willkürlicher Functionen einer Variabeln durch trigonometrische Reihen,” published in <em>Schlömilch’s Zeitschrift für Mathematik</em>, Supp., vol. xxv. 1880, and from a paper by G. A. Gibson “On the History of the Fourier Series” (<em>Proc. Ed. Math. Soc.</em> vol. xi.). Reiff’s <em>Geschichte der unendlichen Reihen</em> may also be consulted, and also the first part of Riemann’s memoir referred to above. Besides Dini’s treatise already referred to, there is a lucid treatment of the subject from an elementary point of view in C. Neumann’s treatise, <em>Über die nach Kreis-, Kugel- und Cylinder-Functionen</em> <em>fortschreitenden Entwickelungen</em>. Jordan’s discussion of the subject in his <em>Cours d’analyse</em> is worthy of attention: an account of functions with limited variation is given in vol. i.; see also a paper by Study in the <em>Math. Annalen</em>, vol. xlvii. On the second mean-value theorem papers by Bonnet (Brux. Mémoires, vol. xxiii., 1849, <em>Lionville’s</em> <em>Journal</em>, vol. xiv., 1849), by Du Bois-Reymond (<em>Crelle’s Journal</em>, vol. lxxix., 1875), by Hankel (<em>Zeitschrift für Math. und Physik</em>, vol. xiv., 1869), by Meyer (<em>Math. Ann.</em>, vol. vi., 1872) and by Hölder (<em>Göttinger</em> <em>Anzeigen</em>, 1894) may be consulted; the most general form of the theorem has been given by Hobson (<em>Proc. London Math. Soc.</em>, Series II. vol. vii., 1909). On the theory of uniform convergence of series, a memoir by W. F. Osgood (<em>Amer. Journal of Math.</em> xix.) may be with advantage consulted. On the theory of series in general, in relation to the functions which they can represent, a memoir by Baire (<em>Annali di matematica</em>, Series III. vol. iii.) is of great importance. Bromwich’s <em>Theory of Infinite Series</em> (1908) contains much information on the general theory of series. Bôcher’s “Introduction to the Theory of Fourier’s Series,” <em>Annals of Math.</em>, Series II. vol. vii., 1906, will be found useful. See also Carslaw’s <em>Introduction</em> <em>to the Theory of Fourier’s Series and Integrals, and the</em> <em>Mathematical Theory of the Conduction of Heat</em> (1906). A full account of the theory will be found in Hobson’s treatise <em>On the Theory</em> <em>of Functions of a Real Variable and on the Theory of Fourier’s Series</em> (1907). (E. W. H.)</p>
+</div></main><footer class="site">Text transcribed by <a href="https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica">Wikisource</a> volunteers, from the <a href="https://britannica11.org/">britannica11.org</a> corpus; reformatted here · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Images: Wikimedia Commons · <a href="https://jimclifford.ca/britannica-wiki/about.html">About &amp; method</a> · <a href="https://github.com/jburnford/britannica-wiki/issues">Suggest a correction</a></footer></div></body></html>
